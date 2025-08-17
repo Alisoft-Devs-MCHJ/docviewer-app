@@ -20,8 +20,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.paging.PagingData
 import androidx.paging.cachedIn
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.repository.history.BarcodeDataRepository
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.repository.history.BarcodeDataRepository
 import com.yatik.qrscanner.utils.Constants.Companion.ITEMS_PER_PAGE
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi

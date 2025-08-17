@@ -24,7 +24,6 @@ import uz.alisoft.office.data.models.barcode.BarcodeDetails
 import uz.alisoft.office.data.models.barcode.BarcodeEntity
 import uz.alisoft.office.data.paging.sources.HistoryPagingSource
 import uz.alisoft.office.data.paging.sources.HistorySearchPagingSource
-import uz.alisoft.office.data.utils.Constants
 import uz.alisoft.office.data.utils.mappers.Mapper
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers

@@ -39,7 +39,7 @@ dependencies {
 }
 ```
 
-- Step 3.  set layoutManager for recyclerView by kotlin
+- Step 3.  set layoutManazger for recyclerView by kotlin
 ```kotlin
 DocViewerActivity.launchDocViewer(this,docSourceType,path)
 

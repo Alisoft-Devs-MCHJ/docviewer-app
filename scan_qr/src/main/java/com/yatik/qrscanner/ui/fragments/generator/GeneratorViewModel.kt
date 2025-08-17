@@ -35,7 +35,6 @@ import com.yatik.qrscanner.models.barcode.metadata.Format
 import com.yatik.qrscanner.models.barcode.metadata.Type
 import com.yatik.qrscanner.repository.barcode_generator.GeneratorRepository
 import com.yatik.qrscanner.utils.Constants.Companion.QR_WIDTH_HEIGHT
-import com.yatik.qrscanner.utils.SingleLiveEvent
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
