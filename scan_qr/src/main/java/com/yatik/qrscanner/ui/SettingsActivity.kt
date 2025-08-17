@@ -62,7 +62,7 @@ class SettingsActivity : AppCompatActivity() {
 
             private fun goToMainActivity() {
                 startActivity(
-                    Intent(this@SettingsActivity, MainActivity1::class.java)
+                    Intent(this@SettingsActivity, QrCodeActivity::class.java)
                 )
                 finish()
             }
@@ -109,7 +109,7 @@ class SettingsActivity : AppCompatActivity() {
             windowInsets
         }
         settingsToolbar.setNavigationOnClickListener {
-            startActivity(Intent(this@SettingsActivity, MainActivity1::class.java))
+            startActivity(Intent(this@SettingsActivity, QrCodeActivity::class.java))
             finish()
         }
         this@SettingsActivity.onBackPressedDispatcher

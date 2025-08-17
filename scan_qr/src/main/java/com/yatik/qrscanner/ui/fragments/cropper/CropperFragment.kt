@@ -36,7 +36,7 @@ import com.google.android.material.snackbar.Snackbar
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.databinding.FragmentCropperBinding
-import com.yatik.qrscanner.ui.MainActivity1
+import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.ui.fragments.history.BarcodeViewModel
 import com.yatik.qrscanner.utils.Utilities
 import com.yatik.qrscanner.utils.mappers.Mapper
@@ -95,7 +95,7 @@ class CropperFragment : Fragment(), CropImageView.OnSetImageUriCompleteListener,
         }
         binding.cropperToolbar.setNavigationOnClickListener {
             requireActivity().finish()
-            requireActivity().intent = Intent(requireContext(), MainActivity1::class.java)
+            requireActivity().intent = Intent(requireContext(), QrCodeActivity::class.java)
             startActivity(requireActivity().intent)
         }
     }

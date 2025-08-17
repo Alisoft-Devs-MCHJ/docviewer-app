@@ -30,13 +30,13 @@ import com.yatik.qrscanner.utils.Utilities
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
-class MainActivity1 : AppCompatActivity() {
+class QrCodeActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        updateTheme(this@MainActivity1)
-        setContentView(R.layout.activity_main2)
+        updateTheme(this@QrCodeActivity)
+        setContentView(R.layout.activity_qr_code)
         Utilities().setSystemBars(window, this)
 
         when (intent?.action) {

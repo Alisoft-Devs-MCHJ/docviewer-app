@@ -9,25 +9,20 @@ import android.os.Bundle
 import android.os.Environment
 import android.provider.Settings
 import android.util.Log
-import android.view.View
-import android.widget.AdapterView
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
-import androidx.fragment.app.activityViewModels
-import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.findNavController
 import androidx.navigation.ui.setupWithNavController
 import com.cherry.lib.doc.DocViewerActivity
 import com.cherry.lib.doc.bean.DocSourceType
-import com.cherry.lib.doc.bean.FileType
 import com.cherry.lib.doc.util.FileUtils
 import com.cherry.permissions.lib.EasyPermissions
 import com.cherry.permissions.lib.EasyPermissions.hasPermissions
 import com.cherry.permissions.lib.annotations.AfterPermissionGranted
 import com.cherry.permissions.lib.dialogs.SettingsDialog
 import com.google.android.material.bottomnavigation.BottomNavigationView
-import com.yatik.qrscanner.ui.MainActivity1
+import com.yatik.qrscanner.ui.QrCodeActivity
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -74,7 +69,7 @@ class MainActivity : AppCompatActivity(),EasyPermissions.PermissionCallbacks  {
         //setupActionBarWithNavController(navController, appBarConfiguration)
         navView.setupWithNavController(navController)
         binding.cardScan.setOnClickListener {
-            Intent(this@MainActivity, MainActivity1::class.java).apply {
+            Intent(this@MainActivity, QrCodeActivity::class.java).apply {
                 startActivity(this)
             }
         }
