@@ -41,7 +41,7 @@ import com.yatik.qrscanner.R
 import com.yatik.qrscanner.adapters.history.HistoryAdapter
 import com.yatik.qrscanner.databinding.FragmentHistoryBinding
 import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.ui.MainActivity1
+import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.utils.Utilities
 import com.yatik.qrscanner.utils.Utilities.Companion.getColorFromAttr
 import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
@@ -76,7 +76,7 @@ class HistoryFragment : Fragment() {
 
         binding.historyToolbar.setNavigationOnClickListener {
             requireActivity().finish()
-            requireActivity().intent = Intent(requireContext(), MainActivity1::class.java)
+            requireActivity().intent = Intent(requireContext(), QrCodeActivity::class.java)
             startActivity(requireActivity().intent)
         }
 

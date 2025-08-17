@@ -41,7 +41,7 @@ import com.yatik.qrscanner.models.barcode.data.Url
 import com.yatik.qrscanner.models.barcode.data.WiFi
 import com.yatik.qrscanner.models.barcode.metadata.Format
 import com.yatik.qrscanner.models.barcode.metadata.Type
-import com.yatik.qrscanner.ui.MainActivity1
+import com.yatik.qrscanner.ui.QrCodeActivity
 import dagger.hilt.android.AndroidEntryPoint
 
 
@@ -68,7 +68,7 @@ class QRCodeGeneratorFragment : Fragment() {
 
         binding.generateQRToolbar.setNavigationOnClickListener {
             requireActivity().finish()
-            requireActivity().intent = Intent(requireContext(), MainActivity1::class.java)
+            requireActivity().intent = Intent(requireContext(), QrCodeActivity::class.java)
             startActivity(requireActivity().intent)
         }
         binding.textQrButton.setOnClickListener {

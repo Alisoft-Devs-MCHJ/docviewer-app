@@ -29,7 +29,7 @@
                 android:value="" />
         </activity>
         <activity
-            android:name=".ui.MainActivity1"
+            android:name=".ui.QrCodeActivity"
             android:theme="@style/DarkTheme"
             android:exported="true">
 

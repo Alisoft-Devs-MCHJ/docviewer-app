@@ -60,7 +60,7 @@ import com.yatik.qrscanner.models.barcode.BarcodeDetails
 import com.yatik.qrscanner.models.barcode.metadata.Format
 import com.yatik.qrscanner.models.barcode.metadata.Type
 import com.yatik.qrscanner.models.food.Product
-import com.yatik.qrscanner.ui.MainActivity1
+import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.utils.Resource
 import com.yatik.qrscanner.utils.Utilities
 import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
@@ -99,7 +99,7 @@ class DetailsFragment : Fragment() {
 
         binding.detailsToolbar.setNavigationOnClickListener {
             requireActivity().finish()
-            requireActivity().intent = Intent(requireContext(), MainActivity1::class.java)
+            requireActivity().intent = Intent(requireContext(), QrCodeActivity::class.java)
             startActivity(requireActivity().intent)
         }
 
