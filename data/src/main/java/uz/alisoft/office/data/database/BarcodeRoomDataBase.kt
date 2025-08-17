@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.database
+package uz.alisoft.office.data.database
 
 import androidx.room.AutoMigration
 import androidx.room.Database
@@ -23,14 +23,14 @@ import androidx.room.TypeConverters
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import com.google.gson.Gson
-import com.yatik.qrscanner.database.converters.BarcodeTypeConverter
-import com.yatik.qrscanner.database.converters.NutrimentsTypeConverter
-import com.yatik.qrscanner.database.converters.NutriscoreTypeConverter
-import com.yatik.qrscanner.models.BarcodeData
-import com.yatik.qrscanner.models.UrlPreviewData
-import com.yatik.qrscanner.models.barcode.BarcodeEntity
-import com.yatik.qrscanner.models.food.ProductEntity
-import com.yatik.qrscanner.utils.mappers.Mapper
+import uz.alisoft.office.data.database.converters.BarcodeTypeConverter
+import uz.alisoft.office.data.database.converters.NutrimentsTypeConverter
+import uz.alisoft.office.data.database.converters.NutriscoreTypeConverter
+import uz.alisoft.office.data.models.BarcodeData
+import uz.alisoft.office.data.models.UrlPreviewData
+import uz.alisoft.office.data.models.barcode.BarcodeEntity
+import uz.alisoft.office.data.models.food.ProductEntity
+import uz.alisoft.office.data.utils.mappers.Mapper
 
 @Database(
     version = 5,

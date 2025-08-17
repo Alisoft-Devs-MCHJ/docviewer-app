@@ -1,7 +1,7 @@
-package uz.alisoft.office.utils.mappers
+package uz.alisoft.office.data.utils.mappers
 
-import uz.alisoft.office.models.food.Product
-import uz.alisoft.office.models.food.ProductEntity
+import uz.alisoft.office.data.models.food.Product
+import uz.alisoft.office.data.models.food.ProductEntity
 
 /*
  * Copyright 2023 Yatik

@@ -1,4 +1,4 @@
-package uz.alisoft.office.repository.barcode_generator
+package uz.alisoft.office.data.repository.barcode_generator
 
 import android.content.ContentValues
 import android.content.Context

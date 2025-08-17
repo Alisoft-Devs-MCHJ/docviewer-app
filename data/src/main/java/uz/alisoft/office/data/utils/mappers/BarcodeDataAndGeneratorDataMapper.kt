@@ -1,7 +1,7 @@
-package uz.alisoft.office.utils.mappers
+package uz.alisoft.office.data.utils.mappers
 
-import uz.alisoft.office.models.BarcodeData
-import uz.alisoft.office.models.GeneratorData
+import uz.alisoft.office.data.models.BarcodeData
+import uz.alisoft.office.data.models.GeneratorData
 
 /*
  * Copyright 2023 Yatik

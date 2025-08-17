@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.repository.details
+package uz.alisoft.office.data.repository.details
 
-import com.yatik.qrscanner.models.UrlPreviewData
-import com.yatik.qrscanner.models.food.Product
-import com.yatik.qrscanner.utils.Resource
+import uz.alisoft.office.data.models.UrlPreviewData
+import uz.alisoft.office.data.models.food.Product
+import uz.alisoft.office.data.utils.Resource
 import kotlinx.coroutines.flow.Flow
 
 interface DetailsRepository {

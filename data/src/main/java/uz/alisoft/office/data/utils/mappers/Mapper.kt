@@ -14,25 +14,25 @@
  * limitations under the License.
  */
 
-package uz.alisoft.office.utils.mappers
+package uz.alisoft.office.data.utils.mappers
 
 import android.os.Build
 import com.google.gson.Gson
 import com.google.mlkit.vision.barcode.common.Barcode
-import uz.alisoft.office.models.BarcodeData
-import uz.alisoft.office.models.barcode.BarcodeDetails
-import uz.alisoft.office.models.barcode.data.CalendarEvent
-import uz.alisoft.office.models.barcode.data.Contact
-import uz.alisoft.office.models.barcode.data.ContactType
-import uz.alisoft.office.models.barcode.data.Email
-import uz.alisoft.office.models.barcode.data.Geo
-import uz.alisoft.office.models.barcode.data.Phone
-import uz.alisoft.office.models.barcode.data.Security
-import uz.alisoft.office.models.barcode.data.Sms
-import uz.alisoft.office.models.barcode.data.Url
-import uz.alisoft.office.models.barcode.data.WiFi
-import uz.alisoft.office.models.barcode.metadata.Format
-import uz.alisoft.office.models.barcode.metadata.Type
+import uz.alisoft.office.data.models.BarcodeData
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.data.CalendarEvent
+import uz.alisoft.office.data.models.barcode.data.Contact
+import uz.alisoft.office.data.models.barcode.data.ContactType
+import uz.alisoft.office.data.models.barcode.data.Email
+import uz.alisoft.office.data.models.barcode.data.Geo
+import uz.alisoft.office.data.models.barcode.data.Phone
+import uz.alisoft.office.data.models.barcode.data.Security
+import uz.alisoft.office.data.models.barcode.data.Sms
+import uz.alisoft.office.data.models.barcode.data.Url
+import uz.alisoft.office.data.models.barcode.data.WiFi
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
 import java.text.SimpleDateFormat
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter

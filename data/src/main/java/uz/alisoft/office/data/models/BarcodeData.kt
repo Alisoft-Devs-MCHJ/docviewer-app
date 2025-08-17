@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.models
+package uz.alisoft.office.data.models
 
 import android.os.Parcelable
 import androidx.annotation.Keep

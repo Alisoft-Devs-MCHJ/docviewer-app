@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package uz.alisoft.office.daa.utils
+package uz.alisoft.office.data.utils
 
 import android.annotation.SuppressLint
 import android.app.PendingIntent

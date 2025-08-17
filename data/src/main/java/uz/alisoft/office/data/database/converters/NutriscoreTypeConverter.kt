@@ -1,8 +1,8 @@
-package com.yatik.qrscanner.database.converters
+package uz.alisoft.office.data.database.converters
 
 import androidx.room.TypeConverter
 import com.google.gson.Gson
-import com.yatik.qrscanner.models.food.NutriscoreData
+import uz.alisoft.office.data.models.food.NutriscoreData
 
 /*
  * Copyright 2023 Yatik

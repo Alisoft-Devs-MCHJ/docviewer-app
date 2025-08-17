@@ -1,10 +1,10 @@
-package com.yatik.qrscanner.di
+package uz.alisoft.office.data.di
 
 import android.content.Context
 import com.yatik.qrscanner.network.UrlPreviewApi
 import com.yatik.qrscanner.network.food.FoodApi
-import com.yatik.qrscanner.utils.connectivity.ConnectivityHelper
-import com.yatik.qrscanner.utils.connectivity.DefaultConnectivityHelper
+import uz.alisoft.office.data.utils.connectivity.ConnectivityHelper
+import uz.alisoft.office.data.utils.connectivity.DefaultConnectivityHelper
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

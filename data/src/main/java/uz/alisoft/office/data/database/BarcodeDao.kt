@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.database
+package uz.alisoft.office.data.database
 
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.BarcodeEntity
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.BarcodeEntity
 
 @Dao
 interface BarcodeDao {

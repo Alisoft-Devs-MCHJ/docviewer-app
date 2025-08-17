@@ -1,4 +1,4 @@
-package com.yatik.qrscanner.models.food
+package uz.alisoft.office.data.models.food
 
 import androidx.annotation.Keep
 import com.google.gson.annotations.SerializedName

@@ -34,8 +34,7 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.core.content.ContextCompat
-import com.yatik.qrscanner.R
-import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
+import uz.alisoft.office.data.R
 
 /**
  * Displays a rating dialog to the user, allowing them to provide feedback and ratings.

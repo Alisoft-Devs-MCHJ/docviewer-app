@@ -3,9 +3,9 @@ package uz.alisoft.office.data.utils
 import android.content.Context
 import android.widget.TextView
 import com.google.android.material.color.MaterialColors.getColor
-import com.yatik.qrscanner.R
-import com.yatik.qrscanner.models.food.Product
-import com.yatik.qrscanner.models.food.TableRowData
+import uz.alisoft.office.data.R
+import uz.alisoft.office.data.models.food.Product
+import uz.alisoft.office.data.models.food.TableRowData
 
 /*
  * Copyright 2023 Yatik

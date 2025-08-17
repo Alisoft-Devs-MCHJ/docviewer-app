@@ -1,9 +1,11 @@
 package uz.alisoft.office.data.utils
 
 import android.app.Activity
+import android.preference.PreferenceManager
 import androidx.preference.PreferenceManager
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.utils.Utilities.Companion.isSystemThemeLight
+import uz.alisoft.office.data.R
 
 /*
  * Copyright 2023 Yatik

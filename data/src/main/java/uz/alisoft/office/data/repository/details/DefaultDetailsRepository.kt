@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package uz.alisoft.office.repository.details
+package uz.alisoft.office.data.repository.details
 
 import uz.alisoft.office.database.FoodDao
 import uz.alisoft.office.database.UrlPreviewDao

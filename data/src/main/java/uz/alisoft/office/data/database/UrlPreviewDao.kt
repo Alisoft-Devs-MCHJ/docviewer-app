@@ -1,10 +1,10 @@
-package com.yatik.qrscanner.database
+package uz.alisoft.office.data.database
 
 import androidx.room.Dao
 import androidx.room.Delete
 import androidx.room.Query
 import androidx.room.Upsert
-import com.yatik.qrscanner.models.UrlPreviewData
+import uz.alisoft.office.data.models.UrlPreviewData
 
 /*
  * Copyright 2023 Yatik

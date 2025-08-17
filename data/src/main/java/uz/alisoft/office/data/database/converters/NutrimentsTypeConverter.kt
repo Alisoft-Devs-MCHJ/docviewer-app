@@ -1,10 +1,10 @@
-package com.yatik.qrscanner.database.converters
+package uz.alisoft.office.data.database.converters
 
 import androidx.room.TypeConverter
 import com.google.gson.Gson
 import com.google.gson.JsonSyntaxException
-import com.yatik.qrscanner.models.food.Nutriments
-import com.yatik.qrscanner.utils.handleMalformedNutrimentsJson
+import uz.alisoft.office.data.models.food.Nutriments
+import uz.alisoft.office.data.utils.handleMalformedNutrimentsJson
 
 /*
  * Copyright 2023 Yatik

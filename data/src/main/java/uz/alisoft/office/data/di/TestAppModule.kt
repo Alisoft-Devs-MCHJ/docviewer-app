@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.di
+package uz.alisoft.office.data.di
 
 import android.content.Context
 import androidx.room.Room
-import com.yatik.qrscanner.database.BarcodeRoomDataBase
+import uz.alisoft.office.data.database.BarcodeRoomDataBase
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

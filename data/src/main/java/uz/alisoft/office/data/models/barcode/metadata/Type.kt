@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.models.barcode.metadata
+package uz.alisoft.office.data.models.barcode.metadata
 
 import androidx.annotation.Keep
 import com.google.gson.annotations.SerializedName

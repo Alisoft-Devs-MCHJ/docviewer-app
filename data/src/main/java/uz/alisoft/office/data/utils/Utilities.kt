@@ -24,6 +24,7 @@ import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
+import android.preference.PreferenceManager
 import android.view.Window
 import android.widget.Toast
 import androidx.annotation.AttrRes
@@ -39,7 +40,7 @@ import com.google.mlkit.vision.barcode.BarcodeScannerOptions
 import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.common.InputImage
-import com.yatik.qrscanner.R
+import uz.alisoft.office.data.R
 import java.io.IOException
 
 class Utilities {

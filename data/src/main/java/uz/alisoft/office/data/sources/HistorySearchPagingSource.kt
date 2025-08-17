@@ -18,8 +18,8 @@ package uz.alisoft.office.data.paging.sources
 
 import androidx.paging.PagingSource
 import androidx.paging.PagingState
-import com.yatik.qrscanner.database.BarcodeDao
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.database.BarcodeDao
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
 
 class HistorySearchPagingSource(
     private val barcodeDao: BarcodeDao,

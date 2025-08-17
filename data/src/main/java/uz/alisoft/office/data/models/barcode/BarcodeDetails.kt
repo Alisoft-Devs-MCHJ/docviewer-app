@@ -14,20 +14,20 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.models.barcode
+package uz.alisoft.office.data.models.barcode
 
 import android.os.Parcelable
 import androidx.annotation.Keep
-import com.yatik.qrscanner.models.barcode.data.CalendarEvent
-import com.yatik.qrscanner.models.barcode.data.Contact
-import com.yatik.qrscanner.models.barcode.data.Email
-import com.yatik.qrscanner.models.barcode.data.Geo
-import com.yatik.qrscanner.models.barcode.data.Phone
-import com.yatik.qrscanner.models.barcode.data.Sms
-import com.yatik.qrscanner.models.barcode.data.Url
-import com.yatik.qrscanner.models.barcode.data.WiFi
-import com.yatik.qrscanner.models.barcode.metadata.Format
-import com.yatik.qrscanner.models.barcode.metadata.Type
+import uz.alisoft.office.data.models.barcode.data.CalendarEvent
+import uz.alisoft.office.data.models.barcode.data.Contact
+import uz.alisoft.office.data.models.barcode.data.Email
+import uz.alisoft.office.data.models.barcode.data.Geo
+import uz.alisoft.office.data.models.barcode.data.Phone
+import uz.alisoft.office.data.models.barcode.data.Sms
+import uz.alisoft.office.data.models.barcode.data.Url
+import uz.alisoft.office.data.models.barcode.data.WiFi
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
 import kotlinx.parcelize.Parcelize
 
 /**

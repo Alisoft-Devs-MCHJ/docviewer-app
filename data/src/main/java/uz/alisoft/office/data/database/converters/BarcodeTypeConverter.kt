@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.database.converters
+package uz.alisoft.office.data.database.converters
 
 import androidx.room.TypeConverter
 import com.google.gson.Gson
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
 
 class BarcodeTypeConverter {
 

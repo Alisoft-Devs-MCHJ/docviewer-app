@@ -14,18 +14,18 @@
  * limitations under the License.
  */
 
-package com.yatik.qrscanner.repository.history
+package uz.alisoft.office.data.repository.history
 
 import androidx.paging.Pager
 import androidx.paging.PagingConfig
 import androidx.paging.PagingData
-import com.yatik.qrscanner.database.BarcodeDao
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.BarcodeEntity
-import com.yatik.qrscanner.paging.sources.HistoryPagingSource
-import com.yatik.qrscanner.paging.sources.HistorySearchPagingSource
-import com.yatik.qrscanner.utils.Constants
-import com.yatik.qrscanner.utils.mappers.Mapper
+import uz.alisoft.office.data.database.BarcodeDao
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.BarcodeEntity
+import uz.alisoft.office.data.paging.sources.HistoryPagingSource
+import uz.alisoft.office.data.paging.sources.HistorySearchPagingSource
+import uz.alisoft.office.data.utils.Constants
+import uz.alisoft.office.data.utils.mappers.Mapper
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
