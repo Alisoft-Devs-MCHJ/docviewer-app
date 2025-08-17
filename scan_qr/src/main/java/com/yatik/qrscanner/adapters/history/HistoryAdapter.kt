@@ -27,9 +27,9 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.button.MaterialButton
 import com.yatik.qrscanner.R
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.metadata.Format
-import com.yatik.qrscanner.models.barcode.metadata.Type
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
 
 class HistoryAdapter :
     PagingDataAdapter<BarcodeDetails, HistoryAdapter.BarcodeDataViewHolder>(DiffCallback) {

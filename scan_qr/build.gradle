@@ -122,8 +122,8 @@ dependencies {
     implementation libs.browser
 
     // Paging Components
-    //implementation libs.paging.runtime.ktx
-    //implementation libs.room.paging
+    implementation libs.paging.runtime.ktx
+    implementation libs.room.paging
     testImplementation libs.paging.common.ktx
 
     // To test coroutines
