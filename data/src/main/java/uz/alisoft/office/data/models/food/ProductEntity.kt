@@ -5,8 +5,8 @@ import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 import androidx.room.TypeConverters
-import com.yatik.qrscanner.database.converters.NutrimentsTypeConverter
-import com.yatik.qrscanner.database.converters.NutriscoreTypeConverter
+import uz.alisoft.office.data.database.converters.NutrimentsTypeConverter
+import uz.alisoft.office.data.database.converters.NutriscoreTypeConverter
 
 @Keep
 @Entity(tableName = "food_product")

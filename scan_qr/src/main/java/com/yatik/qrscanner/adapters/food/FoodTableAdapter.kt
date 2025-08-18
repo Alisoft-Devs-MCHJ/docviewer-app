@@ -8,7 +8,7 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.RecyclerView.ViewHolder
 import com.google.android.material.color.MaterialColors.getColor
 import com.yatik.qrscanner.R
-import com.yatik.qrscanner.models.food.TableRowData
+import uz.alisoft.office.data.models.food.TableRowData
 
 /*
  * Copyright 2023 Yatik

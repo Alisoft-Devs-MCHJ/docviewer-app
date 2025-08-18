@@ -17,6 +17,7 @@ import androidx.navigation.ui.setupWithNavController
 import com.cherry.lib.doc.DocViewerActivity
 import com.cherry.lib.doc.bean.DocSourceType
 import com.cherry.lib.doc.util.FileUtils
+import com.cherry.lib.doc.util.setStatusBarColor
 import com.cherry.permissions.lib.EasyPermissions
 import com.cherry.permissions.lib.EasyPermissions.hasPermissions
 import com.cherry.permissions.lib.annotations.AfterPermissionGranted
@@ -33,7 +34,6 @@ import uz.alisoft.office.databinding.ActivityMainHBinding
 import uz.alisoft.office.ui.home.HomeViewModel
 import uz.alisoft.office.util.BasicSet
 import uz.alisoft.office.util.WordUtils
-import uz.alisoft.office.util.setStatusBarColor
 import java.io.File
 import java.io.FileOutputStream
 import kotlin.getValue

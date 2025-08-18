@@ -60,7 +60,7 @@ import com.yatik.qrscanner.utils.Constants
 import com.yatik.qrscanner.utils.Constants.Companion.SHEET_PEEK_VAL
 import com.yatik.qrscanner.utils.PermissionHelper
 import com.yatik.qrscanner.utils.Utilities
-import com.yatik.qrscanner.utils.mappers.Mapper
+import uz.alisoft.office.data.utils.mappers.Mapper
 import com.yatik.qrscanner.utils.ratingDialog
 import dagger.hilt.android.AndroidEntryPoint
 import java.util.concurrent.ExecutionException

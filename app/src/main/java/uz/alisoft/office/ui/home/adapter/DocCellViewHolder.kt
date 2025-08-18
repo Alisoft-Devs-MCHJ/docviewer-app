@@ -95,6 +95,9 @@ class DocCellViewHolder(
         binding.root.setOnClickListener {
             listener.onItemClick(data?.path?:"")
         }
+        binding.cardview.setOnClickListener {
+            listener.onItemClick(data?.path?:"")
+        }
     }
 
     interface IDocCellListener{

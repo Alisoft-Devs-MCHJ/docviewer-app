@@ -39,7 +39,7 @@ import com.yatik.qrscanner.databinding.FragmentCropperBinding
 import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.ui.fragments.history.BarcodeViewModel
 import com.yatik.qrscanner.utils.Utilities
-import com.yatik.qrscanner.utils.mappers.Mapper
+import uz.alisoft.office.data.utils.mappers.Mapper
 import java.io.File
 
 class CropperFragment : Fragment(), CropImageView.OnSetImageUriCompleteListener,

@@ -60,7 +60,7 @@
         tools:layout="@layout/fragment_generator">
         <argument
             android:name="barcodeDetails"
-            app:argType="com.yatik.qrscanner.models.barcode.BarcodeDetails" />
+            app:argType="uz.alisoft.office.data.models.barcode.BarcodeDetails" />
     </fragment>
     <fragment
         android:id="@+id/detailsFragment"
@@ -74,7 +74,7 @@
             app:popEnterAnim="@anim/slide_in_left" />
         <argument
             android:name="barcodeDetails"
-            app:argType="com.yatik.qrscanner.models.barcode.BarcodeDetails" />
+            app:argType="uz.alisoft.office.data.models.barcode.BarcodeDetails" />
     </fragment>
     <fragment
         android:id="@+id/cropperFragment"

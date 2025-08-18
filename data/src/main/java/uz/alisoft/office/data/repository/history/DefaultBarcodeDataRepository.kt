@@ -42,8 +42,8 @@ class DefaultBarcodeDataRepository @Inject constructor(
 
     override fun getPagingDataStream(itemsPerPage: Int): Flow<PagingData<BarcodeDetails>> {
         return Pager(
-            config = PagingConfig(pageSize = Constants.ITEMS_PER_PAGE)
-        ) { getHistoryPagingSource(Constants.ITEMS_PER_PAGE) }
+            config = PagingConfig(pageSize = ITEMS_PER_PAGE)
+        ) { getHistoryPagingSource(ITEMS_PER_PAGE) }
             .flow
     }
 
@@ -110,4 +110,7 @@ class DefaultBarcodeDataRepository @Inject constructor(
         return searchHistoryPagingSource!!
     }
 
+    companion object{
+        private const val ITEMS_PER_PAGE = 50
+    }
 }

@@ -1,4 +1,4 @@
-package com.yatik.qrscanner.network
+package uz.alisoft.office.data.network
 
 import okhttp3.ResponseBody
 import retrofit2.Response

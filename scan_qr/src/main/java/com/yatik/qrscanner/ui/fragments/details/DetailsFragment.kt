@@ -56,12 +56,12 @@ import coil.transform.RoundedCornersTransformation
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.adapters.food.FoodTableAdapter
 import com.yatik.qrscanner.databinding.FragmentDetailsBinding
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.metadata.Format
-import com.yatik.qrscanner.models.barcode.metadata.Type
-import com.yatik.qrscanner.models.food.Product
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
+import uz.alisoft.office.data.models.food.Product
 import com.yatik.qrscanner.ui.QrCodeActivity
-import com.yatik.qrscanner.utils.Resource
+import uz.alisoft.office.data.utils.Resource
 import com.yatik.qrscanner.utils.Utilities
 import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
 import com.yatik.qrscanner.utils.afterWiFiSavingDialog
@@ -181,7 +181,7 @@ class DetailsFragment : Fragment() {
                             binding.typeIcon.setImageResource(R.drawable.upi_24)
                             binding.typeText.text = getString(R.string.upi)
                             binding.launchButton.setOnClickListener {
-                                payViaUPI(barcodeDetails.text)
+                               // payViaUPI(barcodeDetails.text)
                             }
                         } else {
                             binding.typeIcon.setImageResource(R.drawable.outline_text_icon)

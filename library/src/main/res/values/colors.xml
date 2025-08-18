@@ -6,6 +6,7 @@
     <color name="purple_500">@color/colorPrimary</color>
     <color name="purple_700">#b0b3b9</color>
     <color name="black">#FF000000</color>
+    <color name="text_gray">#707477</color>
     <color name="white">#FFFFFFFF</color>
     <color name="bottom_color">#01a5b8</color>
     <color name="background">#b0b3b9</color>

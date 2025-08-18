@@ -15,6 +15,9 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
+        ksp {
+            arg("room.schemaLocation", "$projectDir/schemas")
+        }
     }
 
     buildTypes {
@@ -61,4 +64,10 @@ dependencies {
     // Paging Components
     implementation(libs.paging.runtime.ktx)
     implementation(libs.room.paging)
+
+    // Jsoup to parse HTML response
+    implementation(libs.jsoup)
+
+    // Google Barcode scanning ML-kit
+    implementation(libs.barcode.scanning)
 }

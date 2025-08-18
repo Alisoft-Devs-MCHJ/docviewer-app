@@ -16,18 +16,17 @@
 
 package uz.alisoft.office.data.repository.details
 
-import uz.alisoft.office.database.FoodDao
-import uz.alisoft.office.database.UrlPreviewDao
-import uz.alisoft.office.models.UrlPreviewData
-import uz.alisoft.office.models.food.FoodResponse
-import uz.alisoft.office.models.food.Product
-import uz.alisoft.office.network.UrlPreviewApi
-import uz.alisoft.office.network.food.FoodApi
-import uz.alisoft.office.utils.Constants.Companion.PRODUCT_CACHE_TIME
-import uz.alisoft.office.utils.Resource
-import uz.alisoft.office.utils.connectivity.ConnectivityHelper
-import uz.alisoft.office.utils.mappers.productEntityToProduct
-import uz.alisoft.office.utils.mappers.productToProductEntity
+import uz.alisoft.office.data.database.FoodDao
+import uz.alisoft.office.data.database.UrlPreviewDao
+import uz.alisoft.office.data.models.UrlPreviewData
+import uz.alisoft.office.data.models.food.FoodResponse
+import uz.alisoft.office.data.models.food.Product
+import uz.alisoft.office.data.network.UrlPreviewApi
+import uz.alisoft.office.data.network.food.FoodApi
+import uz.alisoft.office.data.utils.Resource
+import uz.alisoft.office.data.utils.connectivity.ConnectivityHelper
+import uz.alisoft.office.data.utils.mappers.productEntityToProduct
+import uz.alisoft.office.data.utils.mappers.productToProductEntity
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -202,4 +201,7 @@ class DefaultDetailsRepository @Inject constructor(
         }
     }
 
+    companion object{
+        const val PRODUCT_CACHE_TIME=1000
+    }
 }

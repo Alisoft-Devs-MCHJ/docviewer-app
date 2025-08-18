@@ -1,4 +1,4 @@
-package uz.alisoft.office.util
+package com.cherry.lib.doc.util
 
 import android.graphics.Color
 import android.os.Build

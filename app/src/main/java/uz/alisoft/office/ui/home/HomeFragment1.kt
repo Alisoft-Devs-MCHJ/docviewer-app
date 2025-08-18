@@ -29,6 +29,7 @@ import uz.alisoft.office.R
 import uz.alisoft.office.databinding.FragmentHome1Binding
 import uz.alisoft.office.ui.home.adapter.DocCellViewHolder
 import uz.alisoft.office.util.DocUtil
+import uz.alisoft.office.util.widget.BounceEdgeEffectFactory
 
 class HomeFragment1 : Fragment(),OnClickListener,DocCellViewHolder.IDocCellListener {
 
@@ -62,7 +63,8 @@ class HomeFragment1 : Fragment(),OnClickListener,DocCellViewHolder.IDocCellListe
             v.updatePadding(top = statusBarHeight)
             insets
         }
-        binding.mRvDoc.adapter = mDocAdapter
+        binding.include.mRvDoc.adapter = mDocAdapter
+        binding.include.mRvDoc.edgeEffectFactory = BounceEdgeEffectFactory()
         viewModel.liveData.observe(viewLifecycleOwner,observerData)
     }
 

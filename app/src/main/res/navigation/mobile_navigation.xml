@@ -9,7 +9,7 @@
         android:id="@+id/navigation_home"
         android:name="uz.alisoft.office.ui.home.HomeFragment1"
         android:label="@string/menu_home"
-        tools:layout="@layout/fragment_home1"
+        tools:layout="@layout/home_content"
         />
     <fragment
         android:id="@+id/navigation_projects"

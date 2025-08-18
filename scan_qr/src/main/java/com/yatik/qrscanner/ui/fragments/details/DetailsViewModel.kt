@@ -23,11 +23,11 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.yatik.qrscanner.models.UrlPreviewData
-import com.yatik.qrscanner.models.food.Product
-import com.yatik.qrscanner.repository.details.DetailsRepository
-import com.yatik.qrscanner.utils.Resource
-import com.yatik.qrscanner.utils.connectivity.ConnectivityHelper
+import uz.alisoft.office.data.models.UrlPreviewData
+import uz.alisoft.office.data.models.food.Product
+import uz.alisoft.office.data.repository.details.DetailsRepository
+import uz.alisoft.office.data.utils.Resource
+import uz.alisoft.office.data.utils.connectivity.ConnectivityHelper
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
 import javax.inject.Inject
