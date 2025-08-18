@@ -1,6 +1,6 @@
-package com.yatik.qrscanner.network.food
+package uz.alisoft.office.data.network.food
 
-import com.yatik.qrscanner.models.food.FoodResponse
+import uz.alisoft.office.data.models.food.FoodResponse
 import retrofit2.Response
 import retrofit2.http.GET
 import retrofit2.http.Path

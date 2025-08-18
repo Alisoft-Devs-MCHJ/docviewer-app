@@ -30,16 +30,16 @@ import com.google.zxing.oned.EAN13Writer
 import com.google.zxing.oned.EAN8Writer
 import com.google.zxing.oned.UPCAWriter
 import com.google.zxing.oned.UPCEWriter
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.metadata.Format
-import com.yatik.qrscanner.models.barcode.metadata.Type
-import com.yatik.qrscanner.repository.barcode_generator.GeneratorRepository
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
+import uz.alisoft.office.data.repository.barcode_generator.GeneratorRepository
 import com.yatik.qrscanner.utils.Constants.Companion.QR_WIDTH_HEIGHT
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.util.*
+import uz.alisoft.office.data.utils.SingleLiveEvent
 import javax.inject.Inject
 
 @HiltViewModel

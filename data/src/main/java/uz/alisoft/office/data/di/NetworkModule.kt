@@ -1,8 +1,8 @@
 package uz.alisoft.office.data.di
 
 import android.content.Context
-import com.yatik.qrscanner.network.UrlPreviewApi
-import com.yatik.qrscanner.network.food.FoodApi
+import uz.alisoft.office.data.network.UrlPreviewApi
+import uz.alisoft.office.data.network.food.FoodApi
 import uz.alisoft.office.data.utils.connectivity.ConnectivityHelper
 import uz.alisoft.office.data.utils.connectivity.DefaultConnectivityHelper
 import dagger.Module

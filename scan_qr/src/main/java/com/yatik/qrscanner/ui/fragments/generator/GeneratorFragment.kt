@@ -37,10 +37,10 @@ import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.navArgs
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.databinding.FragmentGeneratorBinding
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.data.WiFi
-import com.yatik.qrscanner.models.barcode.metadata.Format
-import com.yatik.qrscanner.models.barcode.metadata.Type
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.data.WiFi
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
 import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
 import dagger.hilt.android.AndroidEntryPoint

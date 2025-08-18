@@ -126,7 +126,3 @@ fun setNutriColor(context: Context, textView: TextView, value: String?) {
 
 fun isBookBarcode(barcode: String): Boolean =
     barcode.startsWith("978")
-
-fun handleMalformednutrimentsJson(malformedJson: String): String =
-    malformedJson.replace("unit\":,", "unit\":\"   --   \",")
-        .replace(":,", ":-1,")

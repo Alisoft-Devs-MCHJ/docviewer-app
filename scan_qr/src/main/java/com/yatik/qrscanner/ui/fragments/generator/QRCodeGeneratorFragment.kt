@@ -33,14 +33,14 @@ import com.google.android.material.button.MaterialButton
 import com.google.android.material.textfield.TextInputEditText
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.databinding.FragmentQrCodeGeneratorBinding
-import com.yatik.qrscanner.models.barcode.BarcodeDetails
-import com.yatik.qrscanner.models.barcode.data.Phone
-import com.yatik.qrscanner.models.barcode.data.Security
-import com.yatik.qrscanner.models.barcode.data.Sms
-import com.yatik.qrscanner.models.barcode.data.Url
-import com.yatik.qrscanner.models.barcode.data.WiFi
-import com.yatik.qrscanner.models.barcode.metadata.Format
-import com.yatik.qrscanner.models.barcode.metadata.Type
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
+import uz.alisoft.office.data.models.barcode.data.Phone
+import uz.alisoft.office.data.models.barcode.data.Security
+import uz.alisoft.office.data.models.barcode.data.Sms
+import uz.alisoft.office.data.models.barcode.data.Url
+import uz.alisoft.office.data.models.barcode.data.WiFi
+import uz.alisoft.office.data.models.barcode.metadata.Format
+import uz.alisoft.office.data.models.barcode.metadata.Type
 import com.yatik.qrscanner.ui.QrCodeActivity
 import dagger.hilt.android.AndroidEntryPoint
 
