@@ -62,7 +62,7 @@ class HomeFragment1 : Fragment(),OnClickListener,DocCellViewHolder.IDocCellListe
             v.updatePadding(top = statusBarHeight)
             insets
         }
-        binding.mRvDoc.adapter = mDocAdapter
+        binding.include.mRvDoc.adapter = mDocAdapter
         viewModel.liveData.observe(viewLifecycleOwner,observerData)
     }
 
