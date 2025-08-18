@@ -4,9 +4,13 @@ import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
 import com.cherry.lib.doc.bean.DocEngine
 import com.cherry.lib.doc.databinding.ActivityDocViewerBinding
 import com.cherry.lib.doc.util.Constant
+import com.cherry.lib.doc.util.setStatusBarColor
 
 open class DocViewerActivity : AppCompatActivity() {
     private val TAG = "DocViewerActivity"
@@ -36,6 +40,12 @@ open class DocViewerActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityDocViewerBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+            val statusBarHeight = insets.getInsets(WindowInsetsCompat.Type.statusBars()).top
+            v.updatePadding(top = statusBarHeight)
+            insets
+        }
+        setStatusBarColor(R.color.white, R.color.black, false)
         initView()
         initData(intent)
     }
