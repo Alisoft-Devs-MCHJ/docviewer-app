@@ -4,8 +4,8 @@ import android.content.Context
 import android.widget.TextView
 import com.google.android.material.color.MaterialColors.getColor
 import com.yatik.qrscanner.R
-import com.yatik.qrscanner.models.food.Product
-import com.yatik.qrscanner.models.food.TableRowData
+import uz.alisoft.office.data.models.food.Product
+import uz.alisoft.office.data.models.food.TableRowData
 
 /*
  * Copyright 2023 Yatik
@@ -35,29 +35,29 @@ fun foodTableRowsList(product: Product): List<TableRowData> {
         if (product.nutriscoreData?.isBeverage == 1 || product.nutriscoreData?.isWater == 1) "mL"
         else "grams"
 
-    val energyKcal100g = setValOrDash(nutriments.energyKcal100g.toString(), "kcal")
-    val energyServing = setValOrDash(nutriments.energyKcalServing.toString(), "kcal")
+    val energyKcal100g = setValOrDash(nutriments?.energyKcal100g.toString(), "kcal")
+    val energyServing = setValOrDash(nutriments?.energyKcalServing.toString(), "kcal")
 
-    val carb100g = setValOrDash(nutriments.carbohydrates100g.toString(), unit)
-    val carbServing = setValOrDash(nutriments.carbohydratesServing.toString(), unit)
+    val carb100g = setValOrDash(nutriments?.carbohydrates100g.toString(), unit)
+    val carbServing = setValOrDash(nutriments?.carbohydratesServing.toString(), unit)
 
-    val fat100g = setValOrDash(nutriments.fat100g.toString(), unit)
-    val fatServing = setValOrDash(nutriments.fatServing.toString(), unit)
+    val fat100g = setValOrDash(nutriments?.fat100g.toString(), unit)
+    val fatServing = setValOrDash(nutriments?.fatServing.toString(), unit)
 
-    val sugar100g = setValOrDash(nutriments.sugars100g.toString(), unit)
-    val sugarServing = setValOrDash(nutriments.sugarServing.toString(), unit)
+    val sugar100g = setValOrDash(nutriments?.sugars100g.toString(), unit)
+    val sugarServing = setValOrDash(nutriments?.sugarServing.toString(), unit)
 
-    val fiber100g = setValOrDash(nutriments.fiber100g.toString(), unit)
-    val fiberServing = setValOrDash(nutriments.fiberServing.toString(), unit)
+    val fiber100g = setValOrDash(nutriments?.fiber100g.toString(), unit)
+    val fiberServing = setValOrDash(nutriments?.fiberServing.toString(), unit)
 
-    val proteins100g = setValOrDash(nutriments.proteins100g.toString(), unit)
-    val proteinsServing = setValOrDash(nutriments.proteinsServing.toString(), unit)
+    val proteins100g = setValOrDash(nutriments?.proteins100g.toString(), unit)
+    val proteinsServing = setValOrDash(nutriments?.proteinsServing.toString(), unit)
 
-    val salt100g = setValOrDash(nutriments.salt100g.toString(), unit)
-    val saltServing = setValOrDash(nutriments.saltServing.toString(), unit)
+    val salt100g = setValOrDash(nutriments?.salt100g.toString(), unit)
+    val saltServing = setValOrDash(nutriments?.saltServing.toString(), unit)
 
-    val sodium100g = setValOrDash(nutriments.sodium100g.toString(), unit)
-    val sodiumServing = setValOrDash(nutriments.sodiumServing.toString(), unit)
+    val sodium100g = setValOrDash(nutriments?.sodium100g.toString(), unit)
+    val sodiumServing = setValOrDash(nutriments?.sodiumServing.toString(), unit)
 
     return listOf(
         TableRowData("Energy", energyKcal100g, energyServing),
@@ -127,6 +127,6 @@ fun setNutriColor(context: Context, textView: TextView, value: String?) {
 fun isBookBarcode(barcode: String): Boolean =
     barcode.startsWith("978")
 
-fun handleMalformedNutrimentsJson(malformedJson: String): String =
+fun handleMalformednutrimentsJson(malformedJson: String): String =
     malformedJson.replace("unit\":,", "unit\":\"   --   \",")
         .replace(":,", ":-1,")

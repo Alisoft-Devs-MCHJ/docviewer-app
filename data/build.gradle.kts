@@ -57,4 +57,8 @@ dependencies {
     implementation(libs.room.ktx)
     ksp(libs.room.compiler)
     annotationProcessor(libs.room.compiler)
+
+    // Paging Components
+    implementation(libs.paging.runtime.ktx)
+    implementation(libs.room.paging)
 }

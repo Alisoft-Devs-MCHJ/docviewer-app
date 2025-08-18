@@ -1,7 +1,7 @@
 package com.yatik.qrscanner.utils.mappers
 
-import com.yatik.qrscanner.models.BarcodeData
-import com.yatik.qrscanner.models.GeneratorData
+import uz.alisoft.office.data.models.BarcodeData
+import uz.alisoft.office.data.models.GeneratorData
 
 /*
  * Copyright 2023 Yatik
