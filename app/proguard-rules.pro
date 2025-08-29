@@ -34,4 +34,4 @@
 #-keep class kotlin.reflect.** { *; }
 #
 ## Keep custom classes if needed
-#-keep class uz.alisoft.** { *; }
+-keep class uz.alisoft.** { *; }
