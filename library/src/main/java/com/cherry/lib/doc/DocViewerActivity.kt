@@ -11,6 +11,7 @@ import com.cherry.lib.doc.bean.DocEngine
 import com.cherry.lib.doc.databinding.ActivityDocViewerBinding
 import com.cherry.lib.doc.util.Constant
 import com.cherry.lib.doc.util.setStatusBarColor
+import uz.alisoft.office.AppColor
 
 open class DocViewerActivity : AppCompatActivity() {
     private val TAG = "DocViewerActivity"
@@ -45,7 +46,7 @@ open class DocViewerActivity : AppCompatActivity() {
             v.updatePadding(top = statusBarHeight)
             insets
         }
-        setStatusBarColor(R.color.white, R.color.black, false)
+        setStatusBarColor(AppColor.white, AppColor.black, false)
         initView()
         initData(intent)
     }

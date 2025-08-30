@@ -7,3 +7,4 @@ typealias AppColor = R.color
 //typealias AppTypography = R.style
 typealias AppIcon = R.drawable
 //typealias AppDimen = R.dimen
+typealias AppString = R.string

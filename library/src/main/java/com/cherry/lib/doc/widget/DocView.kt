@@ -50,6 +50,8 @@ import com.cherry.lib.doc.util.Constant
 import com.cherry.lib.doc.util.FileUtils
 import com.cherry.lib.doc.util.ViewUtils.hide
 import com.cherry.lib.doc.util.ViewUtils.show
+import uz.alisoft.office.AppColor
+import uz.alisoft.office.AppString
 import java.io.File
 import java.net.URLEncoder
 
@@ -289,12 +291,12 @@ class DocView : FrameLayout,OnDownloadListener, OnWebLoadListener,OnPdfItemClick
                     mPoiViewer?.loadFile(binding.mFlDocContainer, sourceFilePath)
                 } catch (e: Exception) {
                     e.printStackTrace()
-                    Toast.makeText(context, R.string.open_failed, Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, AppString.open_failed, Toast.LENGTH_SHORT).show()
                 }
             }
 
             override fun getAppName(): String {
-                return context.resources.getString(R.string.loading)
+                return context.resources.getString(AppString.loading)
             }
 
             override fun getTemporaryDirectory(): File {
@@ -480,7 +482,7 @@ class DocView : FrameLayout,OnDownloadListener, OnWebLoadListener,OnPdfItemClick
                 var foundPosition : Int = findLastCompletelyVisibleItemPosition()
 
                 if (foundPosition != RecyclerView.NO_POSITION)
-                    binding.mPdfPageNo.text = context.getString(R.string.pdfView_page_no,foundPosition + 1,totalPageCount)
+                    binding.mPdfPageNo.text = context.getString(AppString.pdfView_page_no,foundPosition + 1,totalPageCount)
 
                 if (showPageNum) {
                     binding.mPdfPageNo.visibility = View.VISIBLE
