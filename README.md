@@ -1,18 +1,13 @@
 # DocViewer
-android DocViewer support view word excel ppt pdf txt image in sdcard & uri & assets & url
+android DocViewer qo\'llab quvatlaydi word excel ppt pdf txt rasm in sdcard & uri & assets & url
 
 ### Rendering
 # Screenshot
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_2.png" width = "275" height = "569"  /><br>
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_3.png" width = "275" height = "569"  /><br>
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_4.png" width = "275" height = "569"  /><br>
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_5.png" width = "275" height = "569"  /><br>
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_6.png" width = "275" height = "569"  /><br>
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_7.png" width = "275" height = "569"  /><br>
-<img src="https://github.com/Victor2018/DocViewer/blob/main/SrceenShot/st_8.png" width = "275" height = "569"  /><br>
-
+<img src="https://github.com/MuhammadjonSafarov/super_wps_office/assets/screen/1.jpg" width = "275" height = "569"  /><br>
+<img src="https://github.com/MuhammadjonSafarov/super_wps_office/assets/screen/2.jpg" width = "275" height = "569"  /><br>
+<img src="https://github.com/MuhammadjonSafarov/super_wps_office/assets/screen/3.jpg" width = "275" height = "569"  /><br>
 ### Usage
-- Step 1. Add the JitPack repository to your build or setting file
+- Qadam 1. JitPack omborini qurish yoki sozlash faylingizga qo\'shing
 
 ```
 build file:
@@ -23,7 +18,7 @@ allprojects {
     }
 }
 
-or setting file:
+yoki sozlash fayli:
 dependencyResolutionManagement {
     repositories {
         ...
@@ -31,7 +26,7 @@ dependencyResolutionManagement {
     }
 }
 ```
-- Step 2. Add the dependency
+- Qadam 2. dependency ni qo\'shing
 
 ```
 dependencies {
@@ -39,15 +34,15 @@ dependencies {
 }
 ```
 
-- Step 3.  set layoutManazger for recyclerView by kotlin
+- Step 3.  set layoutManager for recyclerView by kotlin
 ```kotlin
 DocViewerActivity.launchDocViewer(this,docSourceType,path)
 
 ```
 
-# 关注开发者：
-- 邮箱： victor423099@gmail.com
-- 新浪微博
+# Dasturchilarga e'tibor qarating：
+- Pochta： victor423099@gmail.com
+- Sina Weibo
 - ![image](https://github.com/Victor2018/AppUpdateLib/raw/master/SrceenShot/sina_weibo.jpg)
 
 ### 感谢
