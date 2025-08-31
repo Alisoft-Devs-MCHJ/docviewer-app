@@ -29,6 +29,7 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
+import uz.alisoft.office.data.database.DocInfoDao
 import javax.inject.Singleton
 
 
@@ -51,6 +52,12 @@ object AppModule {
     @Singleton
     fun provideBarcodeDao(database: BarcodeRoomDataBase): BarcodeDao {
         return database.barcodeDao()
+    }
+
+    @Provides
+    @Singleton
+    fun provideDocInfoDao(database: BarcodeRoomDataBase): DocInfoDao {
+        return database.docInfoDao()
     }
 
     @Provides

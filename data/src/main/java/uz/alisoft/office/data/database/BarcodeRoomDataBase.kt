@@ -29,12 +29,13 @@ import uz.alisoft.office.data.database.converters.NutriscoreTypeConverter
 import uz.alisoft.office.data.models.BarcodeData
 import uz.alisoft.office.data.models.UrlPreviewData
 import uz.alisoft.office.data.models.barcode.BarcodeEntity
+import uz.alisoft.office.data.models.document.DocInfoEntity
 import uz.alisoft.office.data.models.food.ProductEntity
 import uz.alisoft.office.data.utils.mappers.Mapper
 
 @Database(
     version = 5,
-    entities = [BarcodeEntity::class, UrlPreviewData::class, ProductEntity::class],
+    entities = [BarcodeEntity::class, UrlPreviewData::class, ProductEntity::class, DocInfoEntity::class],
     autoMigrations = [
         AutoMigration(from = 1, to = 2),
         AutoMigration(from = 2, to = 3),
@@ -51,6 +52,7 @@ abstract class BarcodeRoomDataBase : RoomDatabase() {
     abstract fun barcodeDao(): BarcodeDao
     abstract fun urlPreviewDao(): UrlPreviewDao
     abstract fun foodDao(): FoodDao
+    abstract fun docInfoDao(): DocInfoDao
 
     companion object {
         val MIGRATION_4_5 = object : Migration(4, 5) {
