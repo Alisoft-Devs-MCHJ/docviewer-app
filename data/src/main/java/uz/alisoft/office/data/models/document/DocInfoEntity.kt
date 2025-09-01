@@ -10,13 +10,14 @@ import androidx.room.PrimaryKey
 data class DocInfoEntity(
     @PrimaryKey(autoGenerate = true)
     val id:Long=0,
-    val album: String? = null,
-    val fileName: String? = null,
-    val path: String? = null,
-    val mimeType: String? = null,
-    val lastModified: String? = null,
-    val fileSize: String? = null,
-    val type:String?=null,
+    var album: String="",
+    var fileName: String="",
+    var path: String = "",
+    var mimeType: String = "",
+    var lastModified: String = "",
+    var fileSize: String="",
+    var type:Int=0,
+    var isSaved:Boolean=false,
 
     @ColumnInfo(name = "created_at")
     val createdAt:Long=0,

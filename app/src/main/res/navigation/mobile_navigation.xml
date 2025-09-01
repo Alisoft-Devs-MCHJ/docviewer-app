@@ -13,9 +13,9 @@
         />
     <fragment
         android:id="@+id/navigation_projects"
-        android:name="uz.alisoft.office.ui.projects.ProjectsFragment"
+        android:name="uz.alisoft.office.ui.saved.SavedFragment"
         android:label="@string/menu_favorite"
-        tools:layout="@layout/fragment_projects"
+        tools:layout="@layout/fragment_saved"
         />
 
     <fragment

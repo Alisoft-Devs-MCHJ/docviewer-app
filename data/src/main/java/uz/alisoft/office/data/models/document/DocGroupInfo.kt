@@ -1,6 +1,6 @@
-package com.cherry.doc.data
+package uz.alisoft.office.data.models.document
 
-import uz.alisoft.office.data.DocInfo
+import androidx.annotation.Keep
 
 /*
  * -----------------------------------------------------------------
@@ -12,7 +12,7 @@ import uz.alisoft.office.data.DocInfo
  * Description: 
  * -----------------------------------------------------------------
  */
-
+@Keep
 data class DocGroupInfo(
     var typeName: String? = null,
     var docList: ArrayList<DocInfo>? = null

@@ -201,7 +201,7 @@ class MainActivity : AppCompatActivity(),EasyPermissions.PermissionCallbacks  {
     @AfterPermissionGranted(REQUEST_CODE_STORAGE_PERMISSION)
     private fun requestStoragePermission() {
         if (hasRwPermission()) {
-            viewModel.loadData(this)
+            viewModel.readStorageData(this)
         } else {
             // Ask for one permission
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {

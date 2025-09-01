@@ -1,12 +1,10 @@
-package com.cherry.doc
+package uz.alisoft.office.ui.home.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import uz.alisoft.office.data.DocInfo
+import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.databinding.RvDocItemCellBinding
-import uz.alisoft.office.ui.home.adapter.DocCellViewHolder
-import uz.alisoft.office.ui.home.adapter.DocViewHolder
 
 /*
  * -----------------------------------------------------------------

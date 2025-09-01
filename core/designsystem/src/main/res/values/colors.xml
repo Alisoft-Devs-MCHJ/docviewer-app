@@ -36,7 +36,7 @@
     <color name="bottom_color">#01a5b8</color>
     <color name="background">#b0b3b9</color>
     <color name="grey">#F3F3F3</color>
-    <color name="grey_dark">#CDCDCD</color>
+    <color name="grey_dark">#575A5E</color>
     <color name="purple">@color/colorPrimary</color>
     <color name="thumbTint">#8c8c8c</color>
     <color name="blue">#2190EA</color>

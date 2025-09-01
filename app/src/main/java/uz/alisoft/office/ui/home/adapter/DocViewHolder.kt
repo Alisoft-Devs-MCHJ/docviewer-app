@@ -1,11 +1,8 @@
 package uz.alisoft.office.ui.home.adapter
 
-import android.view.View
-import android.view.View.OnClickListener
-import android.widget.AdapterView.OnItemClickListener
+import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.cherry.doc.DocCellAdapter
-import com.cherry.doc.data.DocGroupInfo
+import uz.alisoft.office.data.models.document.DocGroupInfo
 import uz.alisoft.office.databinding.RvDocCellBinding
 
 /*
@@ -28,5 +25,12 @@ class DocViewHolder(private val binding:RvDocCellBinding,
         binding.mTvTypeName.text = data?.typeName
         cellAdapter.showDatas(data?.docList)
         binding.mRvDocCell.adapter = cellAdapter
+        val layoutManager = GridLayoutManager(binding.root.context,2,GridLayoutManager.HORIZONTAL, false)
+        layoutManager.spanSizeLookup = object : GridLayoutManager.SpanSizeLookup() {
+            override fun getSpanSize(position: Int): Int {
+                return if (cellAdapter.itemCount == 1) 2 else 1
+            }
+        }
+        binding.mRvDocCell.layoutManager = layoutManager
     }
 }

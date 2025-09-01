@@ -76,6 +76,7 @@ dependencies {
     implementation(project(":library"))
     implementation(project(":scan_qr"))
     implementation(project(":core:designsystem"))
+    implementation(project(":data"))
 
     implementation("io.coil-kt:coil:1.4.0")
     implementation("com.github.Victor2018:easypermissions:v1.1.0")

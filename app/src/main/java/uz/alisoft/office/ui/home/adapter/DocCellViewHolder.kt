@@ -1,17 +1,15 @@
 package uz.alisoft.office.ui.home.adapter
 
-import android.view.View
-import android.view.View.OnClickListener
-import android.widget.AdapterView.OnItemClickListener
 import androidx.core.content.res.ResourcesCompat
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
-import uz.alisoft.office.data.DocInfo
 import com.cherry.lib.doc.bean.FileType
 import com.cherry.lib.doc.util.FileUtils
 import uz.alisoft.office.AppColor
 import uz.alisoft.office.R
+import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.databinding.RvDocItemCellBinding
+import uz.alisoft.office.util.DocUtil
 import java.io.File
 
 /*
@@ -26,11 +24,11 @@ import java.io.File
  */
 
 class DocCellViewHolder(
-    private val binding: RvDocItemCellBinding,
-    private val listener:IDocCellListener) : RecyclerView.ViewHolder(binding.root){
+    private val binding: RvDocItemCellBinding, private val listener: IDocCellListener
+) : RecyclerView.ViewHolder(binding.root) {
 
-    fun bindData(data: DocInfo?) {
-        var typeIcon = data?.getTypeIcon() ?: -1
+    fun bindData(data: DocInfo) {
+        var typeIcon = DocUtil.getTypeIcon(data.fileName)
         if (typeIcon == -1) {
             var file = File(data?.path)
             if (file.exists()) {
@@ -42,7 +40,8 @@ class DocCellViewHolder(
             binding.mIvType.load(typeIcon)
         }
         binding.mTvFileName.text = data?.fileName
-        binding.mTvFileDes.text = "${data?.getFileType()} | ${data?.fileSize}\n${data?.lastModified}"
+        binding.mTvFileDes.text =
+            "${data?.getFileType()} | ${data?.fileSize}\n${data?.lastModified}"
 
         val type = FileUtils.getFileTypeForUrl(data?.path)
         when (type) {
@@ -55,7 +54,8 @@ class DocCellViewHolder(
                     )
                 )
             }
-            FileType.DOC,FileType.DOCX -> {
+
+            FileType.DOC, FileType.DOCX -> {
                 binding.mCvDocCell.setCardBackgroundColor(
                     ResourcesCompat.getColor(
                         binding.mCvDocCell.resources,
@@ -64,7 +64,8 @@ class DocCellViewHolder(
                     )
                 )
             }
-            FileType.XLS,FileType.XLSX -> {
+
+            FileType.XLS, FileType.XLSX -> {
                 binding.mCvDocCell.setCardBackgroundColor(
                     ResourcesCompat.getColor(
                         binding.mCvDocCell.resources,
@@ -73,7 +74,8 @@ class DocCellViewHolder(
                     )
                 )
             }
-            FileType.PPT,FileType.PPTX -> {
+
+            FileType.PPT, FileType.PPTX -> {
                 binding.mCvDocCell.setCardBackgroundColor(
                     ResourcesCompat.getColor(
                         binding.mCvDocCell.resources,
@@ -82,6 +84,7 @@ class DocCellViewHolder(
                     )
                 )
             }
+
             FileType.IMAGE -> {
                 binding.mCvDocCell.setCardBackgroundColor(
                     ResourcesCompat.getColor(
@@ -93,15 +96,23 @@ class DocCellViewHolder(
             }
         }
         binding.root.setOnClickListener {
-            listener.onItemClick(data?.path?:"")
+            listener.onItemClick(data?.path ?: "")
         }
         binding.cardview.setOnClickListener {
-            listener.onItemClick(data?.path?:"")
+            listener.onItemClick(data?.path ?: "")
+        }
+        binding.ivSaved.setOnClickListener {
+            listener.onItemClick(data?.id?:0,!data.isSaved)
+        }
+        if (data.isSaved){
+            binding.ivSaved.setImageResource(R.drawable.ic_heart_filled)
+        }else{
+            binding.ivSaved.setImageResource(R.drawable.ic_heart_outline)
         }
     }
 
-    interface IDocCellListener{
-        fun onItemClick(path:String)
+    interface IDocCellListener {
+        fun onItemClick(path: String)
+        fun onItemClick(id:Long,isSaved: Boolean)
     }
-
 }
