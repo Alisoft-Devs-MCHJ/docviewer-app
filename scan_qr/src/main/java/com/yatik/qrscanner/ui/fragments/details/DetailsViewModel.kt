@@ -21,6 +21,7 @@ import android.os.Build
 import androidx.annotation.RequiresApi
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import uz.alisoft.office.data.models.UrlPreviewData
@@ -30,14 +31,17 @@ import uz.alisoft.office.data.utils.Resource
 import uz.alisoft.office.data.utils.connectivity.ConnectivityHelper
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
+import uz.alisoft.office.data.models.barcode.BarcodeDetails
 import javax.inject.Inject
 
 @HiltViewModel
 class DetailsViewModel @Inject constructor(
     private val repository: DetailsRepository,
-    private val connectivityHelper: ConnectivityHelper
+    private val connectivityHelper: ConnectivityHelper,
+    savedStateHandle: SavedStateHandle
 ) : ViewModel() {
 
+    val barcodeDetails = savedStateHandle.get<BarcodeDetails>("barcodeDetails")
     private val _urlPreviewResource: MutableLiveData<Resource<UrlPreviewData>> = MutableLiveData()
     val urlPreviewResource: LiveData<Resource<UrlPreviewData>>
         get() = _urlPreviewResource
@@ -52,8 +56,8 @@ class DetailsViewModel @Inject constructor(
         }
     }
 
-    fun getFoodDetails(barcode: String) = viewModelScope.launch {
-        repository.getFoodDetails(barcode).collect { resource ->
+    fun getFoodDetails(barcode: String?) = viewModelScope.launch {
+        repository.getFoodDetails(barcode?:"").collect { resource ->
             _foodProductResource.postValue(resource)
         }
     }

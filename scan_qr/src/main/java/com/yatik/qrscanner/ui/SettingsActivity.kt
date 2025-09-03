@@ -42,16 +42,15 @@ import com.yatik.qrscanner.R
 import com.yatik.qrscanner.utils.ThemeManager.Companion.updateTheme
 import com.yatik.qrscanner.utils.Utilities
 import com.yatik.qrscanner.utils.ratingDialog
+import uz.alisoft.office.AppString
 
 class SettingsActivity : AppCompatActivity() {
 
     private val onBackPressedCallback: OnBackPressedCallback =
         object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
-                val sharedPreferences =
-                    PreferenceManager.getDefaultSharedPreferences(this@SettingsActivity)
-                val shouldShowRatingDialog =
-                    sharedPreferences.getBoolean("shouldShowRatingDialog", true)
+                val sharedPreferences = PreferenceManager.getDefaultSharedPreferences(this@SettingsActivity)
+                val shouldShowRatingDialog = sharedPreferences.getBoolean("shouldShowRatingDialog", true)
                 if (shouldShowRatingDialog) {
                     sharedPreferences.edit { putBoolean("shouldShowRatingDialog", false) }
                     ratingDialog(this@SettingsActivity) { pressedCancel ->
@@ -61,9 +60,6 @@ class SettingsActivity : AppCompatActivity() {
             }
 
             private fun goToMainActivity() {
-                startActivity(
-                    Intent(this@SettingsActivity, QrCodeActivity::class.java)
-                )
                 finish()
             }
         }
@@ -109,7 +105,6 @@ class SettingsActivity : AppCompatActivity() {
             windowInsets
         }
         settingsToolbar.setNavigationOnClickListener {
-            startActivity(Intent(this@SettingsActivity, QrCodeActivity::class.java))
             finish()
         }
         this@SettingsActivity.onBackPressedDispatcher
@@ -141,7 +136,7 @@ class SettingsActivity : AppCompatActivity() {
             key: String?
         ) {
             when (key) {
-                getString(R.string.theme_preference_key) -> requireActivity().recreate()
+                getString(AppString.theme_preference_key) -> requireActivity().recreate()
             }
         }
 

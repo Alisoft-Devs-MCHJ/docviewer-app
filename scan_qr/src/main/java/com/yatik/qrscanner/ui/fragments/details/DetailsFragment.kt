@@ -72,13 +72,13 @@ import com.yatik.qrscanner.utils.isBookBarcode
 import com.yatik.qrscanner.utils.setNovaColor
 import com.yatik.qrscanner.utils.setNutriColor
 import dagger.hilt.android.AndroidEntryPoint
+import uz.alisoft.office.AppString
 
 @AndroidEntryPoint
 class DetailsFragment : Fragment() {
 
     private var _binding: FragmentDetailsBinding? = null
     private val binding get() = _binding!!
-    private val args: DetailsFragmentArgs by navArgs()
     private val detailsViewModel: DetailsViewModel by viewModels()
     private lateinit var wifiSettingsLauncher: ActivityResultLauncher<Intent>
     private var isClickedGetDetails = false
@@ -94,7 +94,7 @@ class DetailsFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        val barcodeDetails = args.barcodeDetails
+        val barcodeDetails = detailsViewModel.barcodeDetails
         getBarcodeDetails(barcodeDetails)
 
         binding.detailsToolbar.setNavigationOnClickListener {
@@ -107,7 +107,7 @@ class DetailsFragment : Fragment() {
             ActivityResultContracts.StartActivityForResult()
         ) { result ->
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-                handleWiFiResultResponse(result, barcodeDetails.wiFi?.ssid.toString())
+                handleWiFiResultResponse(result, barcodeDetails?.wiFi?.ssid.toString())
             }
         }
 
@@ -122,11 +122,11 @@ class DetailsFragment : Fragment() {
         super.onViewStateRestored(savedInstanceState)
         isClickedGetDetails = savedInstanceState?.getBoolean("isClickedGetDetails") ?: false
         if (isClickedGetDetails)
-            showNutriments(args.barcodeDetails.rawValue)
+            showNutriments(detailsViewModel.barcodeDetails?.rawValue)
     }
 
     @SuppressLint("SetTextI18n")
-    private fun getBarcodeDetails(barcodeDetails: BarcodeDetails) {
+    private fun getBarcodeDetails(barcodeDetails: BarcodeDetails?) {
 
         binding.detailsToQrButton.setOnClickListener {
             val bundle = Bundle().apply {
@@ -138,13 +138,13 @@ class DetailsFragment : Fragment() {
             )
         }
 
-        when (barcodeDetails.format) {
+        when (barcodeDetails?.format) {
             Format.QR_CODE -> {
                 binding.detailsToolbar.menu.removeItem(R.id.get_food_details_button)
                 when (barcodeDetails.type) {
                     Type.TYPE_WIFI -> {
                         binding.typeIcon.setImageResource(R.drawable.outline_wifi_24)
-                        binding.typeText.text = getString(R.string.wifi)
+                        binding.typeText.text = getString(AppString.wifi)
                         binding.decodedText.text = String.format(
                             "SSID: %s\n\nPassword: %s\n\nType: %s",
                             barcodeDetails.wiFi?.ssid,
@@ -155,7 +155,7 @@ class DetailsFragment : Fragment() {
                             requireContext(),
                             R.drawable.outline_wifi_32
                         )
-                        binding.launchButton.text = getString(R.string.wifi)
+                        binding.launchButton.text = getString(AppString.wifi)
                         binding.launchButton.setOnClickListener {
                             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                                 openWifiSettings(
@@ -179,13 +179,13 @@ class DetailsFragment : Fragment() {
                         binding.decodedText.text = barcodeDetails.text
                         if (barcodeDetails.text?.startsWith("upi://pay") == true) {
                             binding.typeIcon.setImageResource(R.drawable.upi_24)
-                            binding.typeText.text = getString(R.string.upi)
+                            binding.typeText.text = getString(AppString.upi)
                             binding.launchButton.setOnClickListener {
                                // payViaUPI(barcodeDetails.text)
                             }
                         } else {
                             binding.typeIcon.setImageResource(R.drawable.outline_text_icon)
-                            binding.typeText.setText(R.string.text)
+                            binding.typeText.setText(AppString.text)
                             binding.launchButton.setOnClickListener {
                                 barcodeDetails.text?.let { text ->
                                     shareData(text)
@@ -196,7 +196,7 @@ class DetailsFragment : Fragment() {
 
                     Type.TYPE_PHONE -> {
                         binding.typeIcon.setImageResource(R.drawable.outline_call_24)
-                        binding.typeText.setText(R.string.phone)
+                        binding.typeText.setText(AppString.phone)
                         binding.decodedText.text = "Phone. No: ${barcodeDetails.phone?.number}"
                         binding.launchButton.setOnClickListener {
                             startActivity(
@@ -216,7 +216,7 @@ class DetailsFragment : Fragment() {
                         val latitude = barcodeDetails.geo?.latitude
                         val longitude = barcodeDetails.geo?.longitude
                         binding.typeIcon.setImageResource(R.drawable.outline_location_24)
-                        binding.typeText.text = getString(R.string.location)
+                        binding.typeText.text = getString(AppString.location)
                         binding.decodedText.text =
                             String.format("Latitude: %s\n\nLongitude: %s", latitude, longitude)
                         binding.launchButton.setOnClickListener {
@@ -229,7 +229,7 @@ class DetailsFragment : Fragment() {
                             } else {
                                 Toast.makeText(
                                     requireContext(),
-                                    R.string.maps_not_installed,
+                                    AppString.maps_not_installed,
                                     Toast.LENGTH_SHORT
                                 ).show()
                             }
@@ -238,7 +238,7 @@ class DetailsFragment : Fragment() {
 
                     Type.TYPE_SMS -> {
                         binding.typeIcon.setImageResource(R.drawable.outline_sms_24)
-                        binding.typeText.setText(R.string.sms)
+                        binding.typeText.setText(AppString.sms)
                         binding.decodedText.text = String.format(
                             "Phone. No: %s\n\nMessage: %s",
                             barcodeDetails.sms?.number,
@@ -258,7 +258,7 @@ class DetailsFragment : Fragment() {
 
                     else -> {
                         binding.typeIcon.setImageResource(R.drawable.outline_question_mark_24)
-                        binding.typeText.setText(R.string.raw)
+                        binding.typeText.setText(AppString.raw)
                         binding.decodedText.text = barcodeDetails.rawValue
                         binding.launchButton.setOnClickListener {
                             shareData(barcodeDetails.rawValue)
@@ -275,10 +275,10 @@ class DetailsFragment : Fragment() {
             else -> {
                 binding.detailsToolbar.menu.removeItem(R.id.get_food_details_button)
                 binding.typeIcon.setImageResource(R.drawable.outline_barcode_24)
-                binding.typeText.text = getString(R.string.barcode)
-                binding.decodedText.text = barcodeDetails.rawValue
+                binding.typeText.text = getString(AppString.barcode)
+                binding.decodedText.text = barcodeDetails?.rawValue
                 binding.launchButton.setOnClickListener {
-                    shareData(barcodeDetails.rawValue)
+                    shareData(barcodeDetails?.rawValue)
                 }
             }
         }
@@ -299,7 +299,7 @@ class DetailsFragment : Fragment() {
         val sharedPreferences = PreferenceManager.getDefaultSharedPreferences(requireContext())
 
         binding.typeIcon.setImageResource(R.drawable.outline_url_24)
-        binding.typeText.setText(R.string.url)
+        binding.typeText.setText(AppString.url)
         val mainUrl: String = if (!url.startsWith("http")) "https://$url"
         else url
         binding.decodedText.text = mainUrl
@@ -368,7 +368,7 @@ class DetailsFragment : Fragment() {
 
     private fun setProductView(barcodeDetails: BarcodeDetails) {
         binding.typeIcon.setImageResource(R.drawable.outline_product_24)
-        binding.typeText.text = getString(R.string.product)
+        binding.typeText.text = getString(AppString.product)
         binding.decodedText.text = barcodeDetails.rawValue
         binding.launchButton.setOnClickListener {
             Utilities().customTabBuilder(
@@ -401,7 +401,7 @@ class DetailsFragment : Fragment() {
         Toast.makeText(requireContext(), "Copied to clipboard", Toast.LENGTH_SHORT).show()
     }
 
-    private fun shareData(text: String) {
+    private fun shareData(text: String?) {
         val sendIntent = Intent()
         sendIntent.action = Intent.ACTION_SEND
         sendIntent.putExtra(Intent.EXTRA_TEXT, text)
@@ -426,7 +426,7 @@ class DetailsFragment : Fragment() {
                         ADD_WIFI_RESULT_SUCCESS -> {
                             Toast.makeText(
                                 requireContext(),
-                                R.string.wifi_config_saved,
+                                AppString.wifi_config_saved,
                                 Toast.LENGTH_LONG
                             ).show()
                             afterWiFiSavingDialog(requireContext(), ssid)
@@ -435,7 +435,7 @@ class DetailsFragment : Fragment() {
                         ADD_WIFI_RESULT_ADD_OR_UPDATE_FAILED -> {
                             Toast.makeText(
                                 requireContext(),
-                                R.string.invalid_wifi_config,
+                                AppString.invalid_wifi_config,
                                 Toast.LENGTH_LONG
                             ).show()
                         }
@@ -443,7 +443,7 @@ class DetailsFragment : Fragment() {
                         ADD_WIFI_RESULT_ALREADY_EXISTS -> {
                             Toast.makeText(
                                 requireContext(),
-                                R.string.wifi_config_exist,
+                                AppString.wifi_config_exist,
                                 Toast.LENGTH_LONG
                             ).show()
                             afterWiFiSavingDialog(requireContext(), ssid)
@@ -452,7 +452,7 @@ class DetailsFragment : Fragment() {
                         else -> {
                             Toast.makeText(
                                 requireContext(),
-                                R.string.something_went_wrong,
+                                AppString.something_went_wrong,
                                 Toast.LENGTH_LONG
                             ).show()
                         }
@@ -460,7 +460,7 @@ class DetailsFragment : Fragment() {
                 }
             }
         } else {
-            Toast.makeText(requireContext(), R.string.permission_denied, Toast.LENGTH_LONG).show()
+            Toast.makeText(requireContext(), AppString.permission_denied, Toast.LENGTH_LONG).show()
         }
     }
 
@@ -476,7 +476,7 @@ class DetailsFragment : Fragment() {
         wifiSettingsLauncher.launch(intent)
     }
 
-    private fun showNutriments(barcode: String) {
+    private fun showNutriments(barcode: String?) {
         binding.detailsToolbar.menu.removeItem(R.id.get_food_details_button)
         val shimmerContainer = binding.shimmerFoodViewContainer
         shimmerContainer.visibility = View.VISIBLE
@@ -511,11 +511,11 @@ class DetailsFragment : Fragment() {
     private fun showNutrimentsDialog(barcode: String) {
         val builder = AlertDialog.Builder(requireContext()).apply {
 
-            setTitle(getString(R.string.food_product_get_nutriments))
-            setMessage(getString(R.string.get_nutriments_message) + "\n")
-            setNegativeButton(context.getString(R.string.cancel)) { dialog: DialogInterface, _: Int -> dialog.dismiss() }
+            setTitle(getString(AppString.food_product_get_nutriments))
+            setMessage(getString(AppString.get_nutriments_message) + "\n")
+            setNegativeButton(context.getString(AppString.cancel)) { dialog: DialogInterface, _: Int -> dialog.dismiss() }
 
-            setPositiveButton(getString(R.string.get_details)) { _: DialogInterface?, _: Int ->
+            setPositiveButton(getString(AppString.get_details)) { _: DialogInterface?, _: Int ->
                 isClickedGetDetails = true
                 showNutriments(barcode)
             }

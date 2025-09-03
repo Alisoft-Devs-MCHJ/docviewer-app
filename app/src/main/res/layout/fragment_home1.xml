@@ -23,18 +23,17 @@
             app:titleEnabled="true"
             app:expandedTitleMarginStart="16dp"
             app:expandedTitleMarginBottom="60dp"
-            app:title="Xush kelibsiz WPS office ga"
+            app:title="@string/welcome_to_wps_office"
             app:collapsedTitleTextAppearance="@style/CollapsedAppBarTitleStyle"
             app:expandedTitleTextAppearance="@style/ExpandedAppBarTitleStyle" >
-            <!-- Header Image -->
-            <!--<ImageView
+            <ImageView
                 android:id="@+id/header_image"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:scaleType="centerCrop"
                 android:src="@drawable/bg_home_gradient"
                 app:layout_collapseMode="parallax"
-                />-->
+                />
             <androidx.appcompat.widget.SearchView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -44,7 +43,7 @@
                 android:theme="@style/AppSearchView"
                 app:iconifiedByDefault="false"
                 app:queryBackground="@android:color/transparent"
-                app:queryHint="Fayl nomi kiriting"
+                app:queryHint="@string/enter_file_name"
                 app:searchHintIcon="@drawable/ic_search"
                 app:searchIcon="@drawable/ic_search"
                 app:layout_collapseMode="parallax"

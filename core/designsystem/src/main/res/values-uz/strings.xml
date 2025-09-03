@@ -1,105 +1,256 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lbl_hello_world">Salom Dunyo</string>
-
     <string name="menu_home">Asosiy</string>
     <string name="menu_favorite">Saqlangan</string>
     <string name="menu_history">Tarix</string>
     <string name="menu_settings">Sozlash</string>
 
-    <string name="pdfView_appName">Pdf View</string>
-    <string name="content_des">PDF PAGE</string>
+    <string name="pdfView_appName">Pdf ko\'rinishi</string>
+    <string name="content_des">PDF sahifa</string>
     <string name="pdfView_page_no">%1$d/%2$d</string>
 
     <string name="sys_name">""</string>
-    <string name="sys_button_ok">OK</string>
-    <string name="sys_button_cancel">Cancel</string>
-    <string name="sys_button_memory_card">MemoryCard</string>
-    <string name="sys_button_search">Search</string>
-    <string name="sys_button_recently_files">Recently Files</string>
-    <string name="sys_button_mark_files">Marked Files</string>
-    <string name="sys_button_local_storage">Local Storage</string>
-    <string name="sys_menu_settings">Settings</string>
-    <string name="sys_menu_account">Account</string>
-    <string name="sys_menu_register">Register</string>
-    <string name="sys_menu_update">Update</string>
-    <string name="sys_menu_help">Help</string>
-    <string name="sys_menu_about">About</string>
+    <string name="sys_button_ok">Ok</string>
+    <string name="sys_button_cancel">Bekor qilish</string>
+    <string name="sys_button_memory_card">Xotira kartasi</string>
+    <string name="sys_button_search">Qidiruv</string>
+    <string name="sys_button_recently_files">Yaqinda fayllar</string>
+    <string name="sys_button_mark_files">Belgilangan fayllar</string>
+    <string name="sys_button_local_storage">Mahalliy saqlash</string>
+    <string name="sys_menu_settings">Sozlamalar</string>
+    <string name="sys_menu_account">Hisob</string>
+    <string name="sys_menu_register">Roʻyxatdan oʻtish</string>
+    <string name="sys_menu_update">Yangilash</string>
+    <string name="sys_menu_help">Yordam</string>
+    <string name="sys_menu_about">Haqida</string>
     <string name="sys_url_wxiwei">https://my.oschina.net/wxiwei</string>
     <string name="sys_url_internet_search">http://www.baidu.com</string>
-    <string name="sys_search_hint">Search for files</string>
-    <string name="sys_no_match">No matches.</string>
-    <string name="sys_share_title">Sending mail…</string>
-    <string name="sys_progress_message_loading">Loading, please wait…</string>
+    <string name="sys_search_hint">Fayllarni qidirish</string>
+    <string name="sys_no_match">Mos kelmaydi.</string>
+    <string name="sys_share_title">Xat yuborilmoqda…</string>
+    <string name="sys_progress_message_loading">Yuklanmoqda, kuting…</string>
 
     <!--      file list         -->
-    <string name="file_toolsbar_create_folder">Create folder</string>
-    <string name="file_toolsbar_rename">Rename</string>
-    <string name="file_toolsbar_copy">Copy</string>
-    <string name="file_toolsbar_cut">Cut</string>
-    <string name="file_toolsbar_paste">Paste</string>
-    <string name="file_toolsbar_delete">Delete</string>
-    <string name="file_toolsbar_share">Share</string>
-    <string name="file_toolsbar_sort">Sort</string>
+    <string name="file_toolsbar_create_folder">Jild yaratish</string>
+    <string name="file_toolsbar_rename">Nomini o\'zgartirish</string>
+    <string name="file_toolsbar_copy">Nusxalash</string>
+    <string name="file_toolsbar_cut">Kesish</string>
+    <string name="file_toolsbar_paste">joylashtirish</string>
+    <string name="file_toolsbar_delete">Oʻchirish</string>
+    <string name="file_toolsbar_share">Ulashish</string>
+    <string name="file_toolsbar_sort">Saralash</string>
     <string name="file_toolsbar_print">Printer</string>
     <string name="file_toolsbar_mark_star">Mark</string>
-    <string name="file_toolsbar_unmark_star">UnMark</string>
-    <string name="file_message_empty_directory">Empty Folder</string>
+    <string name="file_toolsbar_unmark_star">Belgini olib tashlash</string>
+    <string name="file_message_empty_directory">Bo\'sh papka</string>
 
     <!--      application         -->
-    <string name="app_toolsbar_hyperlink">Goto</string>
-    <string name="app_toolsbar_find">Find</string>
-    <string name="app_toolsbar_share">Share</string>
-    <string name="app_toolsbar_internet_search">Internet Search</string>
-    <string name="app_toolsbar_read">Read</string>
-    <string name="app_toolsbar_approve">Approve</string>
-    <string name="app_toolsbar_generated_picture">Generated Picture</string>
-    <string name="app_toolsbar_draw">Draw Mode</string>
-    <string name="app_toolsbar_back">Back</string>
-    <string name="app_toolsbar_pen">UnDraw</string>
-    <string name="app_toolsbar_pen_check">Draw</string>
-    <string name="app_toolsbar_eraser">UnErase</string>
-    <string name="app_toolsbar_eraser_check">Erase</string>
-    <string name="app_toolsbar_color">Pen Settings</string>
-    <string name="app_searchbar_backward">Find Backward</string>
-    <string name="app_searchbar_forward">Find Forward</string>
-    <string name="app_searchbar_find">Find</string>
-    <string name="app_searchbar_failed">iOffice Reader cannot find the data you are searching for</string>
-    <string name="app_searchbar_reachedBegin">iOffice Reader has reached the beginning of the document</string>
-    <string name="app_searchbar_reachedEnd">iOffice Reader has reached the end of the document</string>
+    <string name="app_toolsbar_internet_search">Internet qidiruvi</string>
+    <string name="app_toolsbar_draw">Chizish rejimi</string>
+    <string name="app_toolsbar_generated_picture">Yaratilgan rasm</string>
+    <string name="app_toolsbar_hyperlink">O\'tish</string>
+    <string name="app_toolsbar_find">Toping</string>
+    <string name="app_toolsbar_share">Ulashish</string>
+    <string name="app_toolsbar_read">O\'qing</string>
+    <string name="app_toolsbar_approve">Tasdiqlash</string>
+    <string name="app_toolsbar_back">Orqaga</string>
+    <string name="app_toolsbar_pen">Chizish</string>
+    <string name="app_toolsbar_pen_check">Chizish</string>
+    <string name="app_toolsbar_eraser">Oʻchirish</string>
+    <string name="app_toolsbar_eraser_check">Oʻchirish</string>
+    <string name="app_toolsbar_color">Qalam sozlamalari</string>
+    <string name="app_searchbar_backward">Orqaga qarab toping</string>
+    <string name="app_searchbar_forward">Oldinga toping</string>
+    <string name="app_searchbar_find">Toping</string>
+    <string name="app_searchbar_failed">iOffice Reader siz qidirayotgan ma\'lumotlarni topa olmaydi</string>
+    <string name="app_searchbar_reachedBegin">iOffice Reader hujjatning boshiga yetdi</string>
+    <string name="app_searchbar_reachedEnd">iOffice Reader hujjatning oxiriga yetdi</string>
 
     <!--      word         -->
-    <string name="wp_toolsbar_switch_view">Switch View</string>
-    <string name="wp_toolsbar_print_mode">Print Mode</string>
-    <string name="wp_toolsbar_select_text">Select Text</string>
+    <string name="wp_toolsbar_switch_view">Ko‘rishni almashtirish</string>
+    <string name="wp_toolsbar_print_mode">Chop etish rejimi</string>
+    <string name="wp_toolsbar_select_text">Matn-ni tanlang</string>
 
     <!--      excel         -->
     <string name="ss_toolsbar_sheet_switch">Sheet Switch</string>
 
     <!--      ppt         -->
-    <string name="pg_toolsbar_note">Note</string>
-    <string name="pg_slideshow">SlideShow</string>
-    <string name="pg_slideshow_pageup">Page Up</string>
-    <string name="pg_slideshow_pagedown">Page Down</string>
+    <string name="pg_toolsbar_note">Eslatma</string>
+    <string name="pg_slideshow">Slayd-shou</string>
+    <string name="pg_slideshow_pageup">Page yuqoriga</string>
+    <string name="pg_slideshow_pagedown">Sahifa pastga</string>
 
-    <string name="loading">loading…</string>
-    <string name="text_encoding">Text Encoding</string>
-    <string name="dialog_insufficient_memory">Unable to complete operation due to insufficient memory</string>
-    <string name="dialog_system_crash">System crash, terminate running</string>
-    <string name="bad_file">Bad file</string>
-    <string name="dialog_old_document">The document is too old - Office 95 or older, which is not supported</string>
-    <string name="dialog_parse_error">File parsing error</string>
-    <string name="dialog_rtf_file">The document is really a RTF file, which is not supported</string>
-    <string name="searching">Searching…</string>
-    <string name="dialog_find_not_found">Content not found</string>
-    <string name="dialog_find_to_begin">Search to the document begin</string>
-    <string name="dialog_find_to_end">Search to the document end</string>
-    <string name="dialog_enter_password">Enter Password</string>
-    <string name="dialog_cannot_encrypted_file">Cannot process encrypted file</string>
-    <string name="dialog_password_incorrect">Password is incorrect!</string>
-    <string name="exit_slideshow">End of slideshow, tap to exit.</string>
-    <string name="sd_card_error">SD Card Error</string>
-    <string name="sd_card_writedenied">SD Card write permission denied</string>
-    <string name="sd_card_nospaceleft">SD Card has no space left</string>
-    <string name="open_failed">open failed</string>
+    <string name="loading">yuklanmoqda…</string>
+    <string name="text_encoding">Matnni kodlash</string>
+    <string name="dialog_insufficient_memory">Xotira yetarli emasligi sababli operatsiyani yakunlab bo\'lmadi</string>
+    <string name="dialog_system_crash">Tizimning ishdan chiqishi, ishlashni to\'xtatish</string>
+    <string name="bad_file">Yomon fayl</string>
+    <string name="dialog_old_document">Hujjat juda eski - Office 95 yoki undan yuqori versiyalar qo\'llab-quvvatlanmaydi</string>
+    <string name="dialog_parse_error">Faylni tahlil qilish xatosi</string>
+    <string name="dialog_rtf_file">Hujjat haqiqatan ham RTF fayli bo\'lib, uni qo\'llab-quvvatlamaydi</string>
+    <string name="searching">Qidirilmoqda…</string>
+    <string name="dialog_find_not_found">Kontent topilmadi</string>
+    <string name="dialog_find_to_begin">Hujjatni qidirishni boshlang</string>
+    <string name="dialog_find_to_end">Hujjat oxirigacha qidiring</string>
+    <string name="dialog_enter_password">Parolni kiriting</string>
+    <string name="dialog_cannot_encrypted_file">Shifrlangan faylni qayta ishlash imkonsiz</string>
+    <string name="dialog_password_incorrect">Parol noto\'g\'ri!</string>
+    <string name="exit_slideshow">Slayd-shou tugadi, chiqish uchun bosing.</string>
+    <string name="sd_card_error">SD karta xatosi</string>
+    <string name="sd_card_writedenied">SD kartaga yozish ruxsati rad etildi</string>
+    <string name="sd_card_nospaceleft">SD kartada bo\'sh joy qolmadi</string>
+    <string name="open_failed">ochilmadi</string>
+    <string name="enter_file_name">Fayl nomi kiriting</string>
+    <string name="welcome_to_wps_office">Xush kelibsiz WPS office ga</string>
+    <string name="data_empty">Ma\'lumotlar mavjud emas</string>
+
+    <string name="Wifi">WiFi</string>
+    <string name="text">Text</string>
+    <string name="url">Url</string>
+    <string name="sms">SMS</string>
+    <string name="raw">Raw</string>
+    <string name="wifi">Wifi</string>
+    <string name="phone">Phone</string>
+    <string name="text2">Text</string>
+    <string name="upi">UPI</string>
+    <string name="location">Location</string>
+    <string name="product">Product</string>
+    <string name="barcode">Barcode</string>
+    <string name="delete_all_files">Delete all files</string>
+    <string name="select_all">Select all</string>
+    <string name="crop_activity_title">Crop Image</string>
+    <string name="scan_image">Scan image</string>
+    <string name="image_loading_failed">Failed to load image</string>
+    <string name="barcode_not_found">No barcode detected</string>
+    <string name="something_went_wrong">Sorry, something went wrong</string>
+    <string name="start_scanning">Start scanning</string>
+    <string name="select_other">Select other</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+    <string name="permissionDeniedMessageCam">In order to work properly, app needs access to camera. Please click Allow -> Permissions -> Camera -> Allow only while using the app</string>
+    <string name="permissionDeniedMessageStorage">In order to pick gallery image, app needs to access device storage. Please click Allow -> Permissions -> Files and media -> Allow access to media only</string>
+    <string name="permissionDeniedMessageSaveImage">In order to save image, app needs to access device storage. Please click Allow -> Permissions -> Files and media -> Allow access to media only</string>
+    <string name="deleteAllWarning">"You're going to delete all items and you won't be able to revert changes. Are you sure to delete all items?"</string>
+    <string name="productMessage">Press launch button to retrieve product details.</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <string name="initial_zoom">1.0x</string>
+    <string name="save_file">Save file</string>
+    <string name="ean">EAN 13</string>
+    <string name="light_blue">Light Blue</string>
+    <string name="dark_blue">Dark Blue</string>
+    <string name="light_green">Light Green</string>
+    <string name="dark_green">Dark Green</string>
+    <string name="system_default">System Default</string>
+    <string name="no_data">No data available to show</string>
+    <string name="swipe_delete_info">You can simply swipe to delete</string>
+    <string name="apply_theme_pref_summary">Apply custom theme with different tones</string>
+    <string name="theme_preference_key">theme_preference</string>
+    <string name="current_theme">current_theme</string>
+
+    <string name="light_blue_int_val">0</string>
+    <string name="dark_blue_int_val">1</string>
+    <string name="light_green_int_val">2</string>
+    <string name="dark_green_int_val">3</string>
+    <string name="system_default_int_val">4</string>
+
+    <string name="create_qr">Create QR</string>
+    <string name="Copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="launch">Launch</string>
+    <string name="fetching">fetching...</string>
+    <string name="create">Create</string>
+    <string name="create_qr_notif_message">Click here to create QR Code</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Food Facts -->
+    <string name="nova_1_info">Unprocessed or minimally processed food</string>
+    <string name="nova_2_info">Processed culinary ingredients</string>
+    <string name="nova_3_info">Processed food</string>
+    <string name="nova_4_info">Ultra-processed food</string>
+    <string name="nutri_score_a">Very good nutritional quality</string>
+    <string name="nutri_score_b">Good nutritional quality</string>
+    <string name="nutri_score_c">Average nutritional quality</string>
+    <string name="nutri_score_d">Poor nutritional quality</string>
+    <string name="nutri_score_e">Bad nutritional quality</string>
+    <string name="nutri_score_unknown">Nutritional quality not available</string>
+    <string name="nova_unknown_info">Nova rating not available</string>
+    <string name="nutrition_type">Nutrition Type</string>
+    <string name="per_100g_100ml">Per 100g/100ml</string>
+    <string name="per_serving">Per Serving</string>
+    <string name="product_name_unavailable">Product name unavailable</string>
+    <string name="nova_group">Nova Group</string>
+    <string name="nutri_score">Nutri-Score</string>
+    <string name="food_product_get_nutriments">Food product? Get nutriments</string>
+    <string name="get_nutriments_message">If the scanned barcode corresponds to a food item, you can retrieve detailed information about the product from the OpenFoodFacts database. Please note that the accuracy of this data may vary.</string>
+
+    <!-- Settings Preferences -->
+    <string name="get_details">Get Details</string>
+    <string name="app_version">App version</string>
+    <string name="help">Help &amp; Feedback</string>
+    <string name="default_cam_settings_summary">By default rear camera will be used</string>
+    <string name="cam_settings_title">Use front camera</string>
+    <string name="auto_open_url_title">Automatically open URL</string>
+    <string name="auto_open_url_summary">Open the url automatically after successful scan</string>
+    <string name="vibration_effect_settings_title">Vibration effect</string>
+    <string name="vibration_effect_settings_summary">Vibrate on successful scan</string>
+    <string name="scan_history_settings_title">Scan history</string>
+    <string name="scan_history_settings_summary">Add scanned data to history</string>
+    <string name="pref_camera_and_others">Camera and Others</string>
+    <string name="pref_themes">Themes</string>
+    <string name="select_theme_settings_title">Select theme</string>
+    <string name="source_code_preference_summary">You\'ll be redirected to source code repository</string>
+    <string name="source_code">Source Code</string>
+    <string name="search_history">Search history items.</string>
+    <string name="searchHint">Enter barcode data...</string>
+    <string name="no_saved_items">No barcodes found to show.</string>
+
+    <string name="email">Email</string>
+    <string name="delete">Delete</string>
+    <string name="yes">Yes</string>
+    <string name="delete_confirmation">Are you sure to delete this item?</string>
+    <string name="cannot_delete_warning">Sorry, Unable to delete this item.</string>
+    <string name="deleted_item">Item deleted successfully</string>
+    <string name="undo">Undo</string>
+
+    <string name="wifi_config_saved">Configuration saved or modified successfully</string>
+    <string name="invalid_wifi_config">Something went wrong - invalid configuration</string>
+    <string name="wifi_config_exist">Configuration already exist (as-is) on device, nothing changed</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="maps_not_installed">Google Maps is not installed on your device</string>
+    <string name="wifi_saved_dialog_message"><![CDATA["Network details saved successfully. The device may not connect automatically. If the device does not connect, please click open, go to saved networks and select "]]></string>
+    <string name="okay">Okay</string>
+    <string name="open">Open</string>
+    <string name="empty_qr_message">Sorry, this QR code doesn\'t contain any data</string>
+    <string name="rate_us">Bizga baho bering</string>
+    <string name="share_app">Ilovani ulashing❤</string>
+    <string name="privacy_policy">Maxfiylik siyosati</string>
+
+    <string-array name="theme_types">
+        <item>@string/light_blue</item>
+        <item>@string/dark_blue</item>
+        <item>@string/light_green</item>
+        <item>@string/dark_green</item>
+        <item>@string/system_default</item>
+    </string-array>
+
+    <string-array name="pref_num">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
 </resources>

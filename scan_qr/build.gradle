@@ -177,4 +177,5 @@ dependencies {
 
 
     implementation project(":data")
+    implementation project(":core:designsystem")
 }

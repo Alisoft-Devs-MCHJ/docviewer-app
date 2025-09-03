@@ -15,6 +15,16 @@
             android:summary="@string/apply_theme_pref_summary"
             android:title="@string/select_theme_settings_title" />
 
+        <ListPreference
+            android:defaultValue="2"
+            android:dialogTitle="Language"
+            android:entries="@array/language_types"
+            android:entryValues="@array/pref_num_language"
+            android:key="@string/language_preference_key"
+            android:title="@string/select_language_settings_title"
+            android:summary="@string/apply_language_pref_summary"
+            />
+
     </PreferenceCategory>
 
     <PreferenceCategory

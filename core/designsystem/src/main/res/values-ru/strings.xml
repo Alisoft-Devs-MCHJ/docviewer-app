@@ -1,105 +1,256 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="lbl_hello_world">Salom Dunyo</string>
 
-    <string name="menu_home">Asosiy</string>
-    <string name="menu_favorite">Saqlangan</string>
-    <string name="menu_history">Tarix</string>
-    <string name="menu_settings">Sozlash</string>
+    <string name="menu_home">Главная</string>
+    <string name="menu_favorite">Сохранено</string>
+    <string name="menu_history">История</string>
+    <string name="menu_settings">Настройки</string>
 
-    <string name="pdfView_appName">Pdf View</string>
-    <string name="content_des">PDF PAGE</string>
+    <string name="enter_file_name">Введите имя файла</string>
+    <string name="welcome_to_wps_office">Добро пожаловать в офис WPS</string>
+
+    <string name="pdfView_appName">Просмотр PDF</string>
+    <string name="content_des">Страница PDF</string>
+    <string name="data_empty">Данные недоступны.</string>
+
     <string name="pdfView_page_no">%1$d/%2$d</string>
-
     <string name="sys_name">""</string>
-    <string name="sys_button_ok">OK</string>
-    <string name="sys_button_cancel">Cancel</string>
-    <string name="sys_button_memory_card">MemoryCard</string>
-    <string name="sys_button_search">Search</string>
-    <string name="sys_button_recently_files">Recently Files</string>
-    <string name="sys_button_mark_files">Marked Files</string>
-    <string name="sys_button_local_storage">Local Storage</string>
-    <string name="sys_menu_settings">Settings</string>
-    <string name="sys_menu_account">Account</string>
-    <string name="sys_menu_register">Register</string>
-    <string name="sys_menu_update">Update</string>
-    <string name="sys_menu_help">Help</string>
-    <string name="sys_menu_about">About</string>
+    <string name="sys_button_ok">ОК</string>
+    <string name="sys_button_cancel">Отмена</string>
+    <string name="sys_button_memory_card">Карта памяти</string>
+    <string name="sys_button_search">Поиск</string>
+    <string name="sys_button_recently_files">Недавно просмотренные файлы</string>
+    <string name="sys_button_mark_files">Отмеченные файлы</string>
+    <string name="sys_button_local_storage">Локальное хранилище</string>
+    <string name="sys_menu_settings">Настройки</string>
+    <string name="sys_menu_account">Аккаунт</string>
+    <string name="sys_menu_register">Регистрация</string>
+    <string name="sys_menu_update">Обновить</string>
+    <string name="sys_menu_help">Помощь</string>
+    <string name="sys_menu_about">О нас</string>
     <string name="sys_url_wxiwei">https://my.oschina.net/wxiwei</string>
     <string name="sys_url_internet_search">http://www.baidu.com</string>
-    <string name="sys_search_hint">Search for files</string>
-    <string name="sys_no_match">No matches.</string>
-    <string name="sys_share_title">Sending mail…</string>
-    <string name="sys_progress_message_loading">Loading, please wait…</string>
+    <string name="sys_search_hint">Поиск файлов</string>
+    <string name="sys_no_match">Нет совпадений.</string>
+    <string name="sys_share_title">Отправка письма…</string>
+    <string name="sys_progress_message_loading">Загрузка, пожалуйста, подождите…</string>
 
     <!--      file list         -->
-    <string name="file_toolsbar_create_folder">Create folder</string>
-    <string name="file_toolsbar_rename">Rename</string>
-    <string name="file_toolsbar_copy">Copy</string>
-    <string name="file_toolsbar_cut">Cut</string>
-    <string name="file_toolsbar_paste">Paste</string>
-    <string name="file_toolsbar_delete">Delete</string>
-    <string name="file_toolsbar_share">Share</string>
-    <string name="file_toolsbar_sort">Sort</string>
-    <string name="file_toolsbar_print">Printer</string>
-    <string name="file_toolsbar_mark_star">Mark</string>
-    <string name="file_toolsbar_unmark_star">UnMark</string>
-    <string name="file_message_empty_directory">Empty Folder</string>
+    <string name="file_toolsbar_create_folder">Создать папку</string>
+    <string name="file_toolsbar_rename">Переименовать</string>
+    <string name="file_toolsbar_copy">Копировать</string>
+    <string name="file_toolsbar_cut">Вырезать</string>
+    <string name="file_toolsbar_paste">Вставить</string>
+    <string name="file_toolsbar_delete">Удалить</string>
+    <string name="file_toolsbar_share">Поделиться</string>
+    <string name="file_toolsbar_sort">Сортировать</string>
+    <string name="file_toolsbar_print">Принтер</string>
+    <string name="file_toolsbar_mark_star">Отметить</string>
+    <string name="file_toolsbar_unmark_star">Снять отметку</string>
+    <string name="file_message_empty_directory">Пустая папка</string>
 
     <!--      application         -->
-    <string name="app_toolsbar_hyperlink">Goto</string>
-    <string name="app_toolsbar_find">Find</string>
-    <string name="app_toolsbar_share">Share</string>
-    <string name="app_toolsbar_internet_search">Internet Search</string>
-    <string name="app_toolsbar_read">Read</string>
-    <string name="app_toolsbar_approve">Approve</string>
-    <string name="app_toolsbar_generated_picture">Generated Picture</string>
-    <string name="app_toolsbar_draw">Draw Mode</string>
-    <string name="app_toolsbar_back">Back</string>
-    <string name="app_toolsbar_pen">UnDraw</string>
-    <string name="app_toolsbar_pen_check">Draw</string>
-    <string name="app_toolsbar_eraser">UnErase</string>
-    <string name="app_toolsbar_eraser_check">Erase</string>
-    <string name="app_toolsbar_color">Pen Settings</string>
-    <string name="app_searchbar_backward">Find Backward</string>
-    <string name="app_searchbar_forward">Find Forward</string>
-    <string name="app_searchbar_find">Find</string>
-    <string name="app_searchbar_failed">iOffice Reader cannot find the data you are searching for</string>
-    <string name="app_searchbar_reachedBegin">iOffice Reader has reached the beginning of the document</string>
-    <string name="app_searchbar_reachedEnd">iOffice Reader has reached the end of the document</string>
+    <string name="app_toolsbar_internet_search">Поиск в Интернете</string>
+    <string name="app_toolsbar_generated_picture">Сгенерированное изображение</string>
+    <string name="app_toolsbar_hyperlink">Перейти</string>
+    <string name="app_toolsbar_find">Найти</string>
+    <string name="app_toolsbar_share">Поделиться</string>
+    <string name="app_toolsbar_read">Читать</string>
+    <string name="app_toolsbar_approve">Одобрить</string>
+    <string name="app_toolsbar_draw">Рисовать Mode</string>
+    <string name="app_toolsbar_back">Назад</string>
+    <string name="app_toolsbar_pen">Отменить рисование</string>
+    <string name="app_toolsbar_pen_check">Рисовать</string>
+    <string name="app_toolsbar_eraser">Отменить стирание</string>
+    <string name="app_toolsbar_eraser_check">Стереть</string>
+    <string name="app_toolsbar_color">Настройки пера</string>
+    <string name="app_searchbar_backward">Найти назад</string>
+    <string name="app_searchbar_forward">Найти вперёд</string>
+    <string name="app_searchbar_find">Находить</string>
+    <string name="app_searchbar_failed">iOffice Reader не может найти нужные вам данные.</string>
+    <string name="app_searchbar_reachedBegin">iOffice Reader достиг начала документа.</string>
+    <string name="app_searchbar_reachedEnd">iOffice Reader достиг конца документа.</string>
 
     <!--      word         -->
-    <string name="wp_toolsbar_switch_view">Switch View</string>
-    <string name="wp_toolsbar_print_mode">Print Mode</string>
-    <string name="wp_toolsbar_select_text">Select Text</string>
+    <string name="wp_toolsbar_switch_view">Переключить вид</string>
+    <string name="wp_toolsbar_print_mode">Режим печати</string>
+    <string name="wp_toolsbar_select_text">Выбрать текст</string>
 
     <!--      excel         -->
-    <string name="ss_toolsbar_sheet_switch">Sheet Switch</string>
+    <string name="ss_toolsbar_sheet_switch">Переключение листов</string>
 
     <!--      ppt         -->
-    <string name="pg_toolsbar_note">Note</string>
-    <string name="pg_slideshow">SlideShow</string>
-    <string name="pg_slideshow_pageup">Page Up</string>
-    <string name="pg_slideshow_pagedown">Page Down</string>
+    <string name="pg_toolsbar_note">Примечание</string>
+    <string name="pg_slideshow">Слайд-шоу</string>
+    <string name="pg_slideshow_pageup">Страница вверх</string>
+    <string name="pg_slideshow_pagedown">Страница вниз</string>
 
-    <string name="loading">loading…</string>
-    <string name="text_encoding">Text Encoding</string>
-    <string name="dialog_insufficient_memory">Unable to complete operation due to insufficient memory</string>
-    <string name="dialog_system_crash">System crash, terminate running</string>
-    <string name="bad_file">Bad file</string>
-    <string name="dialog_old_document">The document is too old - Office 95 or older, which is not supported</string>
-    <string name="dialog_parse_error">File parsing error</string>
-    <string name="dialog_rtf_file">The document is really a RTF file, which is not supported</string>
-    <string name="searching">Searching…</string>
-    <string name="dialog_find_not_found">Content not found</string>
-    <string name="dialog_find_to_begin">Search to the document begin</string>
-    <string name="dialog_find_to_end">Search to the document end</string>
-    <string name="dialog_enter_password">Enter Password</string>
-    <string name="dialog_cannot_encrypted_file">Cannot process encrypted file</string>
-    <string name="dialog_password_incorrect">Password is incorrect!</string>
-    <string name="exit_slideshow">End of slideshow, tap to exit.</string>
-    <string name="sd_card_error">SD Card Error</string>
-    <string name="sd_card_writedenied">SD Card write permission denied</string>
-    <string name="sd_card_nospaceleft">SD Card has no space left</string>
-    <string name="open_failed">open failed</string>
+    <string name="loading">Загрузка…</string>
+    <string name="text_encoding">Кодировка текста</string>
+    <string name="dialog_insufficient_memory">Не удалось завершить операцию из-за нехватки памяти</string>
+    <string name="dialog_system_crash">Сбой системы, завершение работы</string>
+    <string name="bad_file">Неисправный файл</string>
+    <string name="dialog_old_document">Документ слишком старый — Office 95 или более ранняя версия, которая не поддерживается</string>
+    <string name="dialog_parse_error">Ошибка анализа файла</string>
+    <string name="dialog_rtf_file">Документ на самом деле является файлом RTF, который не поддерживается</string>
+    <string name="searching">Поиск…</string>
+    <string name="dialog_find_not_found">Содержимое не найдено</string>
+    <string name="dialog_find_to_begin">Искать начало документа</string>
+    <string name="dialog_find_to_end">Искать конец документа</string>
+    <string name="dialog_enter_password">Введите пароль</string>
+    <string name="dialog_cannot_encrypted_file">Невозможно обработать зашифрованный файл</string>
+    <string name="dialog_password_incorrect">Пароль неверный!</string>
+    <string name="exit_slideshow">Конец слайд-шоу, нажмите, чтобы выйти.</string>
+    <string name="sd_card_error">Ошибка карты SD</string>
+    <string name="sd_card_writedenied">Отказано в доступе к записи на карту SD</string>
+    <string name="sd_card_nospaceleft">На карте SD нет места</string>
+    <string name="open_failed">Не удалось открыть</string>
+
+
+    <string name="Wifi">Wi-Fi</string>
+    <string name="text">Текст</string>
+    <string name="url">URL</string>
+    <string name="sms">SMS</string>
+    <string name="raw">Необработанный</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="phone">Телефон</string>
+    <string name="text2">Текст</string>
+    <string name="upi">UPI</string>
+    <string name="location">Местоположение</string>
+    <string name="product">Товар</string>
+    <string name="barcode">Штрихкод</string>
+    <string name="delete_all_files">Удалить все файлы</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="crop_activity_title">Обрезать изображение</string>
+    <string name="scan_image">Сканировать изображение</string>
+    <string name="image_loading_failed">Не удалось загрузить изображение</string>
+    <string name="barcode_not_found">Штрихкод не обнаружен</string>
+    <string name="something_went_wrong">Извините, что-то пошло не так</string>
+    <string name="start_scanning">Начать сканирование</string>
+    <string name="select_other">Выбрать другое</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Preference Titles -->
+    <string name="messages_header">Сообщения</string>
+    <string name="sync_header">Синхронизация</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Ваша подпись</string>
+    <string name="reply_title">Действие ответа по умолчанию</string>
+    <string name="permissionDeniedMessageCam">Для корректной работы приложению необходим доступ к камере. Нажмите «Разрешить» -> «Разрешения» -> «Камера» -> «Разрешить только при использовании приложения».</string>
+    <string name="permissionDeniedMessageStorage">Чтобы выбрать изображение из галереи, приложению необходим доступ к хранилищу устройства. Нажмите «Разрешить» -> «Разрешения» -> «Файлы и медиа» -> «Разрешить доступ только к медиафайлам».</string>
+    <string name="permissionDeniedMessageSaveImage">Чтобы сохранить изображение, приложению необходим доступ к хранилищу устройства. Нажмите «Разрешить» -> «Разрешения» -> «Файлы и медиа» -> «Разрешить доступ только к медиафайлам».</string>
+    <string name="productMessage">Нажмите кнопку запуска, чтобы получить информацию о продукте.</string>
+    <string name="deleteAllWarning">«Вы собираетесь удалить все элементы и не сможете отменить изменения. Вы уверены, что хотите удалить все элементы?»</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Периодически синхронизировать электронную почту</string>
+    <string name="attachment_title">Загружать входящие вложения</string>
+    <string name="attachment_summary_on">Автоматически загружать вложения для входящих писем</string>
+    <string name="attachment_summary_off">Загружать вложения только по запросу вручную</string>
+    <string name="initial_zoom">1.0x</string>
+    <string name="save_file">Сохранить файл</string>
+    <string name="ean">EAN 13</string>
+    <string name="light_blue">Светло-синий</string>
+    <string name="dark_blue">Тёмно-синий</string>
+    <string name="light_green">Светло-зелёный</string>
+    <string name="dark_green">Тёмно-зелёный</string>
+    <string name="system_default">Системные настройки по умолчанию</string>
+    <string name="no_data">Нет доступных данных для отображения</string>
+    <string name="swipe_delete_info">Можно просто смахнуть, чтобы удалить</string>
+    <string name="apply_theme_pref_summary">Применить пользовательскую тему с разными тонами</string>
+
+    <string name="light_blue_int_val">0</string>
+    <string name="dark_blue_int_val">1</string>
+    <string name="light_green_int_val">2</string>
+    <string name="dark_green_int_val">3</string>
+    <string name="system_default_int_val">4</string>
+
+    <string name="create_qr">Создать QR-код</string>
+    <string name="Copy">Копировать</string>
+    <string name="share">Поделиться</string>
+    <string name="launch">Запустить</string>
+    <string name="fetching">извлечение...</string>
+    <string name="create">Создать</string>
+    <string name="create_qr_notif_message">Нажмите здесь, чтобы создать QR-код</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Food Facts -->
+    <string name="nova_1_info">Unprocessed or minimally processed food</string>
+    <string name="nova_2_info">Processed culinary ingredients</string>
+    <string name="nova_3_info">Processed food</string>
+    <string name="nova_4_info">Ultra-processed food</string>
+    <string name="nutri_score_a">Very good nutritional quality</string>
+    <string name="nutri_score_b">Good nutritional quality</string>
+    <string name="nutri_score_c">Average nutritional quality</string>
+    <string name="nutri_score_d">Poor nutritional quality</string>
+    <string name="nutri_score_e">Bad nutritional quality</string>
+    <string name="nutri_score_unknown">Nutritional quality not available</string>
+    <string name="nova_unknown_info">Nova rating not available</string>
+    <string name="nutrition_type">Nutrition Type</string>
+    <string name="per_100g_100ml">Per 100g/100ml</string>
+    <string name="per_serving">Per Serving</string>
+    <string name="product_name_unavailable">Product name unavailable</string>
+    <string name="nova_group">Nova Group</string>
+    <string name="nutri_score">Nutri-Score</string>
+    <string name="food_product_get_nutriments">Food product? Get nutriments</string>
+    <string name="get_nutriments_message">If the scanned barcode corresponds to a food item, you can retrieve detailed information about the product from the OpenFoodFacts database. Please note that the accuracy of this data may vary.</string>
+
+    <!-- Settings Preferences -->
+    <string name="get_details">Подробности</string>
+    <string name="app_version">Версия приложения</string>
+    <string name="help">Справка и отзывы</string>
+    <string name="default_cam_settings_summary">По умолчанию будет использоваться задняя камера</string>
+    <string name="cam_settings_title">Использовать фронтальную камеру</string>
+    <string name="auto_open_url_title">Автоматически открывать URL</string>
+    <string name="auto_open_url_summary">Открывать URL автоматически после успешного сканирования</string>
+    <string name="vibration_effect_settings_title">Эффект вибрации</string>
+    <string name="vibration_effect_settings_summary">Вибрация при успешном сканировании</string>
+    <string name="scan_history_settings_title">История сканирования</string>
+    <string name="scan_history_settings_summary">Добавить отсканированные данные в историю</string>
+    <string name="pref_camera_and_others">Камера и другое</string>
+    <string name="pref_themes">Темы</string>
+    <string name="select_theme_settings_title">Выбрать тему</string>
+    <string name="source_code_preference_summary">Вы будете перенаправлены в репозиторий исходного кода</string>
+    <string name="source_code">Исходный код</string>
+    <string name="search_history">Элементы истории поиска.</string>
+    <string name="searchHint">Введите данные штрихкода...</string>
+    <string name="no_saved_items">Штрихкоды для отображения не найдены.</string>
+
+    <string name="email">Email</string>
+    <string name="delete">Delete</string>
+    <string name="yes">Yes</string>
+    <string name="delete_confirmation">Are you sure to delete this item?</string>
+    <string name="cannot_delete_warning">Sorry, Unable to delete this item.</string>
+    <string name="deleted_item">Item deleted successfully</string>
+    <string name="undo">Undo</string>
+
+    <string name="wifi_config_saved">Configuration saved or modified successfully</string>
+    <string name="invalid_wifi_config">Something went wrong - invalid configuration</string>
+    <string name="wifi_config_exist">Configuration already exist (as-is) on device, nothing changed</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="maps_not_installed">Google Maps is not installed on your device</string>
+    <string name="wifi_saved_dialog_message"><![CDATA["Network details saved successfully. The device may not connect automatically. If the device does not connect, please click open, go to saved networks and select "]]></string>
+    <string name="okay">Okay</string>
+    <string name="open">Open</string>
+    <string name="empty_qr_message">Sorry, this QR code doesn\'t contain any data</string>
+    <string name="rate_us">Оцените нас</string>
+    <string name="share_app">Поделиться приложением❤</string>
+    <string name="privacy_policy">политика конфиденциальности</string>
+
+    <string-array name="theme_types">
+        <item>@string/light_blue</item>
+        <item>@string/dark_blue</item>
+        <item>@string/light_green</item>
+        <item>@string/dark_green</item>
+        <item>@string/system_default</item>
+    </string-array>
+
+    <string-array name="pref_num">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
 </resources>

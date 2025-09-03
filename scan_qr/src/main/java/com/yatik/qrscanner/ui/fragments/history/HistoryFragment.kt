@@ -48,6 +48,7 @@ import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
+import uz.alisoft.office.AppString
 
 @AndroidEntryPoint
 class HistoryFragment : Fragment() {
@@ -147,7 +148,7 @@ class HistoryFragment : Fragment() {
                     val builder = AlertDialog.Builder(requireContext())
                     builder.setTitle("WARNING")
                         .setIcon(R.drawable.warning_24)
-                        .setMessage(R.string.deleteAllWarning)
+                        .setMessage(AppString.deleteAllWarning)
                         .setPositiveButton("Yes") { _, _ ->
                             barcodeViewModel.deleteAll()
                         }
@@ -191,8 +192,8 @@ class HistoryFragment : Fragment() {
                 val position = viewHolder.absoluteAdapterPosition
                 val barcodeDetails = adapter.getItemOnPosition(position)
                 barcodeViewModel.delete(barcodeDetails)
-                Snackbar.make(view, getString(R.string.deleted_item), Snackbar.LENGTH_LONG).apply {
-                    setAction(getString(R.string.undo)) {
+                Snackbar.make(view, getString(AppString.deleted_item), Snackbar.LENGTH_LONG).apply {
+                    setAction(getString(AppString.undo)) {
                         barcodeViewModel.undoDeletion(barcodeDetails)
                     }
                     show()
@@ -205,7 +206,7 @@ class HistoryFragment : Fragment() {
     }
 
     private fun setupSearch(searchView: SearchView) {
-        searchView.queryHint = getString(R.string.searchHint)
+        searchView.queryHint = getString(AppString.searchHint)
         searchView.setOnQueryTextListener(object : SearchView.OnQueryTextListener {
             override fun onQueryTextSubmit(searchQuery: String?): Boolean {
                 return if (searchQuery != null) {
@@ -227,26 +228,26 @@ class HistoryFragment : Fragment() {
 
     private fun deleteDialog(barcodeDetails: BarcodeDetails?) {
         val builder = AlertDialog.Builder(requireContext())
-        builder.setTitle(R.string.delete)
-        builder.setMessage(R.string.delete_confirmation)
-        builder.setPositiveButton(R.string.yes) { _, _ ->
+        builder.setTitle(AppString.delete)
+        builder.setMessage(AppString.delete_confirmation)
+        builder.setPositiveButton(AppString.yes) { _, _ ->
             if (barcodeDetails != null) {
                 barcodeViewModel.delete(barcodeDetails)
                 view?.let {
-                    Snackbar.make(it, getString(R.string.swipe_delete_info), Snackbar.LENGTH_SHORT)
+                    Snackbar.make(it, getString(AppString.swipe_delete_info), Snackbar.LENGTH_SHORT)
                         .show()
                 }
             } else {
                 Toast.makeText(
                     requireContext(),
-                    R.string.cannot_delete_warning,
+                    AppString.cannot_delete_warning,
                     Toast.LENGTH_SHORT
                 ).show()
             }
         }
         builder.setNegativeButton("No") { dialog, _ ->
             view?.let {
-                Snackbar.make(it, getString(R.string.swipe_delete_info), Snackbar.LENGTH_LONG)
+                Snackbar.make(it, getString(AppString.swipe_delete_info), Snackbar.LENGTH_LONG)
                     .show()
             }
             dialog.dismiss()

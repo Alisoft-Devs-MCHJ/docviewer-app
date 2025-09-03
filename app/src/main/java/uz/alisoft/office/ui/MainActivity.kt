@@ -12,8 +12,11 @@ import android.util.Log
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
+import androidx.navigation.NavController
+import androidx.navigation.NavDestination
 import androidx.navigation.findNavController
 import androidx.navigation.ui.setupWithNavController
+import androidx.savedstate.SavedState
 import com.cherry.lib.doc.DocViewerActivity
 import com.cherry.lib.doc.bean.DocSourceType
 import com.cherry.lib.doc.util.FileUtils
@@ -24,6 +27,7 @@ import com.cherry.permissions.lib.annotations.AfterPermissionGranted
 import com.cherry.permissions.lib.dialogs.SettingsDialog
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import com.yatik.qrscanner.ui.QrCodeActivity
+import com.yatik.qrscanner.ui.SettingsActivity
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -74,6 +78,11 @@ class MainActivity : AppCompatActivity(),EasyPermissions.PermissionCallbacks  {
             }
         }
         initData()
+        /*navController.addOnDestinationChangedListener { _, destination, _ ->
+            if (destination.id == R.id.navigation_settings) {
+
+            }
+        }*/
     }
 
     fun initData() {

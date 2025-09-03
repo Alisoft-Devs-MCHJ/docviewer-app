@@ -4,6 +4,7 @@ import android.content.Context
 import android.widget.TextView
 import com.google.android.material.color.MaterialColors.getColor
 import com.yatik.qrscanner.R
+import uz.alisoft.office.AppString
 import uz.alisoft.office.data.models.food.Product
 import uz.alisoft.office.data.models.food.TableRowData
 
@@ -82,11 +83,11 @@ private fun setValOrDash(value: String?, unit: String): String =
 
 fun getNovaInfo(context: Context, value: Int?): String {
     return when (value) {
-        1 -> context.getString(R.string.nova_1_info)
-        2 -> context.getString(R.string.nova_2_info)
-        3 -> context.getString(R.string.nova_3_info)
-        4 -> context.getString(R.string.nova_4_info)
-        else -> context.getString(R.string.nova_unknown_info)
+        1 -> context.getString(AppString.nova_1_info)
+        2 -> context.getString(AppString.nova_2_info)
+        3 -> context.getString(AppString.nova_3_info)
+        4 -> context.getString(AppString.nova_4_info)
+        else -> context.getString(AppString.nova_unknown_info)
     }
 }
 
@@ -103,12 +104,12 @@ fun setNovaColor(context: Context, textView: TextView, value: Int?) {
 
 fun getNutriInfo(context: Context, value: String?): String {
     return when (value) {
-        "a" -> context.getString(R.string.nutri_score_a)
-        "b" -> context.getString(R.string.nutri_score_b)
-        "c" -> context.getString(R.string.nutri_score_c)
-        "d" -> context.getString(R.string.nutri_score_d)
-        "e" -> context.getString(R.string.nutri_score_e)
-        else -> context.getString(R.string.nutri_score_unknown)
+        "a" -> context.getString(AppString.nutri_score_a)
+        "b" -> context.getString(AppString.nutri_score_b)
+        "c" -> context.getString(AppString.nutri_score_c)
+        "d" -> context.getString(AppString.nutri_score_d)
+        "e" -> context.getString(AppString.nutri_score_e)
+        else -> context.getString(AppString.nutri_score_unknown)
     }
 }
 

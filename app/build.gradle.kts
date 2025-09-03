@@ -89,10 +89,16 @@ dependencies {
     kapt(libs.hilt.android.compiler)
     //debugImplementation libs.hilt.android.testing
     //kaptAndroidTest libs.hilt.android.compiler
+
     // Room components
     implementation(libs.room.ktx)
     ksp(libs.room.compiler)
     annotationProcessor(libs.room.compiler)
+
+    // Paging Components
+    implementation(libs.paging.runtime.ktx)
+    implementation(libs.room.paging)
+    testImplementation(libs.paging.common.ktx)
 
      /* Timber */
     implementation("com.jakewharton.timber:timber:5.0.1")

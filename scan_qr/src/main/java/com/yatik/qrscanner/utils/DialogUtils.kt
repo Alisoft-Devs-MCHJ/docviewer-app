@@ -36,6 +36,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.core.content.ContextCompat
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
+import uz.alisoft.office.AppString
 
 /**
  * Displays a rating dialog to the user, allowing them to provide feedback and ratings.
@@ -139,11 +140,11 @@ fun noPermissionDialog(context: Context, message: String) {
 
 fun afterWiFiSavingDialog(context: Context, ssid: String) {
     val builder = AlertDialog.Builder(context)
-    builder.setMessage(context.getString(R.string.wifi_saved_dialog_message) + ssid)
-        .setNegativeButton(context.getString(R.string.cancel)) { dialog: DialogInterface?, _: Int ->
+    builder.setMessage(context.getString(AppString.wifi_saved_dialog_message) + ssid)
+        .setNegativeButton(context.getString(AppString.cancel)) { dialog: DialogInterface?, _: Int ->
             dialog?.dismiss()
         }
-        .setPositiveButton(context.getString(R.string.open)) { _: DialogInterface?, _: Int ->
+        .setPositiveButton(context.getString(AppString.open)) { _: DialogInterface?, _: Int ->
             context.startActivity(Intent(Settings.ACTION_WIFI_SETTINGS))
         }
     val dialog = builder.create()
