@@ -2,6 +2,7 @@ package uz.alisoft.office.ui.home.adapter
 
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import uz.alisoft.office.AppString
 import uz.alisoft.office.data.models.document.DocGroupInfo
 import uz.alisoft.office.databinding.RvDocCellBinding
 
@@ -23,7 +24,7 @@ class DocViewHolder(private val binding:RvDocCellBinding,
     private val cellAdapter = DocCellAdapter(listener,lang)
 
     fun bindData(data: DocGroupInfo?) {
-        binding.mTvTypeName.text = data?.typeName
+        binding.mTvTypeName.text = binding.root.context.getString(data?.typeName?: AppString.images)
         cellAdapter.showDatas(data?.docList)
         binding.mRvDocCell.adapter = cellAdapter
         val layoutManager = GridLayoutManager(binding.root.context,2,GridLayoutManager.HORIZONTAL, false)

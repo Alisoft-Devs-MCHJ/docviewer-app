@@ -283,4 +283,11 @@
         <item>ru</item>
         <item>uz</item>
     </string-array>
+
+    <string name="documents">Documents (doc  &amp; docx)</string>
+    <string name="tables">Tables (xls &amp; xlsx)</string>
+    <string name="presentations">Presentations (ppt &amp; pptx)</string>
+    <string name="books">Books (pdf)</string>
+    <string name="text_files">Text files (txt)</string>
+    <string name="images">Pictures</string>
 </resources>

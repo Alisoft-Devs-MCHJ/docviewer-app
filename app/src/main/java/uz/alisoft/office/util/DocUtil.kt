@@ -9,6 +9,8 @@ import android.webkit.MimeTypeMap
 import com.cherry.lib.doc.R
 import com.cherry.lib.doc.bean.FileType
 import com.cherry.lib.doc.util.FileUtils
+import uz.alisoft.office.App
+import uz.alisoft.office.AppString
 import uz.alisoft.office.data.models.document.DocGroupInfo
 import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.data.models.document.DocInfoEntity
@@ -233,6 +235,7 @@ object DocUtil {
             item.path = path
             item.mimeType = mimeType
             item.createdAt = lastModified * 1000
+            item.updatedAt = System.currentTimeMillis()
             item.fileSize = getFormatSize(fileSize.toDouble())
 
             var fileType = FileUtils.getFileTypeForUrl(path)
@@ -255,7 +258,7 @@ object DocUtil {
                 imageList.add(item)
             }
         }
-        if (docList.isNotEmpty()) {
+        /*if (docList.isNotEmpty()) {
             docGroupList.add(DocGroupInfo("DOC & DOCX", docList))
         }
         if (excelList.isNotEmpty()) {
@@ -272,7 +275,7 @@ object DocUtil {
         }
         if (imageList.isNotEmpty()) {
             docGroupList.add(DocGroupInfo("IMAGE", imageList))
-        }
+        }*/
         return docGroupList
     }
 
@@ -343,25 +346,25 @@ object DocUtil {
         return (result4.setScale(2, BigDecimal.ROUND_HALF_UP).toPlainString() + " tb")
     }
 
-    fun typeFromString(fileType:Int):String {
+    fun typeFromString(fileType:Int): Int {
         if (fileType == FileType.DOC || fileType == FileType.DOCX) {
-           return  "Xujjatlar (doc & docx)"
+           return AppString.documents
         }
         if (fileType == FileType.XLS || fileType == FileType.XLSX) {
-            return "Jadvallar (xls & xlsx)"
+            return AppString.tables
         }
         if (fileType == FileType.PPT || fileType == FileType.PPTX) {
-            return "Taqdimotlar (ppt & pptx)"
+            return AppString.presentations
         }
         if (fileType == FileType.PDF) {
-            return "Kitoblar (pdf)"
+            return AppString.books
         }
         if (fileType == FileType.TXT) {
-            return "Matn fayllari (txt)"
+            return AppString.text_files
         }
         if (fileType == FileType.IMAGE) {
-            return "Rasmlar"
+            return AppString.images
         }
-        return "Aniqlamnagan tur"
+        return AppString.images
     }
 }

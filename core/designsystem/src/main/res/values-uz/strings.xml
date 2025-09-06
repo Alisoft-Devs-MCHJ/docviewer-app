@@ -258,4 +258,11 @@
         <item>3</item>
         <item>4</item>
     </string-array>
+
+    <string name="documents">Xujjatlar (doc  &amp; docx)</string>
+    <string name="tables">Jadvallar (xls &amp; xlsx)</string>
+    <string name="presentations">Taqdimotlar (ppt &amp; pptx)</string>
+    <string name="books">Kitoblar (pdf)</string>
+    <string name="text_files">Matn fayllari (txt)</string>
+    <string name="images">Rasmlar</string>
 </resources>

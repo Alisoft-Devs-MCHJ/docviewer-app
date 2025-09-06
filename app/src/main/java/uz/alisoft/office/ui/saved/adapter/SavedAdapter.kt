@@ -36,6 +36,12 @@ class SavedAdapter(private val listener:ISavedListener):ListAdapter<DocInfo, Sav
                 binding.ivSaved.setImageResource(R.drawable.ic_heart_outline)
             }
             binding.ivSaved.setOnClickListener {
+                listener.onUnStar(model)
+            }
+            binding.cardview.setOnClickListener {
+                listener.onItemClick(model)
+            }
+            binding.root.setOnClickListener {
                 listener.onItemClick(model)
             }
         }
@@ -52,6 +58,7 @@ class SavedAdapter(private val listener:ISavedListener):ListAdapter<DocInfo, Sav
     }
     interface ISavedListener{
         fun onItemClick(model:DocInfo)
+        fun onUnStar(model:DocInfo)
     }
 }
 private val diffUtil = object :ItemCallback<DocInfo>(){

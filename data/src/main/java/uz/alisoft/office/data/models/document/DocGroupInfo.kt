@@ -14,6 +14,6 @@ import androidx.annotation.Keep
  */
 @Keep
 data class DocGroupInfo(
-    var typeName: String? = null,
+    var typeName: Int? = null,
     var docList: ArrayList<DocInfo>? = null
 )

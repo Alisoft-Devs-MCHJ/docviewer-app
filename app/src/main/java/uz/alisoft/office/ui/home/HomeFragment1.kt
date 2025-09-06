@@ -23,9 +23,11 @@ import com.cherry.lib.doc.util.FileUtils
 import com.google.android.material.tabs.TabLayoutMediator
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
+import timber.log.Timber
 import uz.alisoft.office.data.IPreference
 import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.databinding.FragmentHome1Binding
+import uz.alisoft.office.ui.home.adapter.BannerAdapter
 import uz.alisoft.office.ui.home.adapter.BannerNewsAdapter
 import uz.alisoft.office.ui.home.adapter.DocAdapter
 import uz.alisoft.office.ui.home.adapter.DocCellViewHolder
@@ -51,15 +53,13 @@ class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellLis
     private val handler = Handler(Looper.getMainLooper())
 
     private var isSliderShow: Boolean = false
-
+    private val bannerAdapter by lazy { BannerAdapter() }
     private val observableNews = Observer<List<NewsData>> { d ->
-        val screenList = mutableListOf<Fragment>()
-        d.forEach { screenList.add(BannerFragment.getInstaince(it, this)) }
-        val bannerAdapter = BannerNewsAdapter(requireActivity(), screenList)
-        binding.vpStart.adapter = bannerAdapter
-        TabLayoutMediator(binding.tabIndicator, binding.vpStart) { tab, _ ->
-            tab.view.isClickable = false
-        }.attach()
+            bannerAdapter.setData(d)
+            binding.vpStart.adapter = bannerAdapter
+            TabLayoutMediator(binding.tabIndicator, binding.vpStart) { tab, _ ->
+                tab.view.isClickable = false
+            }.attach()
     }
 
     override fun onCreateView(
@@ -89,17 +89,11 @@ class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellLis
     private fun setUpViews() {
         if (isSliderShow) {
             isSliderShow = false
-            val screenList = mutableListOf<Fragment>()
-            screenList.add(
-                BannerFragment.getInstaince(NewsData(
-                        url = "https://islom.uz/img", createdAt = Date()), this))
-            screenList.add(
-                BannerFragment.getInstaince(NewsData(
-                        url = "https://islom.uz/img", createdAt = Date()), this))
-            screenList.add(
-                BannerFragment.getInstaince(NewsData(
-                        url = "https://islom.uz/img", createdAt = Date()), this))
-            val bannerAdapter = BannerNewsAdapter(requireActivity(), screenList)
+            val screenList = mutableListOf<NewsData>()
+            screenList.add(NewsData(url = "https://islom.uz/img", createdAt = Date()))
+            screenList.add(NewsData(url = "https://islom.uz/img", createdAt = Date()))
+            screenList.add(NewsData(url = "https://islom.uz/img", createdAt = Date()))
+            bannerAdapter.setData(screenList)
             binding.vpStart.adapter = bannerAdapter
             TabLayoutMediator(binding.tabIndicator, binding.vpStart) { tab, _ ->
                 tab.view.isClickable = false
@@ -132,7 +126,6 @@ class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellLis
             val file = File(requireContext().cacheDir, data.fileName)
             openDoc(file.absolutePath, DocSourceType.PATH)
         }
-
     }
 
     override fun onItemClick(id: Long, isSaved: Boolean) {
@@ -157,7 +150,7 @@ class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellLis
 
     override fun run() {
         val position = binding.vpStart.currentItem
-        binding.vpStart.setCurrentItem((position + 1) % 4, true)
+        binding.vpStart.setCurrentItem((position + 1) % 3, true)
         handler.postDelayed(this, 3_000L)
     }
 

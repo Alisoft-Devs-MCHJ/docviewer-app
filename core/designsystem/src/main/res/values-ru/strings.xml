@@ -260,4 +260,10 @@
         <item>3</item>
         <item>4</item>
     </string-array>
+    <string name="documents">Документы (doc и docx)</string>
+    <string name="tables">Электронные таблицы (xls и xlsx)</string>
+    <string name="presentations">Презентации (ppt и pptx)</string>
+    <string name="books">Книги (pdf)</string>
+    <string name="text_files">Текстовые файлы (txt)</string>
+    <string name="images">Изображения</string>
 </resources>

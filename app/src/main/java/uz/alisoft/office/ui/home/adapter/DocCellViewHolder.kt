@@ -4,6 +4,7 @@ import androidx.core.content.res.ResourcesCompat
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
 import com.cherry.lib.doc.bean.FileType
+import com.cherry.lib.doc.office.ss.util.format.DateTimeFormat
 import com.cherry.lib.doc.util.FileUtils
 import uz.alisoft.office.AppColor
 import uz.alisoft.office.R
@@ -12,6 +13,7 @@ import uz.alisoft.office.databinding.RvDocItemCellBinding
 import uz.alisoft.office.util.DocUtil
 import java.io.File
 import java.text.SimpleDateFormat
+import java.util.Date
 import java.util.Locale
 
 /*
@@ -30,7 +32,7 @@ class DocCellViewHolder(
     private val listener: IDocCellListener,
     private val lang:String
 ) : RecyclerView.ViewHolder(binding.root) {
-    val simpleDateFormat = SimpleDateFormat("dd MMM yyyy HH:mm", Locale(lang))
+    val simpleDateFormat = SimpleDateFormat("dd MMM yyyy HH:mm", Locale.ENGLISH)
     fun bindData(data: DocInfo) {
         var typeIcon = DocUtil.getTypeIcon(data.fileName)
         if (typeIcon == -1) {
@@ -44,7 +46,7 @@ class DocCellViewHolder(
             binding.mIvType.load(typeIcon)
         }
         binding.mTvFileName.text = data.fileName ?:""
-        binding.mTvFileDes.text = "${data?.fileSize} | ${simpleDateFormat.format(data?.createdAt)}"
+        binding.mTvFileDes.text = "${data?.fileSize} | ${simpleDateFormat.format(Date(data?.updatedAt?:0L))}"
         val resId = if (data.type == 0){
            R.drawable.ic_folder
         }else{

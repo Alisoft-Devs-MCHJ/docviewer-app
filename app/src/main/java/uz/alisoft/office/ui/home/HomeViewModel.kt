@@ -38,7 +38,8 @@ class HomeViewModel @Inject constructor(
 ) : ViewModel() {
     private val fireDatabase = FirebaseFirestore.getInstance()
     private val executor: Executor = Executors.newSingleThreadExecutor()
-    val liveNewsData = SingleLiveEvent<List<NewsData>>()
+    val liveNewsData = MutableLiveData<List<NewsData>>()
+
     val liveActionContent = SingleLiveEvent<String>()
 
     init {
