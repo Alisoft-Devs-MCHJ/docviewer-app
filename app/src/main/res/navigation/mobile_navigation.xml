@@ -9,26 +9,21 @@
         android:id="@+id/navigation_home"
         android:name="uz.alisoft.office.ui.home.HomeFragment1"
         android:label="@string/menu_home"
-        tools:layout="@layout/home_content"
-        />
+        tools:layout="@layout/home_content" />
     <fragment
         android:id="@+id/navigation_projects"
-        android:name="uz.alisoft.office.ui.projects.ProjectsFragment"
+        android:name="uz.alisoft.office.ui.saved.SavedFragment"
         android:label="@string/menu_favorite"
-        tools:layout="@layout/fragment_projects"
-        />
-
+        tools:layout="@layout/fragment_saved" />
     <fragment
         android:id="@+id/navigation_history"
-        android:name="com.yatik.qrscanner.ui.fragments.history.HistoryFragment"
+        android:name="uz.alisoft.office.ui.history.HomeHistoryFragment"
         android:label="@string/menu_history"
-        tools:layout="@layout/fragment_history"
-        />
-
+        tools:layout="@layout/fragment_home_history" />
     <fragment
         android:id="@+id/navigation_settings"
         android:name="uz.alisoft.office.ui.settings.SettingsFragment"
         android:label="@string/menu_settings"
-        tools:layout="@layout/fragment_settings"
+        tools:layout="@layout/screen_settings"
         />
 </navigation>

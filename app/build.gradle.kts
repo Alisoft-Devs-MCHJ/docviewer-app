@@ -6,6 +6,7 @@ plugins {
     alias(libs.plugins.hilt.android)
     alias(libs.plugins.devtools.ksp)
     alias(libs.plugins.kotlin.kapt)
+    id("kotlin-parcelize")
 }
 
 android {
@@ -16,15 +17,15 @@ android {
         applicationId = "uz.alisoft.office"
         minSdk = 24
         targetSdk = 35
-        versionCode = 7
-        versionName = "1.0.5"
+        versionCode = 8
+        versionName = "1.0.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
             isShrinkResources = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
@@ -64,7 +65,7 @@ android {
 }
 
 dependencies {
-
+    implementation(libs.preference.ktx)
     implementation(libs.core.ktx)
     implementation(libs.appcompat)
     implementation(libs.material)
@@ -76,22 +77,42 @@ dependencies {
     implementation(project(":library"))
     implementation(project(":scan_qr"))
     implementation(project(":core:designsystem"))
+    implementation(project(":data"))
 
     implementation("io.coil-kt:coil:1.4.0")
     implementation("com.github.Victor2018:easypermissions:v1.1.0")
-    implementation(libs.firebase.analytics)
-    implementation(libs.firebase.crashlytics)
 
+    // Firebase BOM - hamma versiyalarni moslashtiradi
+    implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
+
+    // Keyin faqat modul nomini yozasan, versiya yozilmaydi
+    implementation("com.google.firebase:firebase-firestore")
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-messaging")
+    implementation("com.google.firebase:firebase-analytics-ktx")
+    implementation("com.google.firebase:firebase-crashlytics-ktx")
+
+    /*implementation(libs.firebase.analytics)
+    implementation(libs.firebase.crashlytics)
+    implementation(libs.firebase.firestore.ktx){
+        exclude(group = "com.google.firebase", module = "firebase-common")
+    }*/
     // Hilt for testing
     // Dagger Hilt
     implementation(libs.hilt.android)
     kapt(libs.hilt.android.compiler)
     //debugImplementation libs.hilt.android.testing
     //kaptAndroidTest libs.hilt.android.compiler
+
     // Room components
     implementation(libs.room.ktx)
     ksp(libs.room.compiler)
     annotationProcessor(libs.room.compiler)
+
+    // Paging Components
+    implementation(libs.paging.runtime.ktx)
+    implementation(libs.room.paging)
+    testImplementation(libs.paging.common.ktx)
 
      /* Timber */
     implementation("com.jakewharton.timber:timber:5.0.1")

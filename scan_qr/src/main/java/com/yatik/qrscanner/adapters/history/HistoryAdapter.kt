@@ -27,6 +27,7 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.button.MaterialButton
 import com.yatik.qrscanner.R
+import uz.alisoft.office.AppString
 import uz.alisoft.office.data.models.barcode.BarcodeDetails
 import uz.alisoft.office.data.models.barcode.metadata.Format
 import uz.alisoft.office.data.models.barcode.metadata.Type
@@ -81,41 +82,41 @@ class HistoryAdapter :
                 when (type) {
                     Type.TYPE_TEXT -> {
                         if (barcode.text?.startsWith("upi://pay") == true) {
-                            typeText.setText(R.string.upi)
+                            typeText.setText(AppString.upi)
                             icon.setImageResource(R.drawable.upi_24)
                         } else {
-                            typeText.setText(R.string.text)
+                            typeText.setText(AppString.text)
                             icon.setImageResource(R.drawable.outline_text_icon)
                         }
                         setTitle(tvTitle, barcode.text)
                     }
 
                     Type.TYPE_URL -> {
-                        typeText.setText(R.string.url)
+                        typeText.setText(AppString.url)
                         setTitle(tvTitle, barcode.url?.url)
                         icon.setImageResource(R.drawable.outline_url_24)
                     }
 
                     Type.TYPE_PHONE -> {
-                        typeText.setText(R.string.phone)
+                        typeText.setText(AppString.phone)
                         setTitle(tvTitle, barcode.phone?.number)
                         icon.setImageResource(R.drawable.outline_call_24)
                     }
 
                     Type.TYPE_SMS -> {
-                        typeText.setText(R.string.sms)
+                        typeText.setText(AppString.sms)
                         setTitle(tvTitle, barcode.sms?.message)
                         icon.setImageResource(R.drawable.outline_sms_24)
                     }
 
                     Type.TYPE_WIFI -> {
-                        typeText.setText(R.string.wifi)
+                        typeText.setText(AppString.wifi)
                         setTitle(tvTitle, barcode.wiFi?.ssid)
                         icon.setImageResource(R.drawable.outline_wifi_24)
                     }
 
                     Type.TYPE_GEO -> {
-                        typeText.setText(R.string.location)
+                        typeText.setText(AppString.location)
                         setTitle(
                             tvTitle,
                             barcode.geo?.longitude.toString() + ", " + barcode.geo?.latitude
@@ -124,19 +125,19 @@ class HistoryAdapter :
                     }
 
                     Type.TYPE_EMAIL -> {
-                        typeText.setText(R.string.email)
+                        typeText.setText(AppString.email)
                         setTitle(tvTitle, barcode.email?.email)
                         icon.setImageResource(R.drawable.outline_sms_24)
                     }
 
                     Type.TYPE_ISBN -> {
-                        typeText.setText(R.string.product)
+                        typeText.setText(AppString.product)
                         setTitle(tvTitle, barcode.isbn)
                         icon.setImageResource(R.drawable.outline_product_24)
                     }
 
                     else -> {
-                        typeText.setText(R.string.raw)
+                        typeText.setText(AppString.raw)
                         setTitle(tvTitle, barcode.rawValue)
                         icon.setImageResource(R.drawable.outline_question_mark_24)
                     }
@@ -144,13 +145,13 @@ class HistoryAdapter :
             }
 
             Format.UPC_A, Format.UPC_E, Format.EAN_13, Format.EAN_8 -> {
-                typeText.setText(R.string.product)
+                typeText.setText(AppString.product)
                 setTitle(tvTitle, barcode.rawValue)
                 icon.setImageResource(R.drawable.outline_product_24)
             }
 
             else -> {
-                typeText.setText(R.string.barcode)
+                typeText.setText(AppString.barcode)
                 setTitle(tvTitle, barcode?.rawValue)
                 icon.setImageResource(R.drawable.outline_barcode_24)
             }

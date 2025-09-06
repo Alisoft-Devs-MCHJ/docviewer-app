@@ -8,6 +8,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.Fragment
 import com.yatik.qrscanner.R
+import uz.alisoft.office.AppString
 
 /*
  * Copyright 2023 Yatik
@@ -53,7 +54,7 @@ class PermissionHelper {
                 if (!it) {
                     noPermissionDialog(
                         context,
-                        context.getString(R.string.permissionDeniedMessageCam)
+                        context.getString(AppString.permissionDeniedMessageCam)
                     )
                 }
             }

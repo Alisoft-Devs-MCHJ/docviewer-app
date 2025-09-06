@@ -65,6 +65,7 @@ import com.yatik.qrscanner.utils.ratingDialog
 import dagger.hilt.android.AndroidEntryPoint
 import java.util.concurrent.ExecutionException
 import androidx.core.net.toUri
+import uz.alisoft.office.AppString
 
 @AndroidEntryPoint
 class HomeFragment : Fragment() {
@@ -127,7 +128,7 @@ class HomeFragment : Fragment() {
 
     override fun onResume() {
         super.onResume()
-        binding.zoomInfo.text = getString(R.string.initial_zoom)
+        binding.zoomInfo.text = getString(AppString.initial_zoom)
         binding.buttonFlash.setIconResource(R.drawable.outline_flash_off_28)
         if (permissionHelper.isCameraPermissionGranted(requireContext())) {
             setupCamera()

@@ -1,11 +1,10 @@
-package com.cherry.doc
+package uz.alisoft.office.ui.home.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.cherry.doc.data.DocGroupInfo
+import uz.alisoft.office.data.models.document.DocGroupInfo
 import uz.alisoft.office.databinding.RvDocCellBinding
-import uz.alisoft.office.ui.home.HomeFragment1
 import uz.alisoft.office.ui.home.adapter.DocCellViewHolder
 import uz.alisoft.office.ui.home.adapter.DocViewHolder
 
@@ -20,8 +19,9 @@ import uz.alisoft.office.ui.home.adapter.DocViewHolder
  * -----------------------------------------------------------------
  */
 
-class DocAdapter(private val listener: DocCellViewHolder.IDocCellListener)
-    : RecyclerView.Adapter<DocViewHolder>() {
+class DocAdapter(private val listener: DocCellViewHolder.IDocCellListener,
+    private val lang:String) :
+    RecyclerView.Adapter<DocViewHolder>() {
 
     private val mDataSet = mutableListOf<DocGroupInfo>()
 
@@ -33,11 +33,11 @@ class DocAdapter(private val listener: DocCellViewHolder.IDocCellListener)
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): DocViewHolder {
         val layoutInflater = LayoutInflater.from(parent.context)
-        val binding = RvDocCellBinding.inflate(layoutInflater,parent,false)
-        return DocViewHolder(binding,listener)
+        val binding = RvDocCellBinding.inflate(layoutInflater, parent, false)
+        return DocViewHolder(binding, listener, lang)
     }
 
-    override fun getItemCount(): Int  = mDataSet.size
+    override fun getItemCount(): Int = mDataSet.size
 
     override fun onBindViewHolder(holder: DocViewHolder, position: Int) {
         holder.bindData(mDataSet[position])

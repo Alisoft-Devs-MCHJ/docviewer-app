@@ -39,6 +39,7 @@ import com.yatik.qrscanner.databinding.FragmentCropperBinding
 import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.ui.fragments.history.BarcodeViewModel
 import com.yatik.qrscanner.utils.Utilities
+import uz.alisoft.office.AppString
 import uz.alisoft.office.data.utils.mappers.Mapper
 import java.io.File
 
@@ -108,7 +109,7 @@ class CropperFragment : Fragment(), CropImageView.OnSetImageUriCompleteListener,
     override fun onCropImageComplete(view: CropImageView, result: CropImageView.CropResult) {
         if (!result.isSuccessful) {
             Snackbar.make(
-                binding.root, getString(R.string.something_went_wrong), Snackbar.LENGTH_SHORT
+                binding.root, getString(AppString.something_went_wrong), Snackbar.LENGTH_SHORT
             ).show()
             return
         }
@@ -119,7 +120,7 @@ class CropperFragment : Fragment(), CropImageView.OnSetImageUriCompleteListener,
         if (croppedImageUri == null) {
             Snackbar.make(
                 view,
-                getString(R.string.something_went_wrong),
+                getString(AppString.something_went_wrong),
                 Snackbar.LENGTH_SHORT
             ).show()
         } else {
@@ -127,7 +128,7 @@ class CropperFragment : Fragment(), CropImageView.OnSetImageUriCompleteListener,
                 if (barcodes.isNullOrEmpty()) {
                     Snackbar.make(
                         view,
-                        getString(R.string.barcode_not_found),
+                        getString(AppString.barcode_not_found),
                         Snackbar.LENGTH_SHORT
                     ).show()
                     binding.cropperProgressBar.visibility = View.GONE
@@ -166,7 +167,7 @@ class CropperFragment : Fragment(), CropImageView.OnSetImageUriCompleteListener,
         if (error != null) {
             Snackbar.make(
                 binding.root,
-                getString(R.string.image_loading_failed),
+                getString(AppString.image_loading_failed),
                 Snackbar.LENGTH_SHORT
             ).show()
         }

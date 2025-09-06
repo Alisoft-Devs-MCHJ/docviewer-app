@@ -4,7 +4,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="wrap_content"
-    android:layout_margin="10dp"
+    android:layout_margin="8dp"
     android:layout_height="wrap_content">
 
     <androidx.cardview.widget.CardView
@@ -12,7 +12,7 @@
         android:layout_width="144dp"
         android:layout_height="wrap_content"
         android:clickable="true"
-        app:cardBackgroundColor="#f2f3f5"
+        app:cardBackgroundColor="#F2F3F5"
         app:cardCornerRadius="12dp"
         app:cardElevation="0dp"
         app:contentPadding="10dp"
@@ -23,18 +23,20 @@
         <androidx.cardview.widget.CardView
             android:id="@+id/mCvDocCell"
             android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:background="@color/transparent"
-            app:cardMaxElevation="0dp"
+            app:cardMaxElevation="2dp"
             app:cardCornerRadius="0dp"
-            app:cardElevation="0dp"
-            android:layout_height="wrap_content">
+            app:cardElevation="2dp"
+            app:cardUseCompatPadding="true"
+            >
 
             <ImageView
                 android:id="@+id/mIvType"
                 android:layout_width="100dp"
-                android:layout_height="80dp"
-                android:padding="8dp"
+                android:layout_height="72dp"
+                android:padding="6dp"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -48,31 +50,51 @@
         android:id="@+id/mTvFileName"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:fontFamily="@font/open_sans_extra_bold"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/cardview"
-        android:layout_marginTop="4dp"
+        android:layout_marginTop="2dp"
         android:maxLines="1"
         android:ellipsize="end"
-        android:layout_marginStart="10dp"
-        android:textSize="12sp"
+        android:layout_marginStart="8dp"
+        android:textSize="13sp"
         android:textStyle="bold"
         android:textColor="@color/black"
-        tools:text="TBSFileTest.xls"/>
+        tools:text="TBSFileTest" />
+
+    <ImageView
+        android:id="@+id/ivApplication"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/ic_folder"
+        android:layout_marginTop="2dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mTvFileName" />
 
     <TextView
         android:id="@+id/mTvFileDes"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@+id/mTvFileName"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="5dp"
-        android:layout_marginStart="10dp"
-        android:lineSpacingMultiplier="1.2"
-        android:textSize="10sp"
+        android:layout_marginTop="2dp"
+        android:fontFamily="@font/open_sans_regular_family"
         android:textColor="@color/grey_dark"
-        tools:text="2023/10/25 15:58"/>
+        android:textSize="12dp"
+        android:layout_marginStart="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ivApplication"
+        app:layout_constraintTop_toBottomOf="@+id/mTvFileName"
+        tools:text="4mb | 02 avg 2025 03:20" />
 
-
+    <ImageView
+        android:id="@+id/ivSaved"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:padding="4dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_heart_outline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

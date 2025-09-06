@@ -20,11 +20,11 @@ class Constants {
 
     companion object {
 
-        const val POLICIES_LINK = "https://sites.google.com/view/yatik-qr-scanner/home"
+        const val POLICIES_LINK = "https://www.termsfeed.com/live/77a08a6c-d3de-4770-903c-3ead3d326949"
         const val SUPPORT_MAIL = "mailto:yatikapps@outlook.com"
-        const val PLAY_STORE = "https://play.google.com/store/apps/details?id=com.yatik.qrscanner"
+        const val PLAY_STORE = "https://play.google.com/store/apps/details?id=uz.alisoft.office"
         const val GALAXY_STORE =
-            "https://apps.samsung.com/appquery/appDetail.as?appId=com.yatik.qrscanner"
+            "https://apps.samsung.com/appquery/appDetail.as?appId=uz.alisoft.office"
         const val SHARE_APP_MESSAGE =
             "Hey!! check out this awesome QR Scanner app at Play Store: ${PLAY_STORE}\n" +
                     " and at Galaxy Store: $GALAXY_STORE"

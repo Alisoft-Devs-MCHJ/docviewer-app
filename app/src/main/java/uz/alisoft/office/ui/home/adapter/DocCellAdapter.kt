@@ -1,12 +1,10 @@
-package com.cherry.doc
+package uz.alisoft.office.ui.home.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import uz.alisoft.office.data.DocInfo
+import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.databinding.RvDocItemCellBinding
-import uz.alisoft.office.ui.home.adapter.DocCellViewHolder
-import uz.alisoft.office.ui.home.adapter.DocViewHolder
 
 /*
  * -----------------------------------------------------------------
@@ -19,7 +17,7 @@ import uz.alisoft.office.ui.home.adapter.DocViewHolder
  * -----------------------------------------------------------------
  */
 
-class DocCellAdapter(private val listener: DocCellViewHolder.IDocCellListener)
+class DocCellAdapter(private val listener: DocCellViewHolder.IDocCellListener,private val lang:String)
     : RecyclerView.Adapter<DocCellViewHolder>() {
 
     var datas = ArrayList<DocInfo>()
@@ -33,7 +31,7 @@ class DocCellAdapter(private val listener: DocCellViewHolder.IDocCellListener)
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): DocCellViewHolder {
         val layoutInflater = LayoutInflater.from(parent.context)
         val binding = RvDocItemCellBinding.inflate(layoutInflater,parent,false)
-        return DocCellViewHolder(binding,listener)
+        return DocCellViewHolder(binding,listener,lang)
     }
 
     override fun getItemCount(): Int {

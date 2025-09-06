@@ -44,6 +44,7 @@ import uz.alisoft.office.data.models.barcode.metadata.Type
 import com.yatik.qrscanner.ui.QrCodeActivity
 import com.yatik.qrscanner.utils.Utilities.Companion.makeButtonTextTeal
 import dagger.hilt.android.AndroidEntryPoint
+import uz.alisoft.office.AppString
 
 /**
  * A fragment that generates different types of QR codes based on the
@@ -154,7 +155,7 @@ class GeneratorFragment : Fragment() {
 
     private fun noPermissionDialog() {
         val builder = AlertDialog.Builder(requireContext())
-        builder.setTitle("Permission Denied!").setMessage(R.string.permissionDeniedMessageSaveImage)
+        builder.setTitle("Permission Denied!").setMessage(AppString.permissionDeniedMessageSaveImage)
             .setCancelable(false)
             .setNegativeButton("Cancel") { dialog: DialogInterface, _: Int -> dialog.dismiss() }
             .setPositiveButton("Allow") { _: DialogInterface?, _: Int ->
@@ -176,7 +177,7 @@ class GeneratorFragment : Fragment() {
         when (barcodeDetails.format) {
             Format.EAN_8, Format.EAN_13, Format.UPC_A, Format.UPC_E -> {
                 binding.barcodeInfoTv.text = barcodeDetails.rawValue
-                binding.barcodeTypeTv.text = getString(R.string.product)
+                binding.barcodeTypeTv.text = getString(AppString.product)
             }
 
             Format.CODABAR, Format.CODE_39, Format.CODE_93, Format.CODE_128 -> {
@@ -200,7 +201,7 @@ class GeneratorFragment : Fragment() {
         when (barcodeDetails.type) {
             Type.TYPE_TEXT -> {
                 binding.barcodeInfoTv.text = barcodeDetails.text
-                binding.barcodeTypeTv.text = getString(R.string.text)
+                binding.barcodeTypeTv.text = getString(AppString.text)
             }
 
             Type.TYPE_WIFI -> {
@@ -209,24 +210,24 @@ class GeneratorFragment : Fragment() {
                             "Security: ${barcodeDetails.wiFi?.security}\n\n" +
                             "Password: ${barcodeDetails.wiFi?.password}"
                 binding.barcodeInfoTv.text = info
-                binding.barcodeTypeTv.text = getString(R.string.wifi)
+                binding.barcodeTypeTv.text = getString(AppString.wifi)
             }
 
             Type.TYPE_URL -> {
                 binding.barcodeInfoTv.text = barcodeDetails.url?.url
-                binding.barcodeTypeTv.text = getString(R.string.url)
+                binding.barcodeTypeTv.text = getString(AppString.url)
             }
 
             Type.TYPE_SMS -> {
                 val info = "Phone: ${barcodeDetails.phone?.number}\n\n" +
                         "Message: ${barcodeDetails.sms?.message}"
                 binding.barcodeInfoTv.text = info
-                binding.barcodeTypeTv.text = getString(R.string.sms)
+                binding.barcodeTypeTv.text = getString(AppString.sms)
             }
 
             Type.TYPE_PHONE -> {
                 binding.barcodeInfoTv.text = barcodeDetails.phone?.number
-                binding.barcodeTypeTv.text = getString(R.string.phone)
+                binding.barcodeTypeTv.text = getString(AppString.phone)
             }
 
             else -> {

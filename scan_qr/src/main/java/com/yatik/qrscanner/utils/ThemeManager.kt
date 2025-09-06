@@ -4,6 +4,7 @@ import android.app.Activity
 import androidx.preference.PreferenceManager
 import com.yatik.qrscanner.R
 import com.yatik.qrscanner.utils.Utilities.Companion.isSystemThemeLight
+import uz.alisoft.office.AppString
 
 /*
  * Copyright 2023 Yatik
@@ -29,14 +30,14 @@ class ThemeManager {
             val sharedPreferences =
                 PreferenceManager.getDefaultSharedPreferences(activity)
             val currentTheme = sharedPreferences.getString(
-                activity.getString(R.string.theme_preference_key),
-                activity.getString(R.string.system_default_int_val)
+                activity.getString(AppString.theme_preference_key),
+                activity.getString(AppString.system_default_int_val)
             )
             when (currentTheme) {
-                activity.getString(R.string.light_blue_int_val) -> activity.setTheme(R.style.Theme_QRScanner)
-                activity.getString(R.string.dark_blue_int_val) -> activity.setTheme(R.style.DarkTheme)
-                activity.getString(R.string.light_green_int_val) -> activity.setTheme(R.style.LightThemeGreen)
-                activity.getString(R.string.dark_green_int_val) -> activity.setTheme(R.style.DarkThemeGreen)
+                activity.getString(AppString.light_blue_int_val) -> activity.setTheme(R.style.Theme_QRScanner)
+                activity.getString(AppString.dark_blue_int_val) -> activity.setTheme(R.style.DarkTheme)
+                activity.getString(AppString.light_green_int_val) -> activity.setTheme(R.style.LightThemeGreen)
+                activity.getString(AppString.dark_green_int_val) -> activity.setTheme(R.style.DarkThemeGreen)
                 else -> {
                     if (isSystemThemeLight(activity)) activity.setTheme(R.style.Theme_QRScanner)
                     else activity.setTheme(R.style.DarkTheme)

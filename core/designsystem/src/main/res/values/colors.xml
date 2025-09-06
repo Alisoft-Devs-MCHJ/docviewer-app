@@ -36,7 +36,7 @@
     <color name="bottom_color">#01a5b8</color>
     <color name="background">#b0b3b9</color>
     <color name="grey">#F3F3F3</color>
-    <color name="grey_dark">#CDCDCD</color>
+    <color name="grey_dark">#575A5E</color>
     <color name="purple">@color/colorPrimary</color>
     <color name="thumbTint">#8c8c8c</color>
     <color name="blue">#2190EA</color>
@@ -64,4 +64,10 @@
     <color name="startRed">#FF3232</color>
     <color name="endRed">#FF5B39</color>
     <color name="shimerColor">#d8f0f7</color>
+
+    <color name="colorAmbientShadowColor">#80447BBA</color>
+    <color name="colorSpotShadowColor">#80447BBA</color>
+
+    <color name="colorAccentTransparent">#dce1e6</color>
+    <color name="colorBackgroundCards">#F2FAFF</color>
 </resources>

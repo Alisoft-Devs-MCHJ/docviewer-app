@@ -30,6 +30,8 @@ import dagger.hilt.components.SingletonComponent
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import uz.alisoft.office.data.database.DocInfoDao
+import uz.alisoft.office.data.database.DocumentHistoryDao
+import uz.alisoft.office.data.models.document.history.DocHistoryEntity
 import javax.inject.Singleton
 
 
@@ -58,6 +60,11 @@ object AppModule {
     @Singleton
     fun provideDocInfoDao(database: BarcodeRoomDataBase): DocInfoDao {
         return database.docInfoDao()
+    }
+    @Provides
+    @Singleton
+    fun provideDocHistoryDao(database: BarcodeRoomDataBase): DocumentHistoryDao {
+        return database.docHistoryDao()
     }
 
     @Provides

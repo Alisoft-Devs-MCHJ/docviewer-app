@@ -39,7 +39,7 @@ import com.google.mlkit.vision.barcode.BarcodeScannerOptions
 import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.common.InputImage
-import com.yatik.qrscanner.R
+import uz.alisoft.office.AppString
 import java.io.IOException
 
 class Utilities {
@@ -76,15 +76,15 @@ class Utilities {
     }
 
     fun setSystemBars(window: Window, activity: Activity) {
-        val lightBlue = activity.getString(R.string.light_blue_int_val)
-        val darkBlue = activity.getString(R.string.dark_blue_int_val)
-        val lightGreen = activity.getString(R.string.light_green_int_val)
-        val darkGreen = activity.getString(R.string.dark_green_int_val)
-        val systemDefault = activity.getString(R.string.system_default_int_val)
-        val sharedPref = PreferenceManager.getDefaultSharedPreferences(activity)
+        val lightBlue = activity.getString(AppString.light_blue_int_val)
+        val darkBlue = activity.getString(AppString.dark_blue_int_val)
+        val lightGreen = activity.getString(AppString.light_green_int_val)
+        val darkGreen = activity.getString(AppString.dark_green_int_val)
+        val systemDefault = activity.getString(AppString.system_default_int_val)
+        val sharedPref = activity.getSharedPreferences("uz.alisoft.office",Context.MODE_PRIVATE)
         val currentTheme = sharedPref.getString(
-            activity.getString(R.string.theme_preference_key),
-            activity.getString(R.string.system_default_int_val)
+            activity.getString(AppString.theme_preference_key),
+            activity.getString(AppString.system_default_int_val)
         )
         when (currentTheme) {
             lightBlue -> lightBars(true, window)
@@ -170,7 +170,7 @@ class Utilities {
         } catch (e: IOException) {
             Toast.makeText(
                 context,
-                context.getString(R.string.something_went_wrong),
+                context.getString(AppString.something_went_wrong),
                 Toast.LENGTH_SHORT
             ).show()
             result(null)

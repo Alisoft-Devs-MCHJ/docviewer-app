@@ -1,0 +1,19 @@
+package uz.alisoft.office.data.models.document
+
+import androidx.annotation.Keep
+
+/*
+ * -----------------------------------------------------------------
+ * Copyright (C) 2018-2028, by Victor, All rights reserved.
+ * -----------------------------------------------------------------
+ * File: DocGroupInfo
+ * Author: Victor
+ * Date: 2023/10/26 14:25
+ * Description: 
+ * -----------------------------------------------------------------
+ */
+@Keep
+data class DocGroupInfo(
+    var typeName: Int? = null,
+    var docList: ArrayList<DocInfo>? = null
+)
