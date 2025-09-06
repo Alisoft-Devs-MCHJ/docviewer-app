@@ -64,4 +64,10 @@
     <color name="startRed">#FF3232</color>
     <color name="endRed">#FF5B39</color>
     <color name="shimerColor">#d8f0f7</color>
+
+    <color name="colorAmbientShadowColor">#80447BBA</color>
+    <color name="colorSpotShadowColor">#80447BBA</color>
+
+    <color name="colorAccentTransparent">#dce1e6</color>
+    <color name="colorBackgroundCards">#F2FAFF</color>
 </resources>

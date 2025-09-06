@@ -17,9 +17,10 @@ import uz.alisoft.office.databinding.RvDocCellBinding
  */
 
 class DocViewHolder(private val binding:RvDocCellBinding,
-                    listener:DocCellViewHolder.IDocCellListener)
+                    listener:DocCellViewHolder.IDocCellListener,
+                    private val lang:String)
     : RecyclerView.ViewHolder(binding.root){
-    private val cellAdapter = DocCellAdapter(listener)
+    private val cellAdapter = DocCellAdapter(listener,lang)
 
     fun bindData(data: DocGroupInfo?) {
         binding.mTvTypeName.text = data?.typeName

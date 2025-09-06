@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:outlineAmbientShadowColor="@color/colorAmbientShadowColor"
+    android:outlineSpotShadowColor="@color/colorSpotShadowColor"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="1dp"
+    app:cardMaxElevation="1dp"
+    app:cardUseCompatPadding="true"
+    >
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="12dp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/select_language_settings_title"
+                android:textColor="@color/colorTextBlack"
+                android:textSize="18dp" />
+
+            <ImageView
+                android:id="@+id/btn_close_top"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="16dp"
+                android:padding="2dp"
+                android:background="@drawable/ripple_selectable_close"
+                android:src="@drawable/ic_big_close"
+                />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:background="#dce1e5" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/btn_lang_uz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin"
+            android:background="@drawable/ripple_selectable_lang"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:paddingEnd="8dp"
+            android:text="@string/lang_uzbek"
+            android:textColor="@color/colorTextBlack"
+            android:textSize="16dp"
+            app:drawableStartCompat="@drawable/ic_flag_uzs"
+            android:fontFamily="@font/open_sans_regular_family"
+            app:fontFamily="@font/open_sans_regular_family" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/btn_lang_rus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin"
+            android:background="@drawable/ripple_selectable_lang"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="8dp"
+            android:text="@string/lang_russia"
+            android:textColor="@color/colorTextBlack"
+            android:textSize="16dp"
+            app:drawableStartCompat="@drawable/ic_flag_rus"
+            android:fontFamily="@font/open_sans_regular_family"
+            app:fontFamily="@font/open_sans_regular_family"
+            />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/btn_lang_eng"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin"
+            android:background="@drawable/ripple_selectable_lang"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="8dp"
+            android:text="@string/lang_english"
+            android:textColor="@color/colorTextBlack"
+            android:textSize="16dp"
+            app:drawableStartCompat="@drawable/ic_flag_usd"
+            android:fontFamily="@font/open_sans_regular_family"
+            app:fontFamily="@font/open_sans_regular_family"
+            />
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:background="#dce1e5" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/btn_close_footer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_margin="@dimen/margin"
+            android:background="@drawable/ripple_selectable_lang_close_button"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:text="Yopish"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.cardview.widget.CardView>

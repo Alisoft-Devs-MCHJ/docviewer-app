@@ -17,7 +17,7 @@ import uz.alisoft.office.databinding.RvDocItemCellBinding
  * -----------------------------------------------------------------
  */
 
-class DocCellAdapter(private val listener: DocCellViewHolder.IDocCellListener)
+class DocCellAdapter(private val listener: DocCellViewHolder.IDocCellListener,private val lang:String)
     : RecyclerView.Adapter<DocCellViewHolder>() {
 
     var datas = ArrayList<DocInfo>()
@@ -31,7 +31,7 @@ class DocCellAdapter(private val listener: DocCellViewHolder.IDocCellListener)
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): DocCellViewHolder {
         val layoutInflater = LayoutInflater.from(parent.context)
         val binding = RvDocItemCellBinding.inflate(layoutInflater,parent,false)
-        return DocCellViewHolder(binding,listener)
+        return DocCellViewHolder(binding,listener,lang)
     }
 
     override fun getItemCount(): Int {

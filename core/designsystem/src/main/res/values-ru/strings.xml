@@ -176,25 +176,25 @@
     <string name="cancel">Отмена</string>
 
     <!-- Food Facts -->
-    <string name="nova_1_info">Unprocessed or minimally processed food</string>
-    <string name="nova_2_info">Processed culinary ingredients</string>
-    <string name="nova_3_info">Processed food</string>
-    <string name="nova_4_info">Ultra-processed food</string>
-    <string name="nutri_score_a">Very good nutritional quality</string>
-    <string name="nutri_score_b">Good nutritional quality</string>
-    <string name="nutri_score_c">Average nutritional quality</string>
-    <string name="nutri_score_d">Poor nutritional quality</string>
-    <string name="nutri_score_e">Bad nutritional quality</string>
-    <string name="nutri_score_unknown">Nutritional quality not available</string>
-    <string name="nova_unknown_info">Nova rating not available</string>
-    <string name="nutrition_type">Nutrition Type</string>
-    <string name="per_100g_100ml">Per 100g/100ml</string>
-    <string name="per_serving">Per Serving</string>
-    <string name="product_name_unavailable">Product name unavailable</string>
-    <string name="nova_group">Nova Group</string>
+    <string name="nova_1_info">Необработанные или минимально обработанные продукты</string>
+    <string name="nova_2_info">Обработанные кулинарные ингредиенты</string>
+    <string name="nova_3_info">Обработанные продукты</string>
+    <string name="nova_4_info">Ультраобработанные продукты</string>
+    <string name="nutri_score_a">Очень хорошая пищевая ценность</string>
+    <string name="nutri_score_b">Хорошая пищевая ценность</string>
+    <string name="nutri_score_c">Средняя пищевая ценность</string>
+    <string name="nutri_score_d">Низкая пищевая ценность</string>
+    <string name="nutri_score_e">Низкая пищевая ценность</string>
+    <string name="nutri_score_unknown">Информация о пищевой ценности отсутствует</string>
+    <string name="nova_unknown_info">Рейтинг Nova отсутствует</string>
+    <string name="nutrition_type">Тип пищевой ценности</string>
+    <string name="per_100g_100ml">На 100 г/100ml</string>
+    <string name="per_serving">На порцию</string>
+    <string name="product_name_unavailable">Название продукта отсутствует</string>
+    <string name="nova_group">Группа Nova</string>
     <string name="nutri_score">Nutri-Score</string>
-    <string name="food_product_get_nutriments">Food product? Get nutriments</string>
-    <string name="get_nutriments_message">If the scanned barcode corresponds to a food item, you can retrieve detailed information about the product from the OpenFoodFacts database. Please note that the accuracy of this data may vary.</string>
+    <string name="food_product_get_nutriments">Продукт питания? Получить информацию о пищевой ценности</string>
+    <string name="get_nutriments_message">Если отсканированный штрихкод соответствует продукту питания, вы можете получить подробную информацию о продукте из базы данных OpenFoodFacts. Обратите внимание, что точность этих данных может варьироваться.</string>
 
     <!-- Settings Preferences -->
     <string name="get_details">Подробности</string>
@@ -211,29 +211,36 @@
     <string name="pref_camera_and_others">Камера и другое</string>
     <string name="pref_themes">Темы</string>
     <string name="select_theme_settings_title">Выбрать тему</string>
+    <string name="select_language_settings_title">Выберите язык</string>
+
+    <string name="lang_english">Английский</string>
+    <string name="lang_russia">Россия</string>
+    <string name="lang_uzbek">Узбекский</string>
+    <string name="apply_language_pref_summary">Установите язык приложения на тот, который вы понимаете.</string>
+
     <string name="source_code_preference_summary">Вы будете перенаправлены в репозиторий исходного кода</string>
     <string name="source_code">Исходный код</string>
     <string name="search_history">Элементы истории поиска.</string>
     <string name="searchHint">Введите данные штрихкода...</string>
     <string name="no_saved_items">Штрихкоды для отображения не найдены.</string>
 
-    <string name="email">Email</string>
-    <string name="delete">Delete</string>
-    <string name="yes">Yes</string>
-    <string name="delete_confirmation">Are you sure to delete this item?</string>
-    <string name="cannot_delete_warning">Sorry, Unable to delete this item.</string>
-    <string name="deleted_item">Item deleted successfully</string>
-    <string name="undo">Undo</string>
+    <string name="email">Электронная почта</string>
+    <string name="delete">Удалить</string>
+    <string name="yes">Да</string>
+    <string name="undo">Отменить</string>
+    <string name="delete_confirmation">Вы уверены, что хотите удалить этот элемент?</string>
+    <string name="cannot_delete_warning">Извините, удалить этот элемент невозможно.</string>
+    <string name="deleted_item">Элемент успешно удалён.</string>
 
-    <string name="wifi_config_saved">Configuration saved or modified successfully</string>
-    <string name="invalid_wifi_config">Something went wrong - invalid configuration</string>
-    <string name="wifi_config_exist">Configuration already exist (as-is) on device, nothing changed</string>
-    <string name="permission_denied">Permission denied</string>
-    <string name="maps_not_installed">Google Maps is not installed on your device</string>
-    <string name="wifi_saved_dialog_message"><![CDATA["Network details saved successfully. The device may not connect automatically. If the device does not connect, please click open, go to saved networks and select "]]></string>
-    <string name="okay">Okay</string>
-    <string name="open">Open</string>
-    <string name="empty_qr_message">Sorry, this QR code doesn\'t contain any data</string>
+    <string name="wifi_config_saved">Конфигурация успешно сохранена или изменена.</string>
+    <string name="invalid_wifi_config">Что-то пошло не так — неверная конфигурация.</string>
+    <string name="wifi_config_exist">Конфигурация уже существует (как есть) на устройстве, ничего не изменилось.</string>
+    <string name="permission_denied">Отказано в доступе.</string>
+    <string name="maps_not_installed">Google Карты не установлены на вашем устройстве.</string>
+    <string name="wifi_saved_dialog_message"><![CDATA["Сведения о сети успешно сохранены. Устройство может не подключиться автоматически. Если устройство не подключается, нажмите "Открыть", перейдите в раздел сохранённых сетей и выберите "]]></string>
+    <string name="okay">Хорошо</string>
+    <string name="open">Открыто</string>
+    <string name="empty_qr_message">Извините, этот QR-код не содержит никаких данных.</string>
     <string name="rate_us">Оцените нас</string>
     <string name="share_app">Поделиться приложением❤</string>
     <string name="privacy_policy">политика конфиденциальности</string>

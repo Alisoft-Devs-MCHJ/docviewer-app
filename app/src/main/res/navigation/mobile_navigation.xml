@@ -18,10 +18,12 @@
     <fragment
         android:id="@+id/navigation_history"
         android:name="uz.alisoft.office.ui.history.HomeHistoryFragment"
-        android:label="@string/menu_settings"
+        android:label="@string/menu_history"
         tools:layout="@layout/fragment_home_history" />
     <fragment
         android:id="@+id/navigation_settings"
         android:name="uz.alisoft.office.ui.settings.SettingsFragment"
-        android:label="SettingsFragment" />
+        android:label="@string/menu_settings"
+        tools:layout="@layout/screen_settings"
+        />
 </navigation>

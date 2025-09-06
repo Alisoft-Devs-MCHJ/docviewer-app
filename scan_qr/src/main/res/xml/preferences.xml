@@ -67,7 +67,7 @@
             android:title="Send feedback">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="mailto:yatikapps@outlook.com">
+                android:data="mailto:muhammadjondeveloper00@outlook.com">
                 <extra
                     android:name="android.intent.extra.SUBJECT"
                     android:value="Feedback" />
@@ -77,14 +77,14 @@
             </intent>
         </Preference>
 
-        <Preference
+        <!--<Preference
             android:key="source_code_preference"
             android:summary="@string/source_code_preference_summary"
             android:title="@string/source_code">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://github.com/yatiksihag01/QR-Scanner---Google-ML-Kit-MVVM/tree/master/app/src/main" />
-        </Preference>
+                android:data="https://github.com/yatiksihag01/QR-Scanner-&#45;&#45;Google-ML-Kit-MVVM/tree/master/app/src/main" />
+        </Preference>-->
 
         <Preference
             android:key="version_preference"

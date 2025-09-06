@@ -61,22 +61,31 @@
         android:textSize="13sp"
         android:textStyle="bold"
         android:textColor="@color/black"
-        tools:text="TBSFileTest | pdf" />
+        tools:text="TBSFileTest" />
+
+    <ImageView
+        android:id="@+id/ivApplication"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/ic_folder"
+        android:layout_marginTop="2dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mTvFileName" />
+
     <TextView
         android:id="@+id/mTvFileDes"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:fontFamily="@font/open_sans_regular_family"
         android:layout_marginTop="2dp"
-        android:layout_marginStart="8dp"
-        android:textSize="11dp"
-        android:textStyle="bold"
+        android:fontFamily="@font/open_sans_regular_family"
         android:textColor="@color/grey_dark"
-        tools:text="25 avg 2025 15:58 | 4mb"
+        android:textSize="12dp"
+        android:layout_marginStart="4dp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ivApplication"
         app:layout_constraintTop_toBottomOf="@+id/mTvFileName"
-        />
+        tools:text="4mb | 02 avg 2025 03:20" />
 
     <ImageView
         android:id="@+id/ivSaved"

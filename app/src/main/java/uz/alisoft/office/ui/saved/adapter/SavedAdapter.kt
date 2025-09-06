@@ -29,7 +29,7 @@ class SavedAdapter(private val listener:ISavedListener):ListAdapter<DocInfo, Sav
                 binding.mIvType.load(typeIcon)
             }
             binding.mTvFileName.text = model.fileName
-            binding.mTvFileDes.text = "${model.getFileType()} | ${model.fileSize}\n${model.lastModified}"
+            binding.mTvFileDes.text = "${model.getFileType()} | ${model.fileSize}\n${model.createdAt}"
             if (model.isSaved){
                 binding.ivSaved.setImageResource(R.drawable.ic_heart_filled)
             }else{

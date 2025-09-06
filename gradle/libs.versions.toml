@@ -56,6 +56,7 @@ mockitoAndroid = "5.18.0"
 #Common
 hiltVersion = "2.56.2"
 kotlinVersion = "2.2.0"
+firebaseFirestoreKtx = "24.4.5"
 
 [libraries]
 core = { module = "androidx.test:core", version.ref = "core" }
@@ -135,6 +136,7 @@ shimmer = { group = "com.facebook.shimmer", name = "shimmer", version.ref = "shi
 android-image-cropper = { group = "com.vanniktech", name = "android-image-cropper", version.ref = "canhubCropper" }
 firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics", version.ref = "firebaseAnalytics" }
 firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics", version.ref = "firebaseCrashlytics" }
+firebase-firestore-ktx = { group = "com.google.firebase", name = "firebase-firestore", version.ref = "firebaseFirestoreKtx" }
 
 [plugins]
 kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlinVersion" }

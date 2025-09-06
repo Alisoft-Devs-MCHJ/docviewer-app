@@ -128,7 +128,7 @@
     <string name="start_scanning">Start scanning</string>
     <string name="select_other">Select other</string>
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
     <!-- Preference Titles -->
     <string name="messages_header">Messages</string>
     <string name="sync_header">Sync</string>
@@ -161,12 +161,12 @@
     <string name="lang_english">English</string>
     <string name="lang_russia">Russia</string>
     <string name="lang_uzbek">Uzbek</string>
+    <string name="apply_language_pref_summary">Set the app language to a language you understand.</string>
 
     <string name="no_data">No data available to show</string>
     <string name="swipe_delete_info">You can simply swipe to delete</string>
 
     <string name="apply_theme_pref_summary">Apply custom theme with different tones</string>
-    <string name="apply_language_pref_summary">Set the app language to a language you understand.</string>
 
     <string name="theme_preference_key" translatable="false">theme_preference</string>
     <string name="current_theme" translatable="false">current_theme</string>
@@ -212,7 +212,6 @@
 
     <!-- Settings Preferences -->
     <string name="get_details">Get Details</string>
-    <string name="app_version">App version</string>
     <string name="help">Help &amp; Feedback</string>
     <string name="default_cam_settings_summary">By default rear camera will be used</string>
     <string name="cam_settings_title">Use front camera</string>
@@ -226,6 +225,9 @@
     <string name="pref_themes">Themes</string>
     <string name="select_theme_settings_title">Select theme</string>
     <string name="select_language_settings_title">Select language</string>
+
+    <string name="app_version">App version v%s</string>
+
 
     <string name="source_code_preference_summary">You\'ll be redirected to source code repository</string>
     <string name="source_code">Source Code</string>
@@ -277,8 +279,8 @@
     </string-array>
 
     <string-array name="pref_num_language">
-        <item>0</item>
-        <item>1</item>
-        <item>2</item>
+        <item>en</item>
+        <item>ru</item>
+        <item>uz</item>
     </string-array>
 </resources>

@@ -6,6 +6,7 @@ plugins {
     alias(libs.plugins.hilt.android)
     alias(libs.plugins.devtools.ksp)
     alias(libs.plugins.kotlin.kapt)
+    id("kotlin-parcelize")
 }
 
 android {
@@ -64,7 +65,7 @@ android {
 }
 
 dependencies {
-
+    implementation(libs.preference.ktx)
     implementation(libs.core.ktx)
     implementation(libs.appcompat)
     implementation(libs.material)
@@ -80,9 +81,22 @@ dependencies {
 
     implementation("io.coil-kt:coil:1.4.0")
     implementation("com.github.Victor2018:easypermissions:v1.1.0")
-    implementation(libs.firebase.analytics)
-    implementation(libs.firebase.crashlytics)
 
+    // Firebase BOM - hamma versiyalarni moslashtiradi
+    implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
+
+    // Keyin faqat modul nomini yozasan, versiya yozilmaydi
+    implementation("com.google.firebase:firebase-firestore")
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-messaging")
+    implementation("com.google.firebase:firebase-analytics-ktx")
+    implementation("com.google.firebase:firebase-crashlytics-ktx")
+
+    /*implementation(libs.firebase.analytics)
+    implementation(libs.firebase.crashlytics)
+    implementation(libs.firebase.firestore.ktx){
+        exclude(group = "com.google.firebase", module = "firebase-common")
+    }*/
     // Hilt for testing
     // Dagger Hilt
     implementation(libs.hilt.android)

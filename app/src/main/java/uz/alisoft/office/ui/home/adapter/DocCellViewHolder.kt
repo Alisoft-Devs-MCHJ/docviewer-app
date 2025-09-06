@@ -11,6 +11,8 @@ import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.databinding.RvDocItemCellBinding
 import uz.alisoft.office.util.DocUtil
 import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Locale
 
 /*
  * -----------------------------------------------------------------
@@ -24,9 +26,11 @@ import java.io.File
  */
 
 class DocCellViewHolder(
-    private val binding: RvDocItemCellBinding, private val listener: IDocCellListener
+    private val binding: RvDocItemCellBinding,
+    private val listener: IDocCellListener,
+    private val lang:String
 ) : RecyclerView.ViewHolder(binding.root) {
-
+    val simpleDateFormat = SimpleDateFormat("dd MMM yyyy HH:mm", Locale(lang))
     fun bindData(data: DocInfo) {
         var typeIcon = DocUtil.getTypeIcon(data.fileName)
         if (typeIcon == -1) {
@@ -39,10 +43,18 @@ class DocCellViewHolder(
         } else {
             binding.mIvType.load(typeIcon)
         }
-        binding.mTvFileName.text = data?.fileName
-        binding.mTvFileDes.text =
-            "${data?.getFileType()} | ${data?.fileSize}\n${data?.lastModified}"
-
+        binding.mTvFileName.text = data.fileName ?:""
+        binding.mTvFileDes.text = "${data?.fileSize} | ${simpleDateFormat.format(data?.createdAt)}"
+        val resId = if (data.type == 0){
+           R.drawable.ic_folder
+        }else{
+            when(data.packageId){
+                "org.telegram.messenger"-> R.drawable.ic_telegram
+                "org.telegram.plus"-> R.drawable.ic_plus_message
+                else ->  R.drawable.ic_folder
+            }
+        }
+        binding.ivApplication.setImageResource(resId)
         val type = FileUtils.getFileTypeForUrl(data?.path)
         when (type) {
             FileType.PDF -> {
@@ -96,13 +108,13 @@ class DocCellViewHolder(
             }
         }
         binding.root.setOnClickListener {
-            listener.onItemClick(data?.path ?: "")
+            listener.onItemClick(data)
         }
         binding.cardview.setOnClickListener {
-            listener.onItemClick(data?.path ?: "")
+            listener.onItemClick(data)
         }
         binding.ivSaved.setOnClickListener {
-            listener.onItemClick(data?.id?:0,!data.isSaved)
+            listener.onItemClick(data.id, !data.isSaved)
         }
         if (data.isSaved){
             binding.ivSaved.setImageResource(R.drawable.ic_heart_filled)
@@ -112,7 +124,7 @@ class DocCellViewHolder(
     }
 
     interface IDocCellListener {
-        fun onItemClick(path: String)
+        fun onItemClick(data: DocInfo)
         fun onItemClick(id:Long,isSaved: Boolean)
     }
 }

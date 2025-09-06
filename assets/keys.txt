@@ -1,3 +1,16 @@
  /* key store password :wps_office
    *  key alias :key_wps_office
    *  key password :wps_office */
+
+ google account wps office
+ gmail: wpsofficemicrosoft@gmail.com
+ password: 2000yanvar01
+
+ file:// URI
+ Faylga to‘g‘ridan-to‘g‘ri fayl tizimi yo‘li orqali murojaat qilinganida keladi.
+
+ Masalan:
+ file:///storage/emulated/0/Download/sample.pdf
+ file:///sdcard/Pictures/test.jpg
+
+ Bu eskirgan usul (Android 7.0+ dan boshlab ko‘pchilikda taqiqlangan, FileUriExposedException xatolik beradi).

@@ -33,11 +33,6 @@
         android:theme="@style/Theme.OfficeMR"
         tools:ignore="AllowBackup,GoogleAppIndexingWarning">
         <activity
-            android:name=".ScrollingActivity"
-            android:exported="false"
-            android:label="@string/title_activity_scrolling"
-            android:theme="@style/Theme.OfficeMR.NoActionBar" />
-        <activity
             android:name=".ui.MainActivity"
             android:exported="true">
             <intent-filter>

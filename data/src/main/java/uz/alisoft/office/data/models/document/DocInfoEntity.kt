@@ -8,19 +8,30 @@ import androidx.room.PrimaryKey
 @Keep
 @Entity(tableName = "doc_info_entity")
 data class DocInfoEntity(
+    @ColumnInfo(name = "id")
     @PrimaryKey(autoGenerate = true)
     val id: Long = 0,
+    @ColumnInfo(name = "album")
     var album: String = "",
+    @ColumnInfo(name = "file_name")
     var fileName: String = "",
+    @ColumnInfo(name = "path")
     var path: String = "",
+    @ColumnInfo(name = "mime_type")
     var mimeType: String = "",
-    var lastModified: String = "",
+    @ColumnInfo(name = "file_size")
     var fileSize: String = "",
+    @ColumnInfo(name = "type")
     var type: Int = 0,
+    @ColumnInfo(name = "storage_type")
+    var storageType: Int = 0,
+    @ColumnInfo(name = "package_name")
+    var packageName: String= "",
+    @ColumnInfo(name = "is_saved")
     var isSaved: Boolean = false,
     @ColumnInfo(name = "created_at")
-    val createdAt: Long = 0,
+    var createdAt: Long = 0,
     @ColumnInfo(name = "updated_at")
-    val updatedAt: Long = 0
+    var updatedAt: Long = 0
 
 )
