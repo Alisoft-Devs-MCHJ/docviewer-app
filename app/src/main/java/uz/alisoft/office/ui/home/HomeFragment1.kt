@@ -23,24 +23,19 @@ import com.cherry.lib.doc.util.FileUtils
 import com.google.android.material.tabs.TabLayoutMediator
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
-import timber.log.Timber
 import uz.alisoft.office.data.IPreference
 import uz.alisoft.office.data.models.document.DocInfo
 import uz.alisoft.office.databinding.FragmentHome1Binding
 import uz.alisoft.office.ui.home.adapter.BannerAdapter
-import uz.alisoft.office.ui.home.adapter.BannerNewsAdapter
 import uz.alisoft.office.ui.home.adapter.DocAdapter
 import uz.alisoft.office.ui.home.adapter.DocCellViewHolder
-import uz.alisoft.office.ui.home.banner.BannerFragment
-import uz.alisoft.office.ui.home.banner.IBannerClickListener
 import uz.alisoft.office.util.widget.BounceEdgeEffectFactory
 import java.io.File
 import java.util.Date
 import javax.inject.Inject
 
 @AndroidEntryPoint
-class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellListener,
-    IBannerClickListener, Runnable {
+class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellListener, Runnable {
 
     private var _binding: FragmentHome1Binding? = null
     private val binding get() = _binding!!
@@ -144,9 +139,9 @@ class HomeFragment1 : Fragment(), OnClickListener, DocCellViewHolder.IDocCellLis
         return fileType != FileType.NOT_SUPPORT
     }
 
-    override fun onBannerClick() {
+/*    override fun onBannerClick() {
 
-    }
+    }*/
 
     override fun run() {
         val position = binding.vpStart.currentItem
