@@ -3,9 +3,9 @@ android DocViewer qo\'llab quvatlaydi word excel ppt pdf txt rasm in sdcard & ur
 
 ### Rendering
 # Screenshot
-<img src="https://github.com/MuhammadjonSafarov/super_wps_office/assets/screens/1.jpg" width = "275" height = "569"  /><br>
-<img src="https://github.com/MuhammadjonSafarov/super_wps_office/assets/screens/2.jpg" width = "275" height = "569"  /><br>
-<img src="https://github.com/MuhammadjonSafarov/super_wps_office/assets/screens/3.jpg" width = "275" height = "569"  /><br>
+<img src="https://github.com/MuhammadjonSafarov/docviewer-app/assets/screens/1.jpg" width = "275" height = "569"  /><br>
+<img src="https://github.com/MuhammadjonSafarov/docviewer-app/assets/screens/2.jpg" width = "275" height = "569"  /><br>
+<img src="https://github.com/MuhammadjonSafarov/docviewer-app/assets/screens/3.jpg" width = "275" height = "569"  /><br>
 ### Usage
 - Qadam 1. JitPack omborini qurish yoki sozlash faylingizga qo\'shing
 
