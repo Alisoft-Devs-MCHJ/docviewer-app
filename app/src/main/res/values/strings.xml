@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sanduq</string>
+    <!-- The long form, kept for the About dialog, which is where someone who wants the
+         detail goes looking. The first run gets welcome_headline instead. -->
+    <string name="main_subtitle">Hujjatlar, jadvallar, taqdimotlar va rasmlarni oching va ko‘ring. Hammasi telefoningizda ochiladi, hech narsa internetga yuklanmaydi.</string>
+    <!-- The site's own h1, docs/index.html -->
+    <string name="welcome_headline">Istalgan faylni Sanduq’da oching.</string>
+    <!-- The strongest sentence in the product, which used to be a clause in the middle of
+         main_subtitle. The second half is checkable: the About dialog reads the permission
+         list back out of Android rather than asserting it. -->
+    <string name="welcome_promise">Hech narsa internetga yuklanmaydi. Sanduq internetdan foydalanish ruxsatiga ega emas.</string>
+    <!-- Spoken form of the badge grid. The tiles themselves are not important for
+         accessibility, so this is the whole announcement and it is one stop rather than
+         nine, the same way a file row carries the description for its own four views. It
+         names what the ETC tile stands for as well, which a list read aloud has room for. -->
+    <string name="welcome_formats_spoken">PDF, Word hujjatlari, Excel jadvallari, PowerPoint taqdimotlari, rasmlar, video, audio, Markdown, matnli fayllar, elektron kitoblar, ZIP arxivlar va 3D modellarni ochadi.</string>
+    <string name="open_a_file">Faylni ochish</string>
+    <string name="recent_files">Oxirgi fayllar</string>
+    <string name="folders">Papkalar</string>
+    <string name="add_folder">Papka qo‘shish</string>
+    <string name="no_recents_hint">Tez kirish uchun ochgan fayllaringiz shu yerda ko‘rinadi.</string>
+    <string name="no_folders_hint">Fayllarni shu yerda ko‘rish uchun papkaga ruxsat bering. Buning uchun Sanduq xotiraga kirish ruxsatini talab qilmaydi.</string>
+    <string name="empty_folder">Bu papkada ko‘rsatish uchun hech narsa yo‘q.</string>
+    <!-- What the list of a .zip says in place of its contents. The second is a zip handed
+         over as a stream rather than a file, which has to be read from the start and so
+         cannot be looked inside; a saved copy is a file. -->
+    <string name="archive_unreadable">Sanduq bu ZIP arxivni o‘qiy olmadi. U shikastlangan yoki ZIP formatida bo‘lmasligi mumkin.</string>
+    <string name="archive_not_seekable">Sanduq bu joydagi ZIP arxiv ichini ko‘ra olmaydi. Menyudan nusxasini saqlab, o‘sha nusxani oching.</string>
+    <string name="archive_too_large">Bu ZIP arxivda Sanduq ko‘rsata oladiganidan ko‘proq fayl bor.</string>
+    <!-- Beside a file in a zip that is listed and cannot be opened, and what tapping it says.
+         A password-protected file opens with its password, and says why when it cannot: it is
+         locked with PKWARE's Strong Encryption, which next to nothing writes. -->
+    <string name="entry_locked">Parol bilan himoyalangan</string>
+    <string name="entry_locked_unsupported">Bu fayl Sanduq ocholmaydigan usulda himoyalangan.</string>
+    <string name="entry_unsupported">Fayl Sanduq ocholmaydigan formatda arxivlangan.</string>
+    <string name="entry_unsupported_open">Fayl Sanduq o‘qiy olmaydigan usulda arxivlangan.</string>
+    <!-- Asking for a file's password, in the words the PDF viewer asks for a PDF's -->
+    <string name="password_title">Bu fayl parol bilan himoyalangan</string>
+    <string name="password_message">Ochish uchun parolni kiriting.</string>
+    <string name="password">Parol</string>
+    <string name="password_open">Ochish</string>
+    <string name="password_wrong">Bu parol noto‘g‘ri.</string>
+    <!-- Choosing how a zip's names are read, when Gander's guess is wrong. Named by language
+         first, since that is what a reader recognises, and by code page after it, which is
+         what anyone who knows the term is looking for. -->
+    <string name="name_encoding">Fayl nomlari kodirovkasi</string>
+    <string name="name_encoding_automatic">Avtomatik</string>
+    <string name="name_encoding_automatic_as">Avtomatik: %1$s</string>
+    <string name="encoding_utf8">Unicode (UTF-8)</string>
+    <string name="encoding_gbk">Soddalashtirilgan xitoycha (GBK)</string>
+    <string name="encoding_big5">An’anaviy xitoycha (Big5)</string>
+    <string name="encoding_sjis">Yaponcha (Shift_JIS)</string>
+    <string name="encoding_korean">Koreyscha (EUC-KR)</string>
+    <string name="encoding_cp866">Kirillcha (DOS 866)</string>
+    <string name="encoding_cp1251">Kirillcha (Windows 1251)</string>
+    <string name="encoding_cp850">G‘arbiy Yevropa (DOS 850)</string>
+    <string name="encoding_cp437">Inglizcha (DOS 437)</string>
+    <string name="encoding_cp852">Markaziy Yevropa (DOS 852)</string>
+    <string name="encoding_cp737">Yunoncha (DOS 737)</string>
+    <string name="encoding_cp857">Turkcha (DOS 857)</string>
+    <string name="encoding_cp862">Ibroniycha (DOS 862)</string>
+    <string name="encoding_cp720">Arabcha (DOS 720)</string>
+    <string name="encoding_cp874">Taycha (874)</string>
+    <string name="encoding_cp775">Boltiqbo‘yi tillari (DOS 775)</string>
+    <string name="encoding_cp1258">Vetnamcha (1258)</string>
+    <string name="removed">Olib tashlandi</string>
+    <string name="undo">Bekor qilish</string>
+    <!-- Removing a recent file or a folder gives back Gander's access to it, and Android has
+         no way to re-take a released grant, so the reader would have to walk the system picker
+         again. Hence a question first and an Undo after, issue #39. The row is swiped away
+         over a bin, so each question says the thing itself stays where it is. -->
+    <string name="remove_recent_title">Oxirgi fayllardan olib tashlansinmi?</string>
+    <string name="remove_recent_message">%1$s joyida qoladi, ammo Sanduq unga kirish huquqini yo‘qotadi. Uni qayta ochish uchun tizim fayl tanlagichidan yana topishingiz kerak bo‘ladi.</string>
+    <string name="remove_folder_title">Papka olib tashlansinmi?</string>
+    <string name="remove_folder_message">%1$s ichidagi hech narsa o‘chirilmaydi, ammo Sanduq papkaga kirish huquqini yo‘qotadi. Qayta ruxsat berish uchun papkani tizim fayl tanlagichidan yana tanlashingiz kerak bo‘ladi.</string>
+    <!-- Also the TalkBack label for removing a row, which the swipe does -->
+    <string name="remove">Olib tashlash</string>
+    <string name="search_in_document">Hujjatdan qidirish</string>
+    <string name="share_file">Ulashish</string>
+    <string name="show_in_file_manager">Fayl menejerida ko‘rsatish</string>
+    <string name="no_file_manager">Bu papkani ochadigan ilova topilmadi</string>
+    <string name="share_failed">Bu faylni ulashib bo‘lmadi</string>
+    <string name="previous_match">Oldingi natija</string>
+    <string name="next_match">Keyingi natija</string>
+    <string name="close_search">Qidiruvni yopish</string>
+    <string name="match_count">%1$d/%2$d</string>
+    <!-- Spoken form: screen readers read "2/7" as "two sevenths" -->
+    <string name="match_count_spoken">%1$d ta natijadan %2$d-si</string>
+    <string name="no_matches">Mos natijalar topilmadi</string>
+    <string name="page_indicator">%1$d/%2$d</string>
+    <!-- Spoken form, for the same reason match_count has one: a screen reader reads
+         "12/357" as a fraction -->
+    <string name="page_indicator_spoken">%1$d-sahifa, jami %2$d sahifa</string>
+    <string name="go_to_page">Sahifaga o‘tish</string>
+    <!-- Turns the page itself dark, which the phone's own dark mode deliberately does
+         not: a document is paper and stays white at midnight. Named for what it is for
+         rather than what it does, because "invert" describes the arithmetic and this is
+         the only place in the app a reader meets it. -->
+    <string name="night_mode">Tungi rejim</string>
+    <!-- Under the name of a file of no known format that reads as text, and so opened as
+         text with no card to say why. What was done comes first: at a font size above 1.19 a
+         360dp bar has no room for the whole line, and it is the end that gets cut. Issue #51. -->
+    <string name="unknown_shown_as_text">Noma’lum format, matn sifatida ko‘rsatilmoqda</string>
+    <!-- Under the name of a PDF in the simple view, on a phone whose WebView pdf.js can't run
+         on: its pages are pictures, so there is no text to search, and the renderer draws no
+         filled-in form fields, and draws highlights and comments only from Android 15. -->
+    <string name="simple_view_line">Oddiy ko‘rinish: qidiruv, qaydlar va shakl maydonlari mavjud emas</string>
+    <string name="simple_view_line_notes">Oddiy ko‘rinish: qidiruv va shakl maydonlari mavjud emas</string>
+    <string name="page_number">Sahifa raqami</string>
+    <string name="page_range">1 dan %1$d gacha</string>
+    <string name="page_out_of_range">1 dan %1$d gacha bo‘lgan sahifa raqamini kiriting</string>
+    <string name="go">O‘tish</string>
+    <!-- What the readout says while the thumb is dragged through anything that is not
+         a PDF, where nothing else knows how far in you are -->
+    <string name="scroll_position">%1$d%%</string>
+    <string name="scroll_position_spoken">Hujjatning %1$d foizi ko‘rib chiqildi</string>
+    <!-- A book has no pages, so its readout says how far through it the reader is, in the
+         same figures as the line above. A screen reader says the sign as "percent". -->
+    <string name="book_position_spoken">Kitobning %1$d foizi o‘qildi</string>
+    <string name="contents">Mundarija</string>
+    <string name="text_size">Matn o‘lchami</string>
+    <!-- The two buttons show a small and a large letter. A screen reader says these. -->
+    <string name="text_smaller">Matnni kichraytirish</string>
+    <string name="text_larger">Matnni kattalashtirish</string>
+    <string name="text_smaller_label" translatable="false">A\u2212</string>
+    <string name="text_larger_label" translatable="false">A+</string>
+    <string name="text_size_spoken">Matn o‘lchami %1$d%%</string>
+    <string name="done">Tayyor</string>
+    <!-- The one kind of notification Gander posts, named in the phone's settings for the app:
+         play and pause on the lock screen while a track plays on with the screen off -->
+    <string name="audio_controls_channel">Audio boshqaruvlari</string>
+    <string name="open_with_hint">Maslahat: fayl menejerida istalgan faylni bosing va “Ochish” &gt; “Sanduq”ni tanlang.</string>
+    <string name="back">Orqaga</string>
+    <string name="about_gander">Sanduq haqida</string>
+    <!-- The two home menu items above About Gander. That one already names the app, so
+         these stay short and start with a verb. Rate appears where Google Play installed
+         the copy, and Switch to Google Play takes its place anywhere else. -->
+    <string name="rate_app">Baholash</string>
+    <string name="switch_to_play">Google Play’ga o‘tish</string>
+    <string name="share_app">Ulashish</string>
+    <!-- What Share hands over. The link is the site rather than the Play listing, so it
+         works for whoever receives it, however they install. -->
+    <string name="share_app_text">Android uchun oflayn fayl ko‘ruvchi Sanduq: %1$s</string>
+    <string name="about_version">%1$s versiyasi</string>
+    <string name="about_permissions_label">Ilova so‘raydigan ruxsatlar</string>
+    <string name="about_permissions_none">Yo‘q</string>
+    <!-- Sits under the permission line, which Gander reads back from Android at
+         runtime rather than asserting for itself -->
+    <string name="about_permissions_detail">Ruxsatlar Android’dan hozir tekshirildi. Sanduq internetga kirish ruxsatiga ham ega emas, shuning uchun fayllaringizni hech qayerga yubora olmaydi.</string>
+    <string name="about_made_by">Muhammadjon Safarov tomonidan yaratilgan</string>
+    <string name="about_made_by_url" translatable="false">safarov.muhammadjon.com</string>
+    <string name="about_source">Manba kodi</string>
+    <string name="about_source_url" translatable="false">github.com/MuhammadjonSafarov/docviewer-app</string>
+    <string name="about_licences">Ochiq kodli kutubxonalar litsenziyalari</string>
+    <string name="about_licences_detail">Ilovaga kiritilgan har bir kutubxonaning to‘liq litsenziya matni</string>
+    <string name="about_copyright" translatable="false">MIT licence. Copyright © 2026 Muhammadjon Safarov.</string>
+    <string name="about_close">Yopish</string>
+    <string name="no_browser">Havolalarni ochadigan ilova topilmadi</string>
+    <!-- Becomes the viewer's title, so it reads as the document it is -->
+    <string name="licences_file_name" translatable="false">Open source licences.md</string>
+    <string name="licences_failed">Litsenziyalar faylini ochib bo‘lmadi</string>
+    <!-- Shown where the document was, after Android takes the renderer process
+         away. Two titles because the two causes are not the same thing: the
+         common one is the system reclaiming memory, which is nobody's fault and
+         says nothing about the file, and the rare one is the renderer failing. -->
+    <string name="render_gone_reclaimed">Xotirani bo‘shatish uchun Android bu hujjatni yopdi</string>
+    <string name="render_gone_crashed">Hujjat ko‘ruvchisi kutilmaganda to‘xtadi</string>
+    <string name="render_gone_detail">Faylning o‘zi o‘zgarmagan. Qayta yuklash odatda muammoni hal qiladi.</string>
+    <string name="render_gone_reload">Qayta yuklash</string>
+    <string name="save_copy">Nusxasini saqlash</string>
+    <string name="save_copy_done">Nusxa saqlandi</string>
+    <string name="save_copy_failed">Nusxani saqlab bo‘lmadi</string>
+    <string name="print">Chop etish</string>
+    <string name="print_locked">Bu PDF parol bilan himoyalangan, shuning uchun Android uni chop eta olmaydi</string>
+    <string name="print_failed">Bu faylni chop etib bo‘lmadi</string>
+    <string name="url_author" translatable="false">https://github.com/MuhammadjonSafarov/</string>
+    <string name="url_source" translatable="false">https://github.com/mokshablr/gander</string>
+    <string name="url_site" translatable="false">https://arjun.maniyani.com/gander/</string>
+    <!-- Only reached when the Play Store app will not open the listing itself -->
+    <string name="url_play_listing" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
+    <!-- Folder sort and filter -->
+    <string name="sort_by">Saralash</string>
+    <string name="filter">Filtrlash</string>
+    <string name="sort_name_az">Nomi bo‘yicha (A dan Z gacha)</string>
+    <string name="sort_name_za">Nomi bo‘yicha (Z dan A gacha)</string>
+    <string name="sort_newest">Avval yangilari</string>
+    <string name="sort_oldest">Avval eskilari</string>
+    <string name="sort_largest">Avval eng kattalari</string>
+    <string name="sort_smallest">Avval eng kichiklari</string>
+    <string name="reset_filter">Filtrni tiklash</string>
+    <string name="filter_subtitle">Filtrlangan: %1$s</string>
+    <string name="filter_empty">Faol filtrga mos fayllar topilmadi.</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_doc">Word hujjatlari</string>
+    <string name="filter_xls">Excel jadvallari</string>
+    <string name="filter_ppt">PowerPoint taqdimotlari</string>
+    <string name="filter_img">Rasmlar</string>
+    <string name="filter_vid">Video</string>
+    <string name="filter_aud">Audio</string>
+    <string name="filter_md">Markdown</string>
+    <string name="filter_txt">Matn va kod</string>
+    <string name="filter_model">3D modellar</string>
+    <string name="filter_archive">Arxivlar</string>
+
+    <!-- Bottom navigation -->
+    <string name="home">Bosh sahifa</string>
+    <string name="favorites">Sevimlilar</string>
+    <string name="history">Tarix</string>
+    <string name="settings">Sozlamalar</string>
+
+    <!-- Settings and navigation translations -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="appearance">Tashqi ko‘rinish</string>
+    <string name="appearance_summary">Ilova mavzusini tanlang</string>
+    <string name="change_theme">Mavzuni o‘zgartirish</string>
+    <string name="theme_light">Yorug‘</string>
+    <string name="theme_dark">Qorong‘i</string>
+    <string name="theme_system">Tizim sozlamasi bo‘yicha</string>
+    <string name="language">Til</string>
+    <string name="language_summary">Ilova tilini tanlang</string>
+    <string name="language_uzbek">O‘zbekcha</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_english">English</string>
+    <string name="app_info">Ilova haqida</string>
+    <string name="app_info_summary">Ilova va uning versiyasi haqida ma’lumot</string>
+    <string name="about_tagline">Barcha hujjatlaringiz bir joyda</string>
+    <string name="about_version_label">Versiya</string>
+    <string name="about_developer">Ishlab chiquvchi</string>
+    <string name="about_privacy_policy">Maxfiylik siyosati</string>
+    <string name="about_description">Hujjatlarni sodda va qulay ko‘rish uchun yaratilgan.</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="save">Saqlash</string>
+</resources>

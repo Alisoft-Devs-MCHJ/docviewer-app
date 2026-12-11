@@ -1,0 +1,1 @@
+Offline PDF, Word and Excel viewer. No trackers, no internet access.
