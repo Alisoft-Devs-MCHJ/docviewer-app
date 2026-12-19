@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Sanduq"
+rootProject.name = "Doc Viewer"
 include(":app")

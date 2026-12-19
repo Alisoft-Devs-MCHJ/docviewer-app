@@ -79,6 +79,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
                 <!-- content only. A file:// path from another app would be read with Gander's
                      access rather than the sender's, and with no storage permission the only
                      paths Gander can read are its own private ones. -->
