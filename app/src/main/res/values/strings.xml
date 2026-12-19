@@ -175,7 +175,7 @@
     <string name="print_locked">Bu PDF parol bilan himoyalangan, shuning uchun Android uni chop eta olmaydi</string>
     <string name="print_failed">Bu faylni chop etib bo‘lmadi</string>
     <string name="url_author" translatable="false">https://github.com/MuhammadjonSafarov/</string>
-    <string name="url_source" translatable="false">https://github.com/mokshablr/gander</string>
+    <string name="url_source" translatable="false">https://github.com/MuhammadjonSafarov/docviewer-app</string>
     <string name="url_site" translatable="false">https://arjun.maniyani.com/gander/</string>
     <!-- Only reached when the Play Store app will not open the listing itself -->
     <string name="url_play_listing" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
